@@ -1,0 +1,66 @@
+name: binary
+
+# Manual: build one standalone binary from an existing tag and attach it to that tag's
+# GitHub Release, updating SHA256SUMS. Use it to add or repair a single platform's binary
+# without re-running the whole release (PyPI and Docker are not touched).
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Existing release tag, e.g. v0.3.0"
+        required: true
+      target:
+        description: "Platform"
+        type: choice
+        options: [macos-x86_64, macos-arm64, linux-x86_64, linux-arm64, windows-x86_64]
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ${{ fromJSON('{"macos-x86_64":"macos-15-intel","macos-arm64":"macos-latest","linux-x86_64":"ubuntu-latest","linux-arm64":"ubuntu-24.04-arm","windows-x86_64":"windows-latest"}')[inputs.target] }}
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.tag }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: install
+        shell: bash
+        run: |
+          # cryptography >= 49 has no Intel-macOS wheel (docs/decisions.md, entry 24).
+          c=""; [ "${{ inputs.target }}" = macos-x86_64 ] && c="cryptography<49"
+          pip install --only-binary cryptography . pyinstaller ${c:+"$c"}
+      - name: build and smoke-test
+        shell: bash
+        run: |
+          name="shorline-${{ inputs.target }}"
+          extra=()
+          for m in tree_sitter tree_sitter_javascript tree_sitter_typescript tree_sitter_go tree_sitter_java; do
+            python -c "import $m" 2>/dev/null && extra+=(--collect-binaries "$m")
+          done
+          pyinstaller --onefile --name "$name" --collect-data shorline --collect-submodules shorline \
+            "${extra[@]}" src/shorline/__main__.py
+          ./dist/$name* version
+          ./dist/$name* scan tests/fixtures/mixed-repo --quiet
+      - name: attach to the release and update SHA256SUMS
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          file=$(ls dist/shorline-${{ inputs.target }}*)
+          base=$(basename "$file")
+          gh release upload "${{ inputs.tag }}" "$file" --clobber -R "${{ github.repository }}"
+          gh release download "${{ inputs.tag }}" -p SHA256SUMS -D sums -R "${{ github.repository }}"
+          hash=$(python -c "import hashlib,sys;print(hashlib.sha256(open(sys.argv[1],'rb').read()).hexdigest())" "$file")
+          grep -v "  $base\$" sums/SHA256SUMS > sums/new || true
+          echo "$hash  $base" >> sums/new
+          sort -k2 sums/new > SHA256SUMS
+          cat SHA256SUMS
+          gh release upload "${{ inputs.tag }}" SHA256SUMS --clobber -R "${{ github.repository }}"

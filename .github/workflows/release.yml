@@ -58,7 +58,9 @@ jobs:
           - {os: ubuntu-latest, name: linux-x86_64}
           - {os: ubuntu-24.04-arm, name: linux-arm64}
           - {os: macos-latest, name: macos-arm64}
-          - {os: macos-15-intel, name: macos-x86_64}
+          # cryptography >= 49 ships no Intel-macOS wheel; building it from source links
+          # Homebrew OpenSSL and breaks the bundle (docs/decisions.md, entry 24).
+          - {os: macos-15-intel, name: macos-x86_64, constraint: "cryptography<49"}
           - {os: windows-latest, name: windows-x86_64}
     runs-on: ${{ matrix.os }}
     steps:
@@ -66,7 +68,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install . pyinstaller
+      - name: install
+        shell: bash
+        env:
+          CONSTRAINT: ${{ matrix.constraint }}
+        run: |
+          if [ -n "$CONSTRAINT" ]; then pip install --only-binary cryptography "$CONSTRAINT"; fi
+          pip install --only-binary cryptography . pyinstaller ${CONSTRAINT:+"$CONSTRAINT"}
       - name: build
         shell: bash
         run: |

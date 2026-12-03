@@ -195,3 +195,14 @@ npm dependencies, so there is nothing to audit or update, and npm is used only t
 `.vsix` in CI. **Publishing** to the Marketplace needs a publisher account and token, which is
 a manual step.
 
+## 24. The Intel-macOS binary pins cryptography < 49
+
+**Decision.** `cryptography` 49.0 and later publish no macOS x86_64 wheels. Built from source on
+the Intel runner, it links Homebrew's OpenSSL, and the PyInstaller bundle then loads an older
+OpenSSL (`Symbol not found: _SSL_get0_group_name`). The Intel-macOS binary is therefore built
+with `cryptography<49` (48.0.1 has the wheel and covers everything shorline uses), and the
+binary job now runs a real scan, not just `version`. `binary.yml` rebuilds one platform's
+binary for an existing tag and attaches it to that release. **Note.** `pip install shorline`
+on an Intel Mac compiles cryptography from source (Rust and OpenSSL needed); Docker or the
+binary avoid that.
+
