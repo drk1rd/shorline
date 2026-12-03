@@ -1,0 +1,7 @@
+# Hardened sshd
+Port 22
+PermitRootLogin no
+KexAlgorithms curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256
+Ciphers chacha20-poly1305@openssh.com,aes256-gcm@openssh.com
+Match User deploy
+    KexAlgorithms +diffie-hellman-group16-sha512
