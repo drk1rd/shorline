@@ -2,11 +2,11 @@
 "use strict";
 
 const STATUS = {
-  "pq":          { label: "Hybrid PQ",         short: "Hybrid PQ",       icon: "✓", color: "var(--good)" },
-  "pq-draft":    { label: "Obsolete PQ draft", short: "PQ draft",        icon: "!", color: "var(--warning)" },
-  "classical":   { label: "Classical only",    short: "Classical",       icon: "–", color: "var(--serious)" },
-  "tls12":       { label: "No TLS 1.3",        short: "No TLS 1.3",      icon: "×", color: "var(--critical)" },
-  "unreachable": { label: "Not measured",      short: "Not measured",    icon: "?", color: "var(--none)" },
+  "pq":          { label: "Hybrid PQ",         short: "Hybrid PQ",       icon: "dot", color: "var(--good)" },
+  "pq-draft":    { label: "Obsolete PQ draft", short: "PQ draft",        icon: "tri", color: "var(--warning)" },
+  "classical":   { label: "Classical only",    short: "Classical",       icon: "dia", color: "var(--serious)" },
+  "tls12":       { label: "No TLS 1.3",        short: "No TLS 1.3",      icon: "sq", color: "var(--critical)" },
+  "unreachable": { label: "Not measured",      short: "Not measured",    icon: "ring", color: "var(--none)" },
 };
 const ORDER = ["pq", "pq-draft", "classical", "tls12", "unreachable"];
 const EXPLAIN = {
@@ -24,9 +24,21 @@ const pct = (a, b) => (b ? (100 * a) / b : 0);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const reachable = (r) => r.status !== "unreachable";
 
+// One drawn shape per status, so status never relies on color alone (labels sit beside it too).
+const SHAPES = {
+  dot: (c) => `<circle cx="5" cy="5" r="4.5" fill="${c}"/>`,
+  tri: (c) => `<path d="M5 0.5 9.6 9.3H0.4Z" fill="${c}"/>`,
+  dia: (c) => `<path d="M5 0 10 5 5 10 0 5Z" fill="${c}"/>`,
+  sq: (c) => `<rect x="0.8" y="0.8" width="8.4" height="8.4" rx="1.2" fill="${c}"/>`,
+  ring: (c) => `<circle cx="5" cy="5" r="3.8" fill="none" stroke="${c}" stroke-width="1.8"/>`,
+};
+function mark(s, cls = "ic") {
+  const st = STATUS[s];
+  return `<svg class="${cls}" viewBox="0 0 10 10" aria-hidden="true">${SHAPES[st.icon](st.color)}</svg>`;
+}
 function statusHTML(s, short) {
   const st = STATUS[s];
-  return `<span class="status"><span class="ic" style="background:${st.color}">${st.icon}</span>${short ? st.short : st.label}</span>`;
+  return `<span class="status">${mark(s)}${short ? st.short : st.label}</span>`;
 }
 function badgeMd(d) {
   return `[![PQ key exchange](https://img.shields.io/endpoint?url=${encodeURIComponent(PAGE + "badge/" + d + ".json")})](${PAGE}?q=${encodeURIComponent(d)})`;
@@ -66,7 +78,7 @@ function renderDist(h) {
       $("dist").appendChild(seg);
     }
     $("legend").insertAdjacentHTML("beforeend",
-      `<li><span class="sw" style="background:${STATUS[s].color}"></span>${STATUS[s].label}<b>${fmt(h[s])}</b><span class="pc">${p || "–"}</span></li>`);
+      `<li>${mark(s, "sw")}${STATUS[s].label}<b>${fmt(h[s])}</b><span class="pc">${p || "–"}</span></li>`);
   }
 }
 
@@ -118,7 +130,7 @@ function renderInsights(sites) {
 
   const hold = sites.filter((r) => r.status === "classical" || r.status === "tls12").slice(0, 18);
   $("holdouts").innerHTML = hold.map((r) =>
-    `<button class="chip" data-d="${esc(r.domain)}"><span class="ic" style="background:${STATUS[r.status].color}">${STATUS[r.status].icon}</span>${esc(r.domain)} <span class="rk">#${r.rank}</span></button>`).join("");
+    `<button class="chip" data-d="${esc(r.domain)}">${mark(r.status)}${esc(r.domain)} <span class="rk">#${r.rank}</span></button>`).join("");
   $("holdouts").addEventListener("click", (e) => { const c = e.target.closest(".chip"); if (c) lookup(c.dataset.d, true); });
 }
 

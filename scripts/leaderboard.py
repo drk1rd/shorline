@@ -175,7 +175,7 @@ def summarize(snapshot: dict[str, Any]) -> dict[str, Any]:
 def badge(row: dict[str, Any]) -> dict[str, Any]:
     """shields.io endpoint JSON for one site."""
     label, color = {
-        PQ: ("hybrid PQ ✓", "brightgreen"),
+        PQ: ("hybrid PQ", "brightgreen"),
         PQ_DRAFT: ("obsolete PQ draft", "yellow"),
         CLASSICAL: ("classical only", "orange"),
         TLS12: ("no TLS 1.3", "red"),
