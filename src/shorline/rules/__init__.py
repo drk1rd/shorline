@@ -49,6 +49,9 @@ class Rule:
     guide: str | None
     examples: dict[str, list[str]] = field(default_factory=dict)
     match_comments: bool = False
+    in_strings: bool = False
+    go_packages: list[str] = field(default_factory=list)
+    go_qualifier: str = ""
     pack: str = ""
 
     @property
@@ -86,6 +89,12 @@ def rule_from_dict(d: dict[str, Any], pack: str) -> Rule:
     ast = list(d.get("ast") or [])
     if not patterns and not ast:
         raise RuleError(f"{rid}: needs patterns or ast")
+    if d.get("go_packages") and not d.get("go_qualifier"):
+        raise RuleError(f"{rid}: go_packages needs go_qualifier")
+    if d.get("go_qualifier"):
+        prefix = rf"\b{d['go_qualifier']}\."
+        if not all(p.startswith(prefix) for p in patterns):
+            raise RuleError(f"{rid}: every pattern must start with {prefix!r} to use go_qualifier")
     return Rule(
         id=rid,
         title=str(d["title"]),
@@ -106,6 +115,9 @@ def rule_from_dict(d: dict[str, Any], pack: str) -> Rule:
         guide=d.get("guide"),
         examples={k: list(v) for k, v in (d.get("examples") or {}).items()},
         match_comments=bool(d.get("match_comments", False)),
+        in_strings=bool(d.get("in_strings", False)),
+        go_packages=list(d.get("go_packages") or []),
+        go_qualifier=str(d.get("go_qualifier", "")),
         pack=pack,
     )
 

@@ -2,6 +2,8 @@
 # the dependency detector (SL-GO-MOD-001).
 
 - id: SL-GO-RSA-001
+  go_packages: [crypto/rsa]
+  go_qualifier: rsa
   title: RSA (crypto/rsa)
   languages: [go]
   extensions: &go [".go"]
@@ -12,7 +14,6 @@
   confidence: high
   patterns:
     - '\brsa\.(GenerateKey|GenerateMultiPrimeKey|EncryptOAEP|EncryptPKCS1v15|DecryptOAEP|DecryptPKCS1v15|SignPSS|SignPKCS1v15|VerifyPSS|VerifyPKCS1v15)\s*\('
-    - '\bx509\.(ParsePKCS1PrivateKey|ParsePKCS1PublicKey|MarshalPKCS1PrivateKey)\s*\('
   remediation: &rsa_rem >
     Use ML-KEM (crypto/mlkem, Go 1.24+) in a hybrid with X25519 for key establishment
     (crypto/tls does this by default via X25519MLKEM768), and plan ML-DSA (FIPS 204) for signatures.
@@ -27,7 +28,31 @@
     negative:
       - "h := sha256.Sum256(data)"
 
+- id: SL-GO-RSA-002
+  go_packages: [crypto/x509]
+  go_qualifier: x509
+  title: RSA PKCS#1 key parsing (crypto/x509)
+  languages: [go]
+  extensions: *go
+  algorithm: RSA
+  primitive: key
+  category: quantum-vulnerable
+  severity: medium
+  confidence: high
+  patterns:
+    - '\bx509\.(ParsePKCS1PrivateKey|ParsePKCS1PublicKey|MarshalPKCS1PrivateKey|MarshalPKCS1PublicKey)\s*\('
+  remediation: *rsa_rem
+  references: *rsa_refs
+  guide: docs/migration-guides/rsa.md
+  examples:
+    positive:
+      - "priv, err := x509.ParsePKCS1PrivateKey(block.Bytes)"
+    negative:
+      - "cert, err := x509.ParseCertificate(der)"
+
 - id: SL-GO-ECDSA-001
+  go_packages: [crypto/ecdsa]
+  go_qualifier: ecdsa
   title: ECDSA (crypto/ecdsa)
   languages: [go]
   extensions: *go
@@ -51,6 +76,8 @@
       - "var x ecdsaConfig"
 
 - id: SL-GO-ED25519-001
+  go_packages: [crypto/ed25519, golang.org/x/crypto/ed25519]
+  go_qualifier: ed25519
   title: Ed25519 (crypto/ed25519)
   languages: [go]
   extensions: *go
@@ -71,6 +98,8 @@
       - "const ed25519Size = 32"
 
 - id: SL-GO-ECDH-001
+  go_packages: [crypto/ecdh]
+  go_qualifier: ecdh
   title: ECDH / X25519 (crypto/ecdh)
   languages: [go]
   extensions: *go
@@ -94,6 +123,8 @@
       - "k, _ := mlkem.GenerateKey768()"
 
 - id: SL-GO-ELLIPTIC-001
+  go_packages: [crypto/elliptic]
+  go_qualifier: elliptic
   title: Elliptic curve (crypto/elliptic)
   languages: [go]
   extensions: *go
@@ -114,6 +145,8 @@
       - "curve := \"P384\""
 
 - id: SL-GO-DSA-001
+  go_packages: [crypto/dsa]
+  go_qualifier: dsa
   title: DSA (crypto/dsa)
   languages: [go]
   extensions: *go
@@ -134,6 +167,8 @@
       - "x := dsaCount + 1"
 
 - id: SL-GO-CURVE25519-001
+  go_packages: [golang.org/x/crypto/curve25519]
+  go_qualifier: curve25519
   title: X25519 (x/crypto/curve25519)
   languages: [go]
   extensions: *go
@@ -154,6 +189,8 @@
       - "const curve25519Len = 32"
 
 - id: SL-GO-SSH-001
+  go_packages: [golang.org/x/crypto/ssh]
+  go_qualifier: ssh
   title: SSH key algorithm constant (x/crypto/ssh)
   languages: [go]
   extensions: *go
@@ -204,6 +241,7 @@
       - "cfg := &tls.Config{MinVersion: tls.VersionTLS13}"
 
 - id: SL-GO-GODEBUG-001
+  in_strings: true
   title: GODEBUG disables post-quantum TLS key exchange (tlsmlkem=0)
   languages: [go]
   extensions: [".go", ".mod", ".yaml", ".yml", ".env", ".sh", ".toml", ".json", ".service"]

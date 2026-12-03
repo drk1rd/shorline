@@ -343,6 +343,7 @@
       - "const key = await importJWK(jwk);"
 
 - id: SL-JS-PQ-001
+  in_strings: true
   title: Post-quantum algorithm in use (JS)
   languages: [javascript, typescript]
   extensions: *js
