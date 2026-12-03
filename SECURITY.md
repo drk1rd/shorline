@@ -40,6 +40,14 @@ When shorline finds a private key it reports the path, key type, size and whethe
 encrypted, and nothing else. Snippets are redacted (PEM private-key blocks and long base64 runs
 are removed), and a dedicated test checks every output format for key material.
 
+## The public leaderboard
+
+`.github/workflows/leaderboard.yml` runs weekly in GitHub Actions (never on users' machines). It
+probes the Tranco top 1,000 domains listed in `leaderboard/domains.txt`, minus
+`leaderboard/optout.txt`, five at a time, with the same two connections per site as
+`shorline probe`. To opt a domain out, use the "Leaderboard opt-out" issue template or the
+private reporting form above.
+
 ## Releases
 
 Release artifacts are signed with Sigstore and carry GitHub build-provenance attestations.

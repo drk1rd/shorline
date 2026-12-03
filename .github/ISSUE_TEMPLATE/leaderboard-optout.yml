@@ -1,0 +1,18 @@
+name: Leaderboard opt-out
+description: Remove your domain from the public post-quantum readiness leaderboard.
+title: "leaderboard opt-out: "
+labels: [leaderboard-optout]
+body:
+  - type: input
+    id: domain
+    attributes:
+      label: Domain
+      placeholder: example.com
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: >
+        We add the domain to `leaderboard/optout.txt`, which stops probing it and removes it from every published
+        snapshot within 7 days. No reason needed. If you prefer not to post publicly, use GitHub's
+        private vulnerability reporting form linked from SECURITY.md.

@@ -56,3 +56,22 @@ libraries whose algorithm depends on how they're used (JWT libraries, for exampl
 
 Record non-obvious design decisions in `docs/decisions.md`: the decision, why, and the
 alternatives.
+
+## Generated files
+
+- `docs/rules.md` and `docs/migration-guides/`: `python scripts/gen_docs.py` (CI checks they
+  are current).
+- `docs/assets/demo.svg`: `python scripts/gen_demo.py`, after any change to the terminal
+  reporter or the mixed-repo fixture.
+
+## Leaderboard
+
+`scripts/leaderboard.py` collects probe data and builds the static site from `site/`. To work
+on the page without probing anything, build it from the committed snapshots:
+
+```bash
+python scripts/leaderboard.py build && python -m http.server -d _site
+```
+
+Never commit a snapshot that wasn't produced by `collect`. Every number on the page must come
+from a real probe.

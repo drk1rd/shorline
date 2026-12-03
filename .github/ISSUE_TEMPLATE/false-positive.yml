@@ -1,0 +1,28 @@
+name: False positive / false negative
+description: shorline flagged something it shouldn't, or missed something it should have.
+labels: [precision]
+body:
+  - type: input
+    id: rule
+    attributes:
+      label: Rule ID
+      description: From the finding, e.g. SL-PY-RSA-001. Leave empty for a missed finding.
+  - type: textarea
+    id: snippet
+    attributes:
+      label: Minimal snippet
+      description: The smallest code or config that reproduces it. Never paste private keys or secrets.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: shorline version
+      placeholder: shorline version

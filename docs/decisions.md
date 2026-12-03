@@ -61,14 +61,14 @@ that we can classify ("no TLS 1.3"), instead of an opaque alert. A TLS 1.3 serve
 1.3 and must send a HelloRetryRequest, because our `key_share` is empty. We never complete the
 handshake.
 
-## 8. Probe fixtures: an "older" SSH server stand-in
+## 8. Probe fixtures: genuine older SSH servers
 
-**Decision.** The "older server" SSH fixture is a local OpenSSH 10.5 sshd configured with
-`KexAlgorithms curve25519-sha256,ecdh-sha2-nistp256,diffie-hellman-group14-sha256`. The modern
-fixture is the same sshd with defaults, plus github.com. **Why.** Every public server we tried
-already offers `mlkem768x25519-sha256`, and pulling an old OpenSSH container image was out of
-scope for the first build. The parser and classifier only depend on the KEXINIT lists, which
-this reproduces exactly. **Follow-up.** Add a capture from a genuine OpenSSH 8.x/9.x server.
+**Decision.** SSH parser fixtures include stock OpenSSH 8.2p1 (`ubuntu:20.04`, no post-quantum
+method) and 8.9p1 (`ubuntu:22.04`, offers `sntrup761x25519-sha512@openssh.com` but not first),
+captured from containers, alongside OpenSSH 10.5, a classical-only 10.5 config, and github.com.
+**Why.** Every public server we tried already offers `mlkem768x25519-sha256`, so real older
+servers had to be run locally. An 8.9 server counts as PQ-ready: in SSH the **client's**
+preference order picks the method, so offering it is enough for OpenSSH ≥ 9.0 clients.
 
 ## 9. nginx/openssl/HAProxy fixers prepend, they don't replace
 
@@ -112,3 +112,27 @@ writing our own ASN.1 code.
 run as the default (root) user so they can write to the mounted workspace (SARIF, step
 summary), so `action/Dockerfile` is a two-line wrapper around the published image that sets
 `USER root`. The release workflow opens a PR that bumps its tag.
+
+## 15. The leaderboard calls the probe library, not the CLI
+
+**Decision.** `scripts/leaderboard.py collect` imports `shorline.probes.tls` directly instead
+of parsing `shorline probe --format json`. **Why.** The site needs per-site fields (status,
+negotiated group, TLS version, certificate key, which host answered) that the findings-oriented
+JSON report does not carry one-to-one, and it needs the `www.` fallback. The CLI still gained
+`--concurrency` (default 5) for anyone probing their own fleet.
+
+## 16. Leaderboard percentages count only sites that answered TLS
+
+**Decision.** Many Tranco entries are CDN or API hostnames with no website (`akamai.net`,
+`root-servers.net`). We probe `domain`, then `www.domain`, and sites that answer neither are
+shown as "not measured" and excluded from percentages. **Why.** Counting them as "not PQ-ready"
+would understate the web; counting them as ready would be invented data. The headline always
+states its denominator.
+
+## 17. Snapshots are committed; the site is generated
+
+**Decision.** Each weekly run commits `leaderboard/data/YYYY-MM-DD.json`; the site (`site/`)
+is built from those files at deploy time. An opt-out also removes the domain from past
+snapshots when the site is built. **Why.** The history is auditable in git, the trend needs no
+database, and every number on the page traces to a probe result.
+

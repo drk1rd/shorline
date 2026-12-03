@@ -8,30 +8,17 @@ One command. Zero config. Open source.
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 [![PQ readiness: A 100](https://img.shields.io/badge/PQ%20readiness-A%20100-brightgreen)](https://github.com/drk1rd/shorline)
 
-```
- shorline 0.1.0 — post-quantum readiness scan of ./my-app
+<p align="center">
+  <img src="docs/assets/demo.svg" alt="shorline scan output: a score of 12/100 (grade F), quantum-vulnerable findings in nginx and sshd configs, Python, Java and Go code, certificates and JWTs, one hard-coded algorithm, and one PQ-ready signal" width="860">
+</p>
 
- Score: 12/100  ██░░░░░░░░░░░░░░░░░░  Grade F
+<p align="center"><b>Try it now, nothing to install:</b> <code>uvx shorline scan .</code> &nbsp;·&nbsp; <code>uvx shorline probe yourdomain.com</code></p>
 
- QUANTUM-VULNERABLE (must migrate)                                            count
-  ● nginx ssl_ecdh_curve without hybrid PQ group    deploy/nginx.conf:9           1
-  ● SSH KexAlgorithms without post-quantum key ex…  deploy/sshd_config:3          1
-  ● RSA key generation                              src/auth/keys.py:11           1
-  ● tls.Config CurvePreferences without X25519ML…   src/billing/client.go:17      1
-  ● RSA-2048 certificate (CN=app.example.com)       certs/server.pem:1 (exp 2027) 1
-  ● JWT algorithm RS256 (RSA)                       config/.env.example:2         5
-  ● SSH key ssh-ed25519                             infra/ssh/host_key.pub:1      1
-  …
+## How ready is the web?
 
- NOT AGILE (hard-coded algorithm, harder to swap later)                       count
-  ○ Algorithm literal "RS256" hard-coded in 4 files src/api/tokens.ts:10          1
-
- ALREADY PQ-READY ✓                                                           count
-  ✓ Go 1.25 TLS defaults include X25519MLKEM768     go.mod:3                      1
-
- Next steps:  shorline scan . --fix   (2 config fixes available)
-              shorline explain SL-CFG-NGINX-001
-```
+shorline probes the Tranco top 1,000 sites every week and publishes the results:
+**[the post-quantum readiness leaderboard](https://drk1rd.github.io/shorline/)**.
+In the first run (2026-12-03), **420 of the 673 sites that answered HTTPS (62%) chose a hybrid post-quantum key exchange**; 151 used classical key exchange only and 102 had no TLS 1.3 at all. Every number comes from a real probe; the raw data is in [`leaderboard/data/`](leaderboard/data/).
 
 > ### Is RSA broken?
 > **No.** No public break of RSA or elliptic-curve cryptography has been demonstrated, and US
@@ -51,6 +38,7 @@ pipx install shorline
 Other options:
 
 ```bash
+uvx shorline scan .                                          # run once, no install (uv)
 pip install shorline
 pipx install git+https://github.com/drk1rd/shorline          # straight from GitHub
 docker run --rm -v "$PWD:/src" ghcr.io/drk1rd/shorline scan /src
@@ -254,8 +242,8 @@ Then run `pytest tests/test_rules_examples.py`. See [CONTRIBUTING.md](CONTRIBUTI
 
 ## Roadmap
 
-- **v0.2**: public PQ-readiness leaderboard of top sites (GitHub Pages), PyInstaller binaries
-  for every platform, more fixers.
+- **v0.2** (shipped): public PQ-readiness leaderboard, CBOM, more languages and fixers,
+  baselines, signed binaries, pre-commit.
 - **v0.3**: tree-sitter precision for JS/TS/Go/Java, alg-constant data flow, Kubernetes, Helm
   and Terraform TLS policies.
 

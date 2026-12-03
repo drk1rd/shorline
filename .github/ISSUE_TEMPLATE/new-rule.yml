@@ -1,0 +1,28 @@
+name: New rule or language
+description: Ask shorline to detect a library, API, config or language it doesn't cover yet.
+labels: [rules]
+body:
+  - type: input
+    id: target
+    attributes:
+      label: Library / API / config
+      placeholder: e.g. libsodium crypto_box, Traefik TLS options, Swift CryptoKit
+    validations:
+      required: true
+  - type: textarea
+    id: positive
+    attributes:
+      label: Code that should be flagged
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: negative
+    attributes:
+      label: Similar code that should NOT be flagged
+      render: text
+  - type: input
+    id: docs
+    attributes:
+      label: Official docs link
+      description: Rules and version claims are only added when an official source confirms them.
