@@ -29,7 +29,10 @@ jobs:
       - run: pip install build shiv
       - run: python -m build
       - name: zipapp (shiv; contains Linux x86_64 wheels of compiled deps)
-        run: shiv --compressed -c shorline -o dist-extra/shorline.pyz -p "/usr/bin/env python3" dist/*.whl
+        run: |
+          mkdir -p dist-extra
+          shiv --compressed -c shorline -o dist-extra/shorline.pyz -p "/usr/bin/env python3" dist/*.whl
+          python dist-extra/shorline.pyz version
       - uses: actions/upload-artifact@v4
         with: {name: dist, path: dist/}
       - uses: actions/upload-artifact@v4
@@ -55,7 +58,7 @@ jobs:
           - {os: ubuntu-latest, name: linux-x86_64}
           - {os: ubuntu-24.04-arm, name: linux-arm64}
           - {os: macos-latest, name: macos-arm64}
-          - {os: macos-13, name: macos-x86_64}
+          - {os: macos-15-intel, name: macos-x86_64}
           - {os: windows-latest, name: windows-x86_64}
     runs-on: ${{ matrix.os }}
     steps:
