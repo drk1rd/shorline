@@ -72,12 +72,34 @@ jobs:
         run: |
           pyinstaller --onefile --name shorline-${{ matrix.name }} \
             --collect-data shorline --collect-submodules shorline \
+            --collect-binaries tree_sitter --collect-binaries tree_sitter_javascript \
+            --collect-binaries tree_sitter_typescript --collect-binaries tree_sitter_go \
+            --collect-binaries tree_sitter_java \
             src/shorline/__main__.py
           ./dist/shorline-${{ matrix.name }}* version
+          ./dist/shorline-${{ matrix.name }}* scan tests/fixtures/mixed-repo --quiet || test $? -eq 1
       - uses: actions/upload-artifact@v4
         with:
           name: bin-${{ matrix.name }}
           path: dist/shorline-${{ matrix.name }}*
+
+  vscode:
+    needs: dist
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: package the VS Code extension
+        working-directory: editors/vscode
+        run: |
+          node --test test/lib.test.js
+          npx --yes @vscode/vsce@3 package --no-dependencies -o "shorline-vscode-${GITHUB_REF_NAME#v}.vsix"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vsix
+          path: editors/vscode/*.vsix
 
   docker:
     needs: dist
@@ -122,7 +144,7 @@ jobs:
           push-to-registry: true
 
   github-release:
-    needs: [dist, binaries, docker, pypi]
+    needs: [dist, binaries, docker, pypi, vscode]
     if: ${{ !cancelled() && needs.dist.result == 'success' }}
     runs-on: ubuntu-latest
     permissions:
@@ -136,6 +158,8 @@ jobs:
         with: {name: pyz, path: artifacts}
       - uses: actions/download-artifact@v4
         with: {pattern: "bin-*", path: artifacts, merge-multiple: true}
+      - uses: actions/download-artifact@v4
+        with: {name: vsix, path: artifacts}
       - name: checksums
         run: |
           mkdir release && find artifacts -type f -exec cp {} release/ \;

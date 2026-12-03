@@ -1,0 +1,32 @@
+{
+  "name": "shorline",
+  "displayName": "shorline: post-quantum readiness",
+  "description": "Shows RSA and elliptic-curve usage that needs a post-quantum migration, using the shorline CLI.",
+  "version": "0.3.0",
+  "publisher": "drk1rd",
+  "license": "Apache-2.0",
+  "repository": { "type": "git", "url": "https://github.com/drk1rd/shorline" },
+  "homepage": "https://github.com/drk1rd/shorline/tree/main/editors/vscode",
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Linters"],
+  "keywords": ["post-quantum", "cryptography", "security", "tls", "ml-kem"],
+  "main": "./extension.js",
+  "activationEvents": ["onStartupFinished"],
+  "contributes": {
+    "commands": [
+      { "command": "shorline.scan", "title": "shorline: Scan workspace" },
+      { "command": "shorline.explain", "title": "shorline: Explain a rule" }
+    ],
+    "configuration": {
+      "title": "shorline",
+      "properties": {
+        "shorline.path": { "type": "string", "default": "shorline", "description": "Path to the shorline executable." },
+        "shorline.args": { "type": "array", "items": { "type": "string" }, "default": [], "description": "Extra arguments for `shorline scan`, e.g. [\"--hygiene\"]." },
+        "shorline.scanOnOpen": { "type": "boolean", "default": true, "description": "Scan when the workspace opens." },
+        "shorline.scanOnSave": { "type": "boolean", "default": true, "description": "Rescan after a file is saved." },
+        "shorline.minimumSeverity": { "type": "string", "enum": ["error", "warning", "information", "hint"], "default": "hint", "description": "Hide diagnostics below this level." }
+      }
+    }
+  },
+  "scripts": { "test": "node --test test/lib.test.js" }
+}

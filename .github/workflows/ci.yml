@@ -66,6 +66,30 @@ jobs:
           name: dist
           path: dist/
 
+  vscode:
+    needs: lint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: pip install .
+      - run: shorline scan tests/fixtures/mixed-repo --format json -o /tmp/report.json || test $? -eq 1
+      - name: extension unit tests (no npm install needed)
+        working-directory: editors/vscode
+        env:
+          SHORLINE_REPORT: /tmp/report.json
+        run: |
+          node --check extension.js
+          node --test test/lib.test.js
+      - name: package the extension
+        working-directory: editors/vscode
+        run: npx --yes @vscode/vsce@3 package --no-dependencies -o shorline.vsix
+
   docker:
     needs: lint
     runs-on: ubuntu-latest
