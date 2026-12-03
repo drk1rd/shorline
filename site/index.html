@@ -10,72 +10,119 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://shorline.drk1rd.com/">
 <link rel="canonical" href="https://shorline.drk1rd.com/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230ca30c'/><path d='M9 17l5 5 9-11' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main class="viz-root">
-  <header class="top">
-    <a class="brand" href="https://github.com/drk1rd/shorline">shorline</a>
-    <nav><a href="#table">All sites</a><a href="#method">Method</a><a href="https://github.com/drk1rd/shorline">GitHub</a></nav>
+<div class="viz-root">
+  <header class="nav">
+    <div class="wrap navin">
+      <a class="brand" href="#"><span class="logo">✓</span>shorline <span class="tag">PQ leaderboard</span></a>
+      <nav>
+        <a href="#sites">Sites</a>
+        <a href="#method">Method</a>
+        <a class="gh" href="https://github.com/drk1rd/shorline">GitHub ↗</a>
+      </nav>
+    </div>
   </header>
 
-  <section class="hero">
-    <p class="eyebrow">Post-quantum readiness leaderboard · <span id="date">…</span></p>
-    <h1><span id="pct" class="big">…</span> of the top websites protect you against <em>harvest&#8209;now, decrypt&#8209;later</em>.</h1>
-    <p class="sub" id="sub">Loading measurements…</p>
-  </section>
+  <main class="wrap">
+    <!-- HERO: headline + lookup | status breakdown -->
+    <section class="hero">
+      <div class="hero-l">
+        <p class="eyebrow"><span class="dot"></span><span id="date">Loading…</span></p>
+        <h1><span id="pct" class="big">–</span> of the top websites already protect you against <em>harvest&#8209;now, decrypt&#8209;later</em>.</h1>
+        <p class="sub" id="sub"></p>
+        <form class="lookup" id="lookup" autocomplete="off">
+          <input id="lq" type="text" placeholder="Look up a site, e.g. github.com" aria-label="Look up a site" spellcheck="false">
+          <button type="submit">Check</button>
+          <ul id="suggest" class="suggest" hidden></ul>
+        </form>
+        <div id="result" class="result" hidden></div>
+      </div>
 
-  <section class="card">
-    <h2>How the top sites negotiate keys today</h2>
-    <div id="dist" class="dist" role="img"></div>
-    <ul id="legend" class="legend"></ul>
-  </section>
+      <div class="hero-r card">
+        <div class="card-h"><h2>Tranco top 1,000, by key exchange</h2></div>
+        <div id="dist" class="dist" role="img"></div>
+        <ul id="legend" class="legend"></ul>
+      </div>
+    </section>
 
-  <section class="card">
-    <h2>Share of reachable sites using hybrid post-quantum key exchange</h2>
-    <div id="trend" class="trend"></div>
-    <p class="note" id="trend-note"></p>
-  </section>
+    <!-- INSIGHT GRID -->
+    <section class="grid">
+      <div class="card">
+        <div class="card-h"><h2>Adoption by rank</h2><span class="hint">share of reachable sites with hybrid PQ</span></div>
+        <div id="tiers" class="bars"></div>
+      </div>
+      <div class="card">
+        <div class="card-h"><h2>Which hybrid group</h2><span class="hint">among hybrid PQ sites</span></div>
+        <div id="groups" class="bars"></div>
+      </div>
+      <div class="card">
+        <div class="card-h"><h2>Certificates</h2><span class="hint">signature keys, reachable sites</span></div>
+        <div id="certs" class="bars"></div>
+        <p class="note" id="cert-note"></p>
+      </div>
+    </section>
 
-  <section class="card" id="table">
-    <div class="tablebar">
-      <h2>Every site</h2>
-      <input id="q" type="search" placeholder="Search a domain…" aria-label="Search a domain">
-      <select id="f" aria-label="Filter by status">
-        <option value="">All statuses</option>
-      </select>
-    </div>
-    <div class="tablewrap">
-      <table>
-        <thead><tr><th>#</th><th>Site</th><th>Key exchange</th><th>Group</th><th>Certificate</th><th></th></tr></thead>
-        <tbody id="rows"></tbody>
-      </table>
-    </div>
-    <p class="note" id="count"></p>
-  </section>
+    <section class="grid two">
+      <div class="card">
+        <div class="card-h"><h2>Biggest sites still on classical key exchange</h2><span class="hint">by Tranco rank</span></div>
+        <div id="holdouts" class="chips"></div>
+      </div>
+      <div class="card">
+        <div class="card-h"><h2>Trend</h2><span class="hint" id="trend-note"></span></div>
+        <div id="trend" class="trend"></div>
+      </div>
+    </section>
 
-  <section class="card prose" id="method">
-    <h2>Method</h2>
-    <p>Each week a GitHub Actions job probes the Tranco top 1,000 domains (falling back to
-      <code>www.</code> when the bare domain has no HTTPS) with
-      <a href="https://github.com/drk1rd/shorline"><code>shorline probe</code></a>. The probe sends one
-      TLS ClientHello with an <strong>empty key share</strong>, so a TLS 1.3 server must answer with a
-      HelloRetryRequest naming the group it prefers. A second, ordinary handshake reads the
-      certificate. That is less traffic than one browser visit, and it shows only what any browser sees.</p>
-    <p><strong>Hybrid PQ</strong> means the server chose a standardized hybrid group with ML-KEM
-      (X25519MLKEM768, SecP256r1MLKEM768 or SecP384r1MLKEM1024), so recorded traffic stays private
-      even if a large quantum computer appears later. Percentages count only sites that answered
-      TLS on port 443. Certificates (signatures) are shown for context: they matter less urgently,
-      because a signature can't be forged after the fact.</p>
-    <p>No public break of RSA or elliptic-curve cryptography has been demonstrated. This page
-      measures preparation, not vulnerability.
-      <a href="https://github.com/drk1rd/shorline/tree/main/leaderboard/data">Raw data</a> ·
-      <a href="https://github.com/drk1rd/shorline/blob/main/leaderboard/optout.txt">Opt out</a></p>
-    <p>Check your own server: <code>pipx run shorline probe yourdomain.com</code></p>
-  </section>
+    <!-- TABLE -->
+    <section class="card" id="sites">
+      <div class="tablebar">
+        <h2>All 1,000 sites</h2>
+        <div class="filters" id="filters" role="group" aria-label="Filter by status"></div>
+        <input id="q" type="search" placeholder="Filter…" aria-label="Filter sites">
+      </div>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>#</th><th>Site</th><th>Key exchange</th><th class="hide-s">Group</th><th class="hide-s">Certificate</th><th></th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+      <div class="pager">
+        <span id="count" class="note"></span>
+        <div><button id="prev" class="btn">← Prev</button><button id="next" class="btn">Next →</button></div>
+      </div>
+    </section>
 
-  <footer>Built with <a href="https://github.com/drk1rd/shorline">shorline</a> · Apache-2.0 · No cookies, no analytics.</footer>
-</main>
+    <!-- METHOD + CTA -->
+    <section class="grid two" id="method">
+      <details class="card prose" open>
+        <summary><h2>How this is measured</h2></summary>
+        <p>Every Monday a GitHub Actions job probes the <a href="https://tranco-list.eu/">Tranco</a> top 1,000
+          (falling back to <code>www.</code>) with <code>shorline probe</code>. It sends one TLS ClientHello with an
+          <strong>empty key share</strong>, so a TLS 1.3 server must reply with a HelloRetryRequest naming the group it
+          prefers. A second, ordinary handshake reads the certificate: less traffic than one browser visit.</p>
+        <p><strong>Hybrid PQ</strong> = the server chose X25519MLKEM768, SecP256r1MLKEM768 or SecP384r1MLKEM1024.
+          Percentages count only sites that answered HTTPS. No public break of RSA or elliptic-curve cryptography has been
+          demonstrated; this page measures preparation, not vulnerability.</p>
+        <p class="links"><a href="https://github.com/drk1rd/shorline/tree/main/leaderboard/data">Raw data</a>
+          <a href="https://github.com/drk1rd/shorline/issues/new?template=leaderboard-optout.yml">Opt out</a>
+          <a href="https://github.com/drk1rd/shorline/blob/main/leaderboard/README.md">Data format</a></p>
+      </details>
+      <div class="card cta">
+        <h2>Check your own code and servers</h2>
+        <p>shorline finds RSA and elliptic-curve usage in code, dependencies, configs, keys and certificates, and
+          writes config fixes. Offline, open source, no telemetry.</p>
+        <div class="cmd"><code>uvx shorline scan .</code><button class="btn copy" data-copy="uvx shorline scan .">Copy</button></div>
+        <div class="cmd"><code>uvx shorline probe yourdomain.com</code><button class="btn copy" data-copy="uvx shorline probe yourdomain.com">Copy</button></div>
+        <a class="btn primary" href="https://github.com/drk1rd/shorline">Star on GitHub ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">Built with <a href="https://github.com/drk1rd/shorline">shorline</a> · Apache-2.0 · No cookies, no analytics, no third-party requests.</footer>
+</div>
 <div id="tip" class="tip" hidden></div>
 <script src="app.js"></script>
 </body>
