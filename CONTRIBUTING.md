@@ -1,0 +1,58 @@
+# Contributing to shorline
+
+Thanks for helping. Small, focused pull requests with tests are easiest to review.
+
+## Setup
+
+```bash
+git clone https://github.com/drk1rd/shorline && cd shorline
+python -m venv .venv && . .venv/bin/activate
+pip install -e '.[dev]'
+pytest
+```
+
+Before you push:
+
+```bash
+ruff check src tests && ruff format --check src tests
+mypy
+pytest --cov
+python scripts/gen_docs.py --check     # docs/rules.md and docs/migration-guides are generated
+shorline scan . --fail-on low          # dogfood: shorline must stay clean on itself
+```
+
+## Add a code rule (about 10 minutes)
+
+1. Pick the language pack in `src/shorline/rules/<language>.yaml`.
+2. Add a rule with a unique `SL-<LANG>-<ALGO>-NNN` id, a `category`
+   (`quantum-vulnerable` / `pq-ready` / `not-agile` / `classical-weak`), a `severity`, and
+   `patterns` (Python regex, searched per file). For Python, prefer `ast:` globs of
+   fully-qualified call names. `patterns` then act as the fallback for files that don't parse.
+3. Add at least one `examples.positive` and one `examples.negative` snippet.
+4. Point `guide:` at an existing page in `docs/migration-guides/`, or add one in
+   `src/shorline/guides/` and run `python scripts/gen_docs.py`.
+5. Run `pytest tests/test_rules_examples.py`.
+
+Optional fields: `exclude_patterns` (ignore a match if its line matches),
+`unless_file_matches` (skip the whole file if any of these match), `filenames` (exact names such
+as `Dockerfile`), `match_comments: true` (don't downgrade matches in comments, for directives
+like `//go:debug`).
+
+## Add a dependency signal
+
+Add a line to `src/shorline/rules/dependencies.yaml`. `category: config-dependent` is for
+libraries whose algorithm depends on how they're used (JWT libraries, for example).
+
+## Accuracy rules for docs and remediation text
+
+- Never claim RSA or ECC has been broken. Be calm and practical.
+- Every version claim (OpenSSL, Go, OpenSSH, .NET, Java, Bouncy Castle, Node) must be checked
+  against official release notes and linked. If you can't verify it, write "check that your
+  version supports X" instead.
+- Recommend hybrid by default, and well-reviewed libraries only. Never suggest implementing
+  ML-KEM or ML-DSA yourself.
+
+## Decisions
+
+Record non-obvious design decisions in `docs/decisions.md`: the decision, why, and the
+alternatives.
