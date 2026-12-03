@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/drk1rd/shorline/blob/main/docs/schema/report.schema.json",
+  "title": "shorline JSON report",
+  "type": "object",
+  "required": ["tool", "version", "schema_version", "scanned_path", "timestamp", "score", "grade", "summary", "findings"],
+  "additionalProperties": false,
+  "properties": {
+    "tool": {"const": "shorline"},
+    "version": {"type": "string"},
+    "schema_version": {"const": "1"},
+    "scanned_path": {"type": "string"},
+    "timestamp": {"type": "string", "format": "date-time"},
+    "score": {"type": "integer", "minimum": 0, "maximum": 100},
+    "grade": {"enum": ["A", "B", "C", "D", "F"]},
+    "files_scanned": {"type": "integer", "minimum": 0},
+    "suppressed": {"type": "integer", "minimum": 0},
+    "summary": {
+      "type": "object",
+      "required": ["total", "by_category", "by_severity"],
+      "additionalProperties": false,
+      "properties": {
+        "total": {"type": "integer", "minimum": 0},
+        "by_category": {"type": "object", "additionalProperties": {"type": "integer"}, "propertyNames": {"$ref": "#/$defs/category"}},
+        "by_severity": {"type": "object", "additionalProperties": {"type": "integer"}, "propertyNames": {"$ref": "#/$defs/severity"}}
+      }
+    },
+    "findings": {"type": "array", "items": {"$ref": "#/$defs/finding"}},
+    "warnings": {"type": "array", "items": {"type": "string"}}
+  },
+  "$defs": {
+    "category": {"enum": ["quantum-vulnerable", "not-agile", "pq-ready", "classical-weak", "info", "secret"]},
+    "severity": {"enum": ["critical", "high", "medium", "low", "info"]},
+    "location": {
+      "type": "object",
+      "required": ["path", "line", "column", "snippet"],
+      "additionalProperties": false,
+      "properties": {
+        "path": {"type": "string"},
+        "line": {"type": ["integer", "null"], "minimum": 1},
+        "column": {"type": ["integer", "null"], "minimum": 1},
+        "snippet": {"type": ["string", "null"], "maxLength": 200}
+      }
+    },
+    "finding": {
+      "type": "object",
+      "required": ["rule_id", "title", "category", "severity", "algorithm", "primitive", "location", "target", "detector", "confidence", "fix_available", "remediation", "references", "fingerprint"],
+      "additionalProperties": false,
+      "properties": {
+        "rule_id": {"type": "string", "pattern": "^SL-[A-Z0-9-]+$"},
+        "title": {"type": "string"},
+        "category": {"$ref": "#/$defs/category"},
+        "severity": {"$ref": "#/$defs/severity"},
+        "algorithm": {"type": "string"},
+        "primitive": {"type": "string"},
+        "location": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/location"}]},
+        "target": {"type": ["string", "null"]},
+        "detector": {"type": "string"},
+        "confidence": {"enum": ["high", "medium", "low"]},
+        "fix_available": {"type": "boolean"},
+        "remediation": {"type": "string"},
+        "references": {"type": "array", "items": {"type": "string"}},
+        "tags": {"type": "array", "items": {"type": "string"}},
+        "guide": {"type": ["string", "null"]},
+        "details": {"type": "object"},
+        "fingerprint": {"type": "string", "pattern": "^[0-9a-f]{32}$"}
+      }
+    }
+  }
+}
