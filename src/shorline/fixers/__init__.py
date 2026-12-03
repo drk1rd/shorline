@@ -8,9 +8,16 @@ from shorline.fixers.base import FileFix, Fixer
 from shorline.fixers.nginx import NginxFixer
 from shorline.fixers.openssl_cnf import HaproxyFixer, OpensslCnfFixer
 from shorline.fixers.sshd import SshdFixer
+from shorline.fixers.terraform import TerraformFixer
 from shorline.models import Finding
 
-FIXERS: list[Fixer] = [NginxFixer(), SshdFixer(), OpensslCnfFixer(), HaproxyFixer()]
+FIXERS: list[Fixer] = [
+    NginxFixer(),
+    SshdFixer(),
+    OpensslCnfFixer(),
+    HaproxyFixer(),
+    TerraformFixer(),
+]
 
 
 def fixer_for(rule_id: str) -> Fixer | None:

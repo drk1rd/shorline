@@ -21,6 +21,30 @@ OPENSSL_35 = "https://github.com/openssl/openssl/releases/tag/openssl-3.5.0"
 OPENSSH_REL = "https://www.openssh.com/releasenotes.html"
 GO_124 = "https://go.dev/doc/go1.24"
 
+AWS_ELB_POLICIES = (
+    "https://docs.aws.amazon.com/elasticloadbalancing/latest/application/describe-ssl-policies.html"
+)
+AWS_NLB_POLICIES = (
+    "https://docs.aws.amazon.com/elasticloadbalancing/latest/network/describe-ssl-policies.html"
+)
+AWS_APIGW_POLICIES = "https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-security-policies-list.html"
+AWS_CLOUDFRONT_PQ = "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/secure-connections-supported-viewer-protocols-ciphers.html"
+AWS_ACM_KEYS = (
+    "https://docs.aws.amazon.com/acm/latest/userguide/acm-certificate-characteristics.html"
+)
+AWS_KMS_SPECS = (
+    "https://docs.aws.amazon.com/kms/latest/developerguide/symm-asymm-choose-key-spec.html"
+)
+GCP_LB_PQ = "https://docs.cloud.google.com/load-balancing/docs/post-quantum-tls"
+GCP_KMS_ALGS = "https://docs.cloud.google.com/kms/docs/algorithms"
+TF_TLS_KEY = (
+    "https://registry.terraform.io/providers/hashicorp/tls/latest/docs/resources/private_key"
+)
+CERT_MANAGER_API = "https://cert-manager.io/docs/reference/api-docs/"
+TRAEFIK_35 = "https://github.com/traefik/traefik/blob/v3.5.0/CHANGELOG.md"
+ISTIO_127 = "https://istio.io/latest/news/releases/1.27.x/announcing-1.27/change-notes/"
+ISTIO_MESH = "https://istio.io/latest/docs/reference/config/istio.mesh.v1alpha1/"
+
 TLS_KEX_REMEDIATION = (
     "Enable the hybrid key exchange X25519MLKEM768 (ML-KEM-768 combined with X25519). "
     "Key exchange is the urgent part: traffic recorded today could be decrypted later "
@@ -556,6 +580,235 @@ _RULES = [
         SSH_HOSTKEY_REMEDIATION,
         "ssh",
         (OPENSSH_REL,),
+    ),
+    # --- infrastructure as code (iac detector) ---
+    _r(
+        "SL-TF-AWS-LB-001",
+        "Load balancer TLS policy without hybrid PQ key exchange",
+        QV,
+        H,
+        "ECDH",
+        "key-exchange",
+        "Use an ELB security policy with hybrid post-quantum key exchange (names containing "
+        "'-PQ-', e.g. ELBSecurityPolicy-TLS13-1-2-Res-PQ-2025-09, which AWS recommends). "
+        "--fix switches TLS13-*-2021-06 policies to their -PQ-2025-09 counterpart with the same "
+        "minimum TLS version; for older policies pick one after checking client compatibility.",
+        "infrastructure",
+        (AWS_ELB_POLICIES, AWS_NLB_POLICIES),
+        fixable=True,
+    ),
+    _r(
+        "SL-TF-AWS-LB-002",
+        "HTTPS/TLS listener without ssl_policy (API default ELBSecurityPolicy-2016-08 has no PQ)",
+        QV,
+        M,
+        "ECDH",
+        "key-exchange",
+        "Set ssl_policy explicitly. Listeners created through the API, CLI or CloudFormation "
+        "default to ELBSecurityPolicy-2016-08 (no TLS 1.3, no hybrid key exchange); "
+        "ELBSecurityPolicy-TLS13-1-2-Res-PQ-2025-09 is AWS's recommended policy.",
+        "infrastructure",
+        (AWS_ELB_POLICIES,),
+    ),
+    _r(
+        "SL-TF-AWS-LB-003",
+        "Load balancer TLS policy with hybrid PQ key exchange",
+        PQ,
+        I_,
+        "X25519MLKEM768",
+        "key-exchange",
+        "Hybrid post-quantum key exchange is configured.",
+        "infrastructure",
+        (AWS_ELB_POLICIES,),
+    ),
+    _r(
+        "SL-TF-AWS-APIGW-001",
+        "API Gateway security policy without hybrid PQ key exchange",
+        QV,
+        M,
+        "ECDH",
+        "key-exchange",
+        "Regional and private APIs can use SecurityPolicy_TLS13_1_2_PQ_2025_09 (or the PFS / FIPS "
+        "PQ variants). Edge-optimized endpoints have no PQ-named policy.",
+        "infrastructure",
+        (AWS_APIGW_POLICIES,),
+    ),
+    _r(
+        "SL-TF-AWS-APIGW-002",
+        "API Gateway security policy with hybrid PQ key exchange",
+        PQ,
+        I_,
+        "X25519MLKEM768",
+        "key-exchange",
+        "Hybrid post-quantum key exchange is configured.",
+        "infrastructure",
+        (AWS_APIGW_POLICIES,),
+    ),
+    _r(
+        "SL-TF-AWS-CF-001",
+        "CloudFront negotiates hybrid PQ key exchange with viewers (TLS 1.3, automatic)",
+        PQ,
+        I_,
+        "X25519MLKEM768",
+        "key-exchange",
+        "CloudFront enables X25519MLKEM768 and SecP256r1MLKEM768 for TLS 1.3 viewers on every "
+        "security policy; nothing to configure.",
+        "infrastructure",
+        (AWS_CLOUDFRONT_PQ,),
+    ),
+    _r(
+        "SL-TF-AWS-ACM-001",
+        "ACM certificate with a quantum-vulnerable key",
+        QV,
+        L,
+        "RSA",
+        "certificate",
+        "ACM offers no ML-DSA certificates yet (RSA_2048 is the default). Nothing to change "
+        "today: certificates are replaced on renewal. Prefer EC_prime256v1 for smaller keys.",
+        "certificates",
+        (AWS_ACM_KEYS,),
+    ),
+    _r(
+        "SL-TF-AWS-KMS-001",
+        "KMS asymmetric key with a quantum-vulnerable key spec",
+        QV,
+        M,
+        "RSA",
+        "signature",
+        "For new signing keys that must stay trustworthy for years, consider ML_DSA_65 "
+        "(AWS KMS supports ML_DSA_44/65/87). " + SIG_REMEDIATION,
+        "infrastructure",
+        (AWS_KMS_SPECS, FIPS_204),
+    ),
+    _r(
+        "SL-TF-AWS-KMS-002",
+        "KMS key with a post-quantum key spec",
+        PQ,
+        I_,
+        "ML-DSA",
+        "signature",
+        "Post-quantum KMS key.",
+        "infrastructure",
+        (AWS_KMS_SPECS,),
+    ),
+    _r(
+        "SL-TF-GCP-SSL-001",
+        "Google Cloud SSL policy defers post-quantum key exchange",
+        QV,
+        H,
+        "ECDH",
+        "key-exchange",
+        'post_quantum_key_exchange = "DEFERRED" turns off X25519MLKEM768 on Google Cloud load '
+        "balancers until October 2027. Remove it (DEFAULT enables PQ) or set ENABLED.",
+        "infrastructure",
+        (GCP_LB_PQ,),
+    ),
+    _r(
+        "SL-TF-GCP-SSL-002",
+        "Google Cloud SSL policy enables post-quantum key exchange",
+        PQ,
+        I_,
+        "X25519MLKEM768",
+        "key-exchange",
+        "Hybrid post-quantum key exchange is enabled.",
+        "infrastructure",
+        (GCP_LB_PQ,),
+    ),
+    _r(
+        "SL-TF-GCP-KMS-001",
+        "Cloud KMS key with a quantum-vulnerable algorithm",
+        QV,
+        M,
+        "RSA",
+        "signature",
+        "Cloud KMS offers PQ_SIGN_ML_DSA_44/65/87 and SLH-DSA signing, and ML_KEM_768/1024 and "
+        "KEM_XWING key encapsulation. " + SIG_REMEDIATION,
+        "infrastructure",
+        (GCP_KMS_ALGS, FIPS_204),
+    ),
+    _r(
+        "SL-TF-GCP-KMS-002",
+        "Cloud KMS key with a post-quantum algorithm",
+        PQ,
+        I_,
+        "ML-DSA",
+        "signature",
+        "Post-quantum Cloud KMS key.",
+        "infrastructure",
+        (GCP_KMS_ALGS,),
+    ),
+    _r(
+        "SL-TF-TLS-001",
+        "Terraform tls_private_key with a quantum-vulnerable algorithm",
+        QV,
+        M,
+        "RSA",
+        "key",
+        "The hashicorp/tls provider only supports RSA, ECDSA and ED25519. Keys generated this "
+        "way also end up in Terraform state; prefer a managed key service, and plan ML-DSA "
+        "where the consumer supports it. " + SIG_REMEDIATION,
+        "infrastructure",
+        (TF_TLS_KEY,),
+    ),
+    _r(
+        "SL-K8S-CERTMGR-001",
+        "cert-manager Certificate with a quantum-vulnerable key",
+        QV,
+        L,
+        "RSA",
+        "certificate",
+        "cert-manager releases support RSA (the default, 2048-bit), ECDSA and Ed25519 keys; "
+        "ML-DSA is not in a release yet. Nothing urgent: certificates rotate on renewal. "
+        "ECDSA P-256 is the smaller, faster choice today.",
+        "certificates",
+        (CERT_MANAGER_API,),
+    ),
+    _r(
+        "SL-K8S-TRAEFIK-001",
+        "Traefik curvePreferences without X25519MLKEM768",
+        QV,
+        H,
+        "ECDH",
+        "key-exchange",
+        "An explicit curvePreferences list replaces Traefik's default. Add X25519MLKEM768 first "
+        "(Traefik >= 3.5), or remove the list to use the default.",
+        "infrastructure",
+        (TRAEFIK_35,),
+    ),
+    _r(
+        "SL-K8S-TRAEFIK-002",
+        "Traefik curvePreferences include X25519MLKEM768",
+        PQ,
+        I_,
+        "X25519MLKEM768",
+        "key-exchange",
+        "Hybrid post-quantum key exchange is configured.",
+        "infrastructure",
+        (TRAEFIK_35,),
+    ),
+    _r(
+        "SL-K8S-ISTIO-001",
+        "Istio tlsDefaults.ecdhCurves without X25519MLKEM768",
+        QV,
+        H,
+        "ECDH",
+        "key-exchange",
+        "Add X25519MLKEM768 to meshConfig.tlsDefaults.ecdhCurves (Istio >= 1.26) for gateways, "
+        "or set COMPLIANCE_POLICY=pqc (Istio >= 1.27) to require TLS 1.3 with X25519MLKEM768 "
+        "on mTLS, gateways and xDS.",
+        "infrastructure",
+        (ISTIO_MESH, ISTIO_127),
+    ),
+    _r(
+        "SL-K8S-ISTIO-002",
+        "Istio post-quantum key exchange configured",
+        PQ,
+        I_,
+        "X25519MLKEM768",
+        "key-exchange",
+        "Hybrid post-quantum key exchange is configured.",
+        "infrastructure",
+        (ISTIO_MESH, ISTIO_127),
     ),
 ]
 

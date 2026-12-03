@@ -16,6 +16,7 @@ from shorline.detectors.base import Detector, decode, is_test_path
 from shorline.detectors.code_rules import CodeRulesDetector
 from shorline.detectors.configs import ConfigsDetector
 from shorline.detectors.dependencies import DependenciesDetector
+from shorline.detectors.iac import IacDetector
 from shorline.detectors.jwt import JwtDetector
 from shorline.detectors.keys_certs import KeysCertsDetector
 from shorline.models import CONFIDENCE_RANK, Category, Finding, ScanResult
@@ -49,6 +50,7 @@ def build_detectors(disabled: Iterable[str] = ()) -> list[Detector]:
         DependenciesDetector(),
         KeysCertsDetector(),
         ConfigsDetector(),
+        IacDetector(),
         JwtDetector(),
         AgilityDetector(),
     ]

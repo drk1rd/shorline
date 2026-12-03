@@ -1,0 +1,14 @@
+apiVersion: install.istio.io/v1alpha1
+kind: IstioOperator
+spec:
+  meshConfig:
+    tlsDefaults:
+      ecdhCurves:
+        - P-256
+        - P-384
+  components:
+    pilot:
+      k8s:
+        env:
+          - name: COMPLIANCE_POLICY
+            value: pqc
