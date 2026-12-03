@@ -87,3 +87,12 @@ python scripts/leaderboard.py build && python -m http.server -d _site
 
 Never commit a snapshot that wasn't produced by `collect`. Every number on the page must come
 from a real probe.
+
+## Releasing
+
+1. Bump `__version__` in `src/shorline/__init__.py` and the changelog, push, wait for CI.
+2. Tag `vX.Y.Z` and push the tag. `release.yml` publishes PyPI, GHCR, binaries, the `.vsix`
+   and the GitHub Release, and opens a PR pointing `action/Dockerfile` at the new image.
+3. Merge that PR, then move the major tag the GitHub Action uses:
+   `git tag -fa v0 -m "v0" && git push -f origin v0` (the release workflow ignores `v0`).
+
