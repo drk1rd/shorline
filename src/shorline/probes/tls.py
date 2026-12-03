@@ -318,13 +318,15 @@ def fetch_certificate(host: str, port: int, timeout: float) -> tuple[x509.Certif
     ctx = ssl.create_default_context()
     verified = True
     try:
-        der = _get_cert(ctx, host, port, timeout)
-    except ssl.SSLCertVerificationError:
-        verified = False
-        ctx = ssl.create_default_context()
-        ctx.check_hostname = False
-        ctx.verify_mode = ssl.CERT_NONE
-        der = _get_cert(ctx, host, port, timeout)
+        try:
+            der = _get_cert(ctx, host, port, timeout)
+        except ssl.SSLCertVerificationError:
+            # Read the certificate anyway (reported as SL-TLS-006), on a fresh connection.
+            verified = False
+            ctx = ssl.create_default_context()
+            ctx.check_hostname = False
+            ctx.verify_mode = ssl.CERT_NONE
+            der = _get_cert(ctx, host, port, timeout)
     except (OSError, ssl.SSLError) as exc:
         raise ProbeError(f"TLS handshake failed: {exc}") from exc
     try:

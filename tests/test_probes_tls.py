@@ -173,3 +173,21 @@ def test_probe_reports_errors(monkeypatch):
     monkeypatch.setattr(T.socket, "create_connection", lambda *a, **k: FakeSock([]))
     with pytest.raises(ProbeError, match="without a response"):
         T.probe_kex("h", 1, 0.1)
+
+
+def test_fetch_certificate_retry_timeout_is_probe_error(monkeypatch):
+    """An untrusted certificate triggers an unverified retry; a timeout there must not escape."""
+    import ssl
+
+    calls = []
+
+    def fake_get_cert(ctx, host, port, timeout):
+        calls.append(ctx.verify_mode)
+        if len(calls) == 1:
+            raise ssl.SSLCertVerificationError("self-signed")
+        raise TimeoutError("The handshake operation timed out")
+
+    monkeypatch.setattr(T, "_get_cert", fake_get_cert)
+    with pytest.raises(ProbeError, match="timed out"):
+        T.fetch_certificate("h", 443, 1.0)
+    assert calls == [ssl.CERT_REQUIRED, ssl.CERT_NONE]

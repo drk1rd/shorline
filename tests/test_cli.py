@@ -185,8 +185,37 @@ def test_probe_targets_file_and_errors(tmp_path, monkeypatch):
     f = tmp_path / "hosts.txt"
     f.write_text("# comment\na.example\n\nb.example:8443  # inline\n")
     r = run("probe", "--targets", str(f), "-f", "json")
-    assert calls == [("a.example", 443), ("b.example", 8443)]
+    assert sorted(calls) == [("a.example", 443), ("b.example", 8443)]
     assert r.exit_code == 3
+
+
+def test_probe_concurrency_keeps_input_order(monkeypatch):
+    import threading
+    import time
+
+    from shorline.catalog import finding
+
+    active, peak, lock = [0], [0], threading.Lock()
+
+    def fake_tls(host, port, timeout):
+        with lock:
+            active[0] += 1
+            peak[0] = max(peak[0], active[0])
+        time.sleep(0.05 if host == "a.example" else 0.01)  # first target finishes last
+        with lock:
+            active[0] -= 1
+        return tls_probe.TlsProbeReport(
+            f"{host}:{port}", None, [finding("SL-TLS-002", "tls-probe", target=host)], None, []
+        )
+
+    monkeypatch.setattr(tls_probe, "probe", fake_tls)
+    hosts = ["a.example", "b.example", "c.example", "d.example"]
+    r = run("probe", *hosts, "-c", "2", "-f", "json")
+    targets = [f["target"] for f in json.loads(r.stdout)["findings"]]
+    assert targets == hosts
+    assert peak[0] == 2
+    assert run("probe", "a.example", "-c", "0").exit_code == 2
+    assert run("probe", "a.example", "-c", "17").exit_code == 2
 
 
 def test_should_fail():

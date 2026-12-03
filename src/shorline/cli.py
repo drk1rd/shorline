@@ -249,6 +249,9 @@ def probe(
     ] = None,
     output: Annotated[Path | None, typer.Option("--output", "-o")] = None,
     fail_on: Annotated[str, typer.Option("--fail-on")] = "none",
+    concurrency: Annotated[
+        int, typer.Option("--concurrency", "-c", help="Targets probed at once (1-16).")
+    ] = 5,
 ) -> None:
     """Probe live TLS / SSH servers you name for post-quantum key exchange. The only networked command."""
     from shorline.probes import ProbeError, parse_target
@@ -274,6 +277,8 @@ def probe(
         raise _usage(f"--fail-on must be one of {', '.join(FAIL_LEVELS)}")
     if timeout <= 0:
         raise _usage("--timeout must be > 0")
+    if not 1 <= concurrency <= 16:
+        raise _usage("--concurrency must be between 1 and 16")
     parsed = []
     for t in items:
         try:
@@ -284,13 +289,18 @@ def probe(
     fmt = format or ("terminal" if (_stdout_is_tty() and output is None) else "json")
     findings: list[Finding] = []
     errors: list[str] = []
+    from concurrent.futures import ThreadPoolExecutor
+
+    def run(t: tuple[str, str, int]) -> ssh_probe.SshProbeReport | tls_probe.TlsProbeReport:
+        scheme, host, port = t
+        if scheme == "ssh":
+            return ssh_probe.probe(host, port, timeout)
+        return tls_probe.probe(host, port, timeout)
+
+    with ThreadPoolExecutor(max_workers=min(concurrency, len(parsed))) as pool:
+        results = list(pool.map(run, parsed))  # keeps input order
     reports = []
-    for scheme, host, port in parsed:
-        rep = (
-            ssh_probe.probe(host, port, timeout)
-            if scheme == "ssh"
-            else tls_probe.probe(host, port, timeout)
-        )
+    for (scheme, _, _), rep in zip(parsed, results, strict=True):
         reports.append((scheme, rep))
         findings.extend(rep.findings)
         errors.extend(f"{rep.target}: {e}" for e in rep.errors)
