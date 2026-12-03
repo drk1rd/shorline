@@ -1,0 +1,51 @@
+name: release-assets
+
+# Manual recovery: publish the GitHub Release for an existing tag from the artifacts of a
+# release run whose github-release job failed (PyPI, Docker and binaries already succeeded).
+# The files are the ones that run built; this job only checksums, signs and uploads them.
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Existing tag, e.g. v0.1.0"
+        required: true
+      run_id:
+        description: "ID of the release run that built the artifacts"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  github-release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: read
+      id-token: write
+    steps:
+      - name: download dist, pyz and binaries from run ${{ inputs.run_id }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p release
+          for name in dist pyz bin-linux-x86_64 bin-linux-arm64 bin-macos-arm64 bin-macos-x86_64 bin-windows-x86_64; do
+            gh run download "${{ inputs.run_id }}" -R "${{ github.repository }}" -n "$name" -D "dl/$name"
+          done
+          find dl -type f -exec cp {} release/ \;
+          ls -la release
+      - name: check the tag and the built version agree
+        run: |
+          v="${{ inputs.tag }}"; v="${v#v}"
+          ls release/shorline-${v}-py3-none-any.whl release/shorline-${v}.tar.gz
+      - name: checksums
+        run: cd release && sha256sum * > SHA256SUMS && cat SHA256SUMS
+      - uses: sigstore/gh-action-sigstore-python@v3.0.0
+        with:
+          inputs: ./release/*.whl ./release/*.tar.gz ./release/shorline.pyz
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ inputs.tag }}
+          files: release/*
+          generate_release_notes: true

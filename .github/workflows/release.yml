@@ -106,6 +106,9 @@ jobs:
             type=raw,value=latest
       - id: push
         uses: docker/build-push-action@v6
+        env:
+          # The build-record artifact breaks "download all artifacts" in github-release.
+          DOCKER_BUILD_RECORD_UPLOAD: false
         with:
           context: .
           platforms: linux/amd64,linux/arm64
@@ -128,7 +131,11 @@ jobs:
       attestations: write
     steps:
       - uses: actions/download-artifact@v4
-        with: {path: artifacts, merge-multiple: true}
+        with: {name: dist, path: artifacts}
+      - uses: actions/download-artifact@v4
+        with: {name: pyz, path: artifacts}
+      - uses: actions/download-artifact@v4
+        with: {pattern: "bin-*", path: artifacts, merge-multiple: true}
       - name: checksums
         run: |
           mkdir release && find artifacts -type f -exec cp {} release/ \;
