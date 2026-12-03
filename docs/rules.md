@@ -2,7 +2,7 @@
 
 # Rules
 
-112 rules. Run `shorline explain <RULE_ID>` for the full migration guide.
+132 rules. Run `shorline explain <RULE_ID>` for the full migration guide.
 
 | Rule | Title | Category | Severity | Guide |
 |---|---|---|---|---|
@@ -45,6 +45,7 @@
 | `SL-GO-MOD-001` | Go >= 1.24 TLS defaults include X25519MLKEM768 | pq-ready | info | [tls-server](migration-guides/tls-server.md) |
 | `SL-GO-PQ-001` | Post-quantum key exchange in use (Go) | pq-ready | info | [hybrid-why](migration-guides/hybrid-why.md) |
 | `SL-GO-RSA-001` | RSA (crypto/rsa) | quantum-vulnerable | high | [rsa](migration-guides/rsa.md) |
+| `SL-GO-RSA-002` | RSA PKCS#1 key parsing (crypto/x509) | quantum-vulnerable | medium | [rsa](migration-guides/rsa.md) |
 | `SL-GO-SSH-001` | SSH key algorithm constant (x/crypto/ssh) | quantum-vulnerable | medium | [ssh](migration-guides/ssh.md) |
 | `SL-GO-TLS-001` | tls.Config CurvePreferences without X25519MLKEM768 | quantum-vulnerable | high | [tls-server](migration-guides/tls-server.md) |
 | `SL-JAVA-BC-001` | Bouncy Castle RSA / EC lightweight API | quantum-vulnerable | medium | [rsa](migration-guides/rsa.md) |
@@ -78,6 +79,11 @@
 | `SL-JWKS-001` | JWKS key of a quantum-vulnerable type | quantum-vulnerable | medium | [jwt](migration-guides/jwt.md) |
 | `SL-JWKS-002` | JWKS key of a post-quantum type (AKP) | pq-ready | info | [jwt](migration-guides/jwt.md) |
 | `SL-JWT-001` | JWT signed with a quantum-vulnerable algorithm | quantum-vulnerable | medium | [jwt](migration-guides/jwt.md) |
+| `SL-K8S-CERTMGR-001` | cert-manager Certificate with a quantum-vulnerable key | quantum-vulnerable | low | [certificates](migration-guides/certificates.md) |
+| `SL-K8S-ISTIO-001` | Istio tlsDefaults.ecdhCurves without X25519MLKEM768 | quantum-vulnerable | high | [infrastructure](migration-guides/infrastructure.md) |
+| `SL-K8S-ISTIO-002` | Istio post-quantum key exchange configured | pq-ready | info | [infrastructure](migration-guides/infrastructure.md) |
+| `SL-K8S-TRAEFIK-001` | Traefik curvePreferences without X25519MLKEM768 | quantum-vulnerable | high | [infrastructure](migration-guides/infrastructure.md) |
+| `SL-K8S-TRAEFIK-002` | Traefik curvePreferences include X25519MLKEM768 | pq-ready | info | [infrastructure](migration-guides/infrastructure.md) |
 | `SL-KEY-001` | Private key of a quantum-vulnerable type | quantum-vulnerable | high | [private-keys-in-repo](migration-guides/private-keys-in-repo.md) |
 | `SL-KEY-002` | Public key of a quantum-vulnerable type | quantum-vulnerable | medium | [rsa](migration-guides/rsa.md) |
 | `SL-KEY-003` | Post-quantum key | pq-ready | info | [hybrid-why](migration-guides/hybrid-why.md) |
@@ -112,6 +118,20 @@
 | `SL-SSH-002` | SSH server offers post-quantum key exchange | pq-ready | info | [ssh](migration-guides/ssh.md) |
 | `SL-SSH-003` | SSH server host key algorithms are quantum-vulnerable | quantum-vulnerable | medium | [ssh](migration-guides/ssh.md) |
 | `SL-SSH-KEY-001` | SSH key of a quantum-vulnerable type | quantum-vulnerable | medium | [ssh](migration-guides/ssh.md) |
+| `SL-TF-AWS-ACM-001` | ACM certificate with a quantum-vulnerable key | quantum-vulnerable | low | [certificates](migration-guides/certificates.md) |
+| `SL-TF-AWS-APIGW-001` | API Gateway security policy without hybrid PQ key exchange | quantum-vulnerable | medium | [infrastructure](migration-guides/infrastructure.md) |
+| `SL-TF-AWS-APIGW-002` | API Gateway security policy with hybrid PQ key exchange | pq-ready | info | [infrastructure](migration-guides/infrastructure.md) |
+| `SL-TF-AWS-CF-001` | CloudFront negotiates hybrid PQ key exchange with viewers (TLS 1.3, automatic) | pq-ready | info | [infrastructure](migration-guides/infrastructure.md) |
+| `SL-TF-AWS-KMS-001` | KMS asymmetric key with a quantum-vulnerable key spec | quantum-vulnerable | medium | [infrastructure](migration-guides/infrastructure.md) |
+| `SL-TF-AWS-KMS-002` | KMS key with a post-quantum key spec | pq-ready | info | [infrastructure](migration-guides/infrastructure.md) |
+| `SL-TF-AWS-LB-001` | Load balancer TLS policy without hybrid PQ key exchange | quantum-vulnerable | high | [infrastructure](migration-guides/infrastructure.md) |
+| `SL-TF-AWS-LB-002` | HTTPS/TLS listener without ssl_policy (API default ELBSecurityPolicy-2016-08 has no PQ) | quantum-vulnerable | medium | [infrastructure](migration-guides/infrastructure.md) |
+| `SL-TF-AWS-LB-003` | Load balancer TLS policy with hybrid PQ key exchange | pq-ready | info | [infrastructure](migration-guides/infrastructure.md) |
+| `SL-TF-GCP-KMS-001` | Cloud KMS key with a quantum-vulnerable algorithm | quantum-vulnerable | medium | [infrastructure](migration-guides/infrastructure.md) |
+| `SL-TF-GCP-KMS-002` | Cloud KMS key with a post-quantum algorithm | pq-ready | info | [infrastructure](migration-guides/infrastructure.md) |
+| `SL-TF-GCP-SSL-001` | Google Cloud SSL policy defers post-quantum key exchange | quantum-vulnerable | high | [infrastructure](migration-guides/infrastructure.md) |
+| `SL-TF-GCP-SSL-002` | Google Cloud SSL policy enables post-quantum key exchange | pq-ready | info | [infrastructure](migration-guides/infrastructure.md) |
+| `SL-TF-TLS-001` | Terraform tls_private_key with a quantum-vulnerable algorithm | quantum-vulnerable | medium | [infrastructure](migration-guides/infrastructure.md) |
 | `SL-TLS-001` | TLS server negotiates classical-only key exchange | quantum-vulnerable | high | [tls-server](migration-guides/tls-server.md) |
 | `SL-TLS-002` | TLS server negotiates hybrid post-quantum key exchange | pq-ready | info | [tls-server](migration-guides/tls-server.md) |
 | `SL-TLS-003` | TLS server uses legacy draft Kyber codepoint | pq-ready | low | [tls-server](migration-guides/tls-server.md) |

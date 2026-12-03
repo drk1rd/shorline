@@ -76,11 +76,12 @@ answer with a HelloRetryRequest naming its preferred group, which tells us wheth
 
 | Source | Coverage |
 |---|---|
-| Code | Python (AST + regex), JavaScript/TypeScript, Go, Java/Kotlin, Rust, C#, Ruby, PHP |
+| Code | Python (import-aware AST), JavaScript/TypeScript, Go and Java (tree-sitter: comments and strings are not code; Go imports and aliases resolved; algorithm constants followed to their use), Kotlin, Rust, C#, Ruby, PHP |
 | Dependencies | requirements*.txt, pyproject, poetry/uv/Pipfile locks, package.json + npm/yarn/pnpm locks, go.mod/go.sum, Cargo, Maven, Gradle, Gemfile.lock, Composer, .csproj |
 | Keys & certs | PEM/DER X.509 (incl. ML-DSA/SLH-DSA/ML-KEM OIDs), private keys, OpenSSH keys, authorized_keys, known_hosts, JWKS, PKCS#12/JKS |
 | Server configs | nginx, Apache, HAProxy, Caddy, sshd_config/ssh_config, openssl.cnf, Envoy / ingress-nginx YAML |
 | JWT | `RS*`, `PS*`, `ES*`, `EdDSA` in code and config |
+| Infrastructure as code | Terraform: AWS load balancers, API Gateway, CloudFront, ACM, KMS; Google Cloud SSL policies and KMS; `tls_private_key`. Kubernetes and Helm: cert-manager, Traefik, Istio |
 | Live servers | TLS key exchange + certificate, SSH KEX + host key algorithms |
 
 See [docs/rules.md](https://github.com/drk1rd/shorline/blob/main/docs/rules.md) for every rule, and [docs/migration-guides/](https://github.com/drk1rd/shorline/tree/main/docs/migration-guides/)
@@ -103,10 +104,17 @@ shorline scan . --fix --branch   # commits on branch shorline/pq-fixes (never pu
 | sshd/ssh_config | prepends `mlkem768x25519-sha256,sntrup761x25519-sha512@openssh.com` to `KexAlgorithms` |
 | openssl.cnf | `X25519MLKEM768` first in `Groups` |
 | HAProxy | `X25519MLKEM768` first in `ssl-default-bind-curves` |
+| Terraform (`aws_lb_listener`) | `ssl_policy` `ELBSecurityPolicy-TLS13-*-2021-06` → its `-PQ-2025-09` counterpart (same minimum TLS version) |
 
 Every fix is idempotent. **Read the runtime requirement it prints**: `X25519MLKEM768` needs
 OpenSSL ≥ 3.5 (or BoringSSL / AWS-LC). On an older OpenSSL, nginx will refuse to start. Check
 `openssl version` first.
+
+## In your editor
+
+The [VS Code extension](https://github.com/drk1rd/shorline/tree/main/editors/vscode) runs the
+CLI on open and save and shows findings in the Problems panel, each linked to its guide, with
+the score in the status bar. It has no dependencies and makes no network requests.
 
 ## CI
 
@@ -247,8 +255,10 @@ Then run `pytest tests/test_rules_examples.py`. See [CONTRIBUTING.md](https://gi
 
 - **v0.2** (shipped): public PQ-readiness leaderboard, CBOM, more languages and fixers,
   baselines, signed binaries, pre-commit.
-- **v0.3**: tree-sitter precision for JS/TS/Go/Java, alg-constant data flow, Kubernetes, Helm
-  and Terraform TLS policies.
+- **v0.3** (shipped): tree-sitter precision for JS/TS/Go/Java, Go import resolution,
+  algorithm-constant data flow, Terraform / Kubernetes / Helm scanning, VS Code extension.
+- **Next**: cross-file constant tracing, Azure resources once their PQ settings are documented,
+  more languages on tree-sitter (Kotlin, C#, Rust).
 
 ## License
 

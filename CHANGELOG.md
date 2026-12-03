@@ -6,6 +6,24 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-03
+
+### Added
+
+- Syntax-aware scanning for JavaScript, TypeScript/TSX, Go and Java with tree-sitter: matches
+  inside strings are dropped and matches in comments (including block comments) are low
+  confidence. Falls back to the previous regex mode if tree-sitter is unavailable
+- Go import resolution: aliased imports are followed, and files that don't import the crypto
+  package aren't flagged. New rule SL-GO-RSA-002 (crypto/x509 PKCS#1 parsing)
+- Data-flow-lite: algorithm string constants are followed to the line that uses them
+  ("(via constant ALG)", medium confidence) in JS/TS, Java, Kotlin and Go
+- Infrastructure as code: Terraform (AWS ELB listeners, API Gateway, CloudFront, ACM, KMS;
+  Google Cloud SSL policies and Cloud KMS; `tls_private_key`) and Kubernetes / Helm
+  (cert-manager, Traefik, Istio), 19 rules, and an `infrastructure` migration guide
+- `--fix` for Terraform `aws_lb_listener` policies with a same-version `-PQ-2025-09` twin
+- VS Code extension (`editors/vscode`): diagnostics, status bar score, "Explain a rule"
+- Rule fields `in_strings`, `go_packages` and `go_qualifier`
+
 ## [0.1.0] - 2026-12-03
 
 ### Added
@@ -36,5 +54,6 @@ All notable changes to this project are documented here. The format follows
 - README demo image generated from a real scan (`scripts/gen_demo.py`)
 - Issue templates (false positive, new rule, leaderboard opt-out) and a PR template
 
-[Unreleased]: https://github.com/drk1rd/shorline/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/drk1rd/shorline/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/drk1rd/shorline/compare/v0.1.0...v0.3.0
 [0.1.0]: https://github.com/drk1rd/shorline/releases/tag/v0.1.0

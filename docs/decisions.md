@@ -143,3 +143,55 @@ runs `scripts/leaderboard.py build` on each push to `main`. **Why.** No Cloudfla
 to live in GitHub secrets, and Cloudflare's CDN serves the badge JSON that every README embeds.
 **Alternative.** GitHub Pages via `actions/deploy-pages`, which was the first version.
 
+## 19. tree-sitter is a dependency, with a regex fallback
+
+**Decision.** JavaScript, TypeScript (and TSX), Go and Java files are parsed with tree-sitter
+(`tree-sitter` >= 0.25 plus the four official grammar wheels, about 4.5 MB). Regex rules still
+do the matching; the syntax tree decides whether a match starts in code, a comment (reported
+at low confidence, as before) or inside a string (dropped, unless the rule sets
+`in_strings: true`). A match that starts on a string's opening quote counts as code, so rules
+that match a literal such as `"RS256"` keep working. If tree-sitter cannot be imported, the
+old line-based comment heuristic is used. **Why.** It removes the main false-positive classes
+(example code in help strings, block comments, Go raw strings) without rewriting 70 rules as
+tree queries, and keeps "add a rule in 10 minutes" true. **Alternatives.** An optional
+`[precise]` extra: most users would never install it. Tree-sitter queries per rule: more
+precise, much harder to contribute. A 10,000-file repo still scans in about 2 s.
+
+## 20. Go rules resolve imports
+
+**Decision.** Go rules may declare `go_packages` and `go_qualifier`. When a file has import
+declarations, a rule runs only if one of its packages is imported, and its patterns are
+rewritten for the local alias (`r "crypto/rsa"` → `r.GenerateKey`). Blank imports never match;
+snippets without imports are not filtered. `x509.ParsePKCS1*` moved to its own rule,
+SL-GO-RSA-002, because it belongs to `crypto/x509`.
+
+## 21. Data-flow-lite: one file, one assignment
+
+**Decision.** A string constant assigned exactly once in a file (`const ALG = "RSA"`,
+`static final String`, Kotlin `const val`, Go `const`) is substituted at its uses and the rules
+are run again; new matches are reported on the use line at medium confidence, titled
+"(via constant NAME)", with the constant's line in `details`. Reassigned variables, property
+accesses and object keys are skipped. **Why.** It catches the common "algorithm in a constant"
+pattern with no new rule syntax. **Not done.** Cross-file constants (an exported `ALG` in
+another module).
+
+## 22. Infrastructure-as-code facts are cited, and gaps are left out
+
+**Decision.** The IaC detector only encodes behaviour confirmed in official documentation on
+2026-12-03 (linked from each rule and from the `infrastructure` guide), for example that AWS
+API/CLI/CloudFormation listeners default to `ELBSecurityPolicy-2016-08` while the console
+default is a PQ policy, and that Google Cloud load balancers enable X25519MLKEM768 by default
+unless `post_quantum_key_exchange = "DEFERRED"`. Azure Application Gateway (no documented PQ
+policy) and the Azure Front Door key-exchange policy (Terraform property not confirmed) are not
+checked yet. The Terraform fixer only maps `TLS13-*-2021-06` policies to their `-PQ-2025-09`
+twins, because any other change alters which TLS versions clients can use. Helm templates are
+parsed after neutralising `{{ … }}`; templated values are skipped rather than guessed.
+
+## 23. The VS Code extension is plain JavaScript with no dependencies
+
+**Decision.** `editors/vscode` shells out to `shorline scan --format json` and maps findings to
+diagnostics; pure mapping code lives in `lib.js` and is tested with `node --test`. It has no
+npm dependencies, so there is nothing to audit or update, and npm is used only to package the
+`.vsix` in CI. **Publishing** to the Marketplace needs a publisher account and token, which is
+a manual step.
+

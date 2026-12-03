@@ -36,7 +36,19 @@ shorline scan . --fail-on low          # dogfood: shorline must stay clean on it
 Optional fields: `exclude_patterns` (ignore a match if its line matches),
 `unless_file_matches` (skip the whole file if any of these match), `filenames` (exact names such
 as `Dockerfile`), `match_comments: true` (don't downgrade matches in comments, for directives
-like `//go:debug`).
+like `//go:debug`), `in_strings: true` (keep matches that start inside a string literal; by
+default, in JS/TS/Go/Java files tree-sitter drops them as example text), and for Go
+`go_packages` + `go_qualifier` (the rule only runs when one of the packages is imported, and
+follows import aliases; every pattern must start with `\b<qualifier>\.`).
+
+String constants are followed automatically (`const ALG = "RSA"` → `getInstance(ALG)`), so a
+rule that matches the literal call also matches the call through a constant.
+
+## Add an infrastructure check
+
+Terraform and Kubernetes checks live in `src/shorline/detectors/iac.py`: add a `_tf_<resource
+type>` method (or a key in `_kubernetes`), a catalog entry with an official source link in
+`src/shorline/catalog.py`, and a fixture under `tests/fixtures/iac-repo/`.
 
 ## Add a dependency signal
 

@@ -1,6 +1,6 @@
 """shorline: post-quantum readiness scanner."""
 
-__version__ = "0.1.0"
+__version__ = "0.3.0"
 
 ORG = "drk1rd"
 """GitHub org/user that hosts shorline. Single constant; also used in docs and workflows."""
