@@ -3,7 +3,10 @@
 Fixtures (tests/fixtures/ssh/), captured 2026-12-03:
 - kexinit_openssh_10_5.bin: local OpenSSH_10.5 sshd with default settings
 - kexinit_openssh_classical_only.bin: the same sshd with KexAlgorithms restricted to
-  classical methods (stands in for an older server; see docs/decisions.md)
+  classical methods
+- kexinit_openssh_8_2_ubuntu2004.bin: stock OpenSSH 8.2p1 from ubuntu:20.04 (no PQ method)
+- kexinit_openssh_8_9_ubuntu2204.bin: stock OpenSSH 8.9p1 from ubuntu:22.04 (offers
+  sntrup761x25519-sha512@openssh.com, but not first)
 - kexinit_github.bin: github.com:22
 """
 
@@ -44,6 +47,28 @@ def test_classical_only():
     assert not any(a in S.PQ_KEX for a in k.kex)
     out = S.classify(k, "h:22")
     assert out[0].rule_id == "SL-SSH-001" and "curve25519-sha256" in out[0].title
+
+
+def test_openssh_8_2_genuine_old_server():
+    k = S.parse_server_stream(load("kexinit_openssh_8_2_ubuntu2004.bin"))
+    assert k.banner.startswith("SSH-2.0-OpenSSH_8.2p1")
+    assert not any(a in S.PQ_KEX for a in k.kex)
+    assert "ssh-rsa" in k.host_keys
+    out = S.classify(k, "h:22")
+    assert out[0].rule_id == "SL-SSH-001" and "curve25519-sha256" in out[0].title
+    assert out[1].rule_id == "SL-SSH-003"
+
+
+def test_openssh_8_9_offers_sntrup_not_first():
+    # In SSH the client's order decides, so offering a PQ method is enough for a modern client.
+    k = S.parse_server_stream(load("kexinit_openssh_8_9_ubuntu2204.bin"))
+    assert k.banner.startswith("SSH-2.0-OpenSSH_8.9p1")
+    assert k.kex[0] == "curve25519-sha256"
+    assert "sntrup761x25519-sha512@openssh.com" in k.kex
+    assert "mlkem768x25519-sha256" not in k.kex
+    out = S.classify(k, "h:22")
+    assert out[0].rule_id == "SL-SSH-002"
+    assert out[0].algorithm == "sntrup761x25519-sha512@openssh.com"
 
 
 def test_github():
