@@ -1,0 +1,110 @@
+# C# / .NET rule pack.
+
+- id: SL-CS-RSA-001
+  title: RSA (.NET)
+  languages: [csharp]
+  extensions: &cs [".cs"]
+  algorithm: RSA
+  primitive: key
+  category: quantum-vulnerable
+  severity: high
+  confidence: high
+  patterns:
+    - '\bRSA\.Create\s*\('
+    - '\bnew\s+(RSACryptoServiceProvider|RSACng|RSAOpenSsl)\s*\('
+  remediation: &rsa_rem >
+    .NET 10 adds MLKem, MLDsa and SlhDsa in System.Security.Cryptography (check IsSupported; they
+    need OpenSSL 3.5+ or a Windows CNG with PQC; some APIs are marked experimental). Plan a hybrid
+    migration: ML-KEM with X25519 for key establishment, ML-DSA alongside your current signatures.
+  references: &refs
+    - https://learn.microsoft.com/en-us/dotnet/core/whats-new/dotnet-10/libraries#post-quantum-cryptography-pqc
+  guide: docs/migration-guides/rsa.md
+  examples:
+    positive:
+      - "using var rsa = RSA.Create(2048);"
+      - "var p = new RSACryptoServiceProvider(2048);"
+    negative:
+      - "using var aes = Aes.Create();"
+
+- id: SL-CS-ECDSA-001
+  title: ECDSA (.NET)
+  languages: [csharp]
+  extensions: *cs
+  algorithm: ECDSA
+  primitive: signature
+  category: quantum-vulnerable
+  severity: medium
+  confidence: high
+  patterns:
+    - '\bECDsa\.Create\s*\('
+    - '\bnew\s+(ECDsaCng|ECDsaOpenSsl)\s*\('
+  remediation: *rsa_rem
+  references: *refs
+  guide: docs/migration-guides/ecdsa.md
+  examples:
+    positive:
+      - "using var ecdsa = ECDsa.Create(ECCurve.NamedCurves.nistP256);"
+    negative:
+      - "using var h = SHA256.Create();"
+
+- id: SL-CS-ECDH-001
+  title: ECDH (.NET)
+  languages: [csharp]
+  extensions: *cs
+  algorithm: ECDH
+  primitive: key-exchange
+  category: quantum-vulnerable
+  severity: high
+  confidence: high
+  patterns:
+    - '\bECDiffieHellman\.Create\s*\('
+    - '\bnew\s+(ECDiffieHellmanCng|ECDiffieHellmanOpenSsl)\s*\('
+  remediation: *rsa_rem
+  references: *refs
+  guide: docs/migration-guides/ecdh-x25519.md
+  examples:
+    positive:
+      - "using var ecdh = ECDiffieHellman.Create();"
+    negative:
+      - "using var kem = MLKem.GenerateKey(MLKemAlgorithm.MLKem768);"
+
+- id: SL-CS-DSA-001
+  title: DSA (.NET)
+  languages: [csharp]
+  extensions: *cs
+  algorithm: DSA
+  primitive: signature
+  category: quantum-vulnerable
+  severity: medium
+  confidence: high
+  patterns:
+    - '\bDSA\.Create\s*\('
+    - '\bnew\s+DSACryptoServiceProvider\s*\('
+  remediation: *rsa_rem
+  references: *refs
+  guide: docs/migration-guides/dh-dsa.md
+  examples:
+    positive:
+      - "var dsa = DSA.Create();"
+    negative:
+      - "var x = HMACSHA256.HashData(k, d);"
+
+- id: SL-CS-PQ-001
+  title: Post-quantum algorithm in use (.NET)
+  languages: [csharp]
+  extensions: *cs
+  algorithm: ML-KEM/ML-DSA
+  primitive: kem
+  category: pq-ready
+  severity: info
+  confidence: high
+  patterns:
+    - '\b(MLKem|MLDsa|SlhDsa|CompositeMLDsa)\.(GenerateKey|ImportFromPem|ImportMLKemEncapsulationKey|ImportMLDsaPublicKey|IsSupported)\b'
+  remediation: Post-quantum primitive detected.
+  references: *refs
+  guide: docs/migration-guides/hybrid-why.md
+  examples:
+    positive:
+      - "using var kem = MLKem.GenerateKey(MLKemAlgorithm.MLKem768);"
+    negative:
+      - "using var rsa = RSA.Create();"

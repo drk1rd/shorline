@@ -1,0 +1,131 @@
+# PHP rule pack (ext/openssl, phpseclib, libsodium).
+
+- id: SL-PHP-RSA-001
+  title: RSA (openssl / phpseclib)
+  languages: [php]
+  extensions: &php [".php", ".phtml"]
+  algorithm: RSA
+  primitive: key
+  category: quantum-vulnerable
+  severity: high
+  confidence: high
+  patterns:
+    - '\bOPENSSL_KEYTYPE_RSA\b'
+    - 'phpseclib\d?\\Crypt\\RSA\b'
+    - '\bnew\s+Crypt_RSA\b'
+  remediation: &rem >
+    Plan a hybrid migration: ML-KEM with X25519 for key establishment and ML-DSA for signatures,
+    using a well-reviewed implementation (PHP linked against OpenSSL >= 3.5, or liboqs bindings).
+  references: &refs
+    - https://csrc.nist.gov/pubs/fips/203/final
+    - https://csrc.nist.gov/pubs/fips/204/final
+  guide: docs/migration-guides/rsa.md
+  examples:
+    positive:
+      - "$k = openssl_pkey_new(['private_key_type' => OPENSSL_KEYTYPE_RSA, 'private_key_bits' => 2048]);"
+      - "use phpseclib3\\Crypt\\RSA;"
+    negative:
+      - "$h = hash('sha256', $data);"
+
+- id: SL-PHP-EC-001
+  title: EC (openssl / phpseclib)
+  languages: [php]
+  extensions: *php
+  algorithm: ECDSA
+  primitive: key
+  category: quantum-vulnerable
+  severity: medium
+  confidence: high
+  patterns:
+    - '\bOPENSSL_KEYTYPE_EC\b'
+    - 'phpseclib\d?\\Crypt\\EC\b'
+  remediation: *rem
+  references: *refs
+  guide: docs/migration-guides/ecdsa.md
+  examples:
+    positive:
+      - "$k = openssl_pkey_new(['private_key_type' => OPENSSL_KEYTYPE_EC, 'curve_name' => 'prime256v1']);"
+    negative:
+      - "$c = openssl_encrypt($d, 'aes-256-gcm', $k);"
+
+- id: SL-PHP-DH-001
+  title: DH / DSA (openssl)
+  languages: [php]
+  extensions: *php
+  algorithm: DH
+  primitive: key-exchange
+  category: quantum-vulnerable
+  severity: high
+  confidence: high
+  patterns:
+    - '\bOPENSSL_KEYTYPE_(DH|DSA)\b'
+  remediation: *rem
+  references: *refs
+  guide: docs/migration-guides/dh-dsa.md
+  examples:
+    positive:
+      - "openssl_pkey_new(['private_key_type' => OPENSSL_KEYTYPE_DH]);"
+    negative:
+      - "openssl_random_pseudo_bytes(32);"
+
+- id: SL-PHP-SIGN-001
+  title: Asymmetric sign / encrypt (openssl)
+  languages: [php]
+  extensions: *php
+  algorithm: RSA/ECDSA
+  primitive: signature
+  category: quantum-vulnerable
+  severity: medium
+  confidence: medium
+  patterns:
+    - '\bopenssl_(sign|verify|public_encrypt|private_decrypt|private_encrypt|public_decrypt|seal|open)\s*\('
+  remediation: *rem
+  references: *refs
+  guide: docs/migration-guides/rsa.md
+  examples:
+    positive:
+      - "openssl_sign($data, $sig, $pkey, OPENSSL_ALGO_SHA256);"
+    negative:
+      - "openssl_digest($data, 'sha256');"
+
+- id: SL-PHP-SODIUM-001
+  title: libsodium Ed25519 signatures
+  languages: [php]
+  extensions: *php
+  algorithm: Ed25519
+  primitive: signature
+  category: quantum-vulnerable
+  severity: medium
+  confidence: high
+  patterns:
+    - '\bsodium_crypto_sign_\w*\s*\('
+    - '\bsodium_crypto_sign\s*\('
+  remediation: *rem
+  references: *refs
+  guide: docs/migration-guides/eddsa.md
+  examples:
+    positive:
+      - "$kp = sodium_crypto_sign_keypair();"
+    negative:
+      - "$c = sodium_crypto_secretbox($m, $n, $k);"
+
+- id: SL-PHP-SODIUM-002
+  title: libsodium X25519 box / key exchange
+  languages: [php]
+  extensions: *php
+  algorithm: X25519
+  primitive: key-exchange
+  category: quantum-vulnerable
+  severity: high
+  confidence: high
+  patterns:
+    - '\bsodium_crypto_(box|kx|scalarmult)\w*\s*\('
+  remediation: *rem
+  references: *refs
+  guide: docs/migration-guides/ecdh-x25519.md
+  examples:
+    positive:
+      - "$kp = sodium_crypto_box_keypair();"
+      - "$s = sodium_crypto_kx_client_session_keys($kp, $pk);"
+    negative:
+      - "$c = sodium_crypto_aead_xchacha20poly1305_ietf_encrypt($m, '', $n, $k);"

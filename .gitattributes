@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.bin binary
+*.der binary
+*.p12 binary
+tests/fixtures/** -text

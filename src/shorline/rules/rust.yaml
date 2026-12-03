@@ -1,0 +1,120 @@
+# Rust rule pack (RustCrypto crates, ring, dalek).
+
+- id: SL-RS-RSA-001
+  title: RSA (rsa crate / ring)
+  languages: [rust]
+  extensions: &rs [".rs"]
+  algorithm: RSA
+  primitive: key
+  category: quantum-vulnerable
+  severity: high
+  confidence: high
+  patterns:
+    - '\bRsaPrivateKey::(new|from_pkcs1_pem|from_pkcs8_pem|from_pkcs1_der|from_pkcs8_der)\b'
+    - '\b(Oaep|Pkcs1v15Encrypt|Pkcs1v15Sign)::new'
+    - '\bsignature::RSA_(PKCS1|PSS)_\w+'
+    - '\bRsaKeyPair::'
+  remediation: &rsa_rem >
+    Use ML-KEM (e.g. the ml-kem crate, aws-lc-rs) in a hybrid with X25519 for key establishment and
+    ML-DSA for signatures. Prefer audited implementations.
+  references: &refs
+    - https://csrc.nist.gov/pubs/fips/203/final
+    - https://csrc.nist.gov/pubs/fips/204/final
+  guide: docs/migration-guides/rsa.md
+  examples:
+    positive:
+      - "let key = RsaPrivateKey::new(&mut rng, 2048)?;"
+      - "let alg = &signature::RSA_PKCS1_2048_8192_SHA256;"
+    negative:
+      - "let h = Sha256::digest(b\"x\");"
+
+- id: SL-RS-ECDSA-001
+  title: ECDSA (p256/p384/k256 / ring)
+  languages: [rust]
+  extensions: *rs
+  algorithm: ECDSA
+  primitive: signature
+  category: quantum-vulnerable
+  severity: medium
+  confidence: high
+  patterns:
+    - '\b(p256|p384|p521|k256)::ecdsa\b'
+    - '\bECDSA_P(256|384)_SHA(256|384)_(ASN1|FIXED)(_SIGNING)?\b'
+    - '\bEcdsaKeyPair::'
+  remediation: &sig_rem >
+    Plan a move to ML-DSA (FIPS 204) signatures, ideally alongside your current algorithm.
+  references: *refs
+  guide: docs/migration-guides/ecdsa.md
+  examples:
+    positive:
+      - "use p256::ecdsa::{SigningKey, Signature};"
+    negative:
+      - "use sha2::Sha256;"
+
+- id: SL-RS-ED25519-001
+  title: Ed25519 (ed25519-dalek / ring)
+  languages: [rust]
+  extensions: *rs
+  algorithm: Ed25519
+  primitive: signature
+  category: quantum-vulnerable
+  severity: medium
+  confidence: high
+  patterns:
+    - '\bed25519_dalek\b'
+    - '\bEd25519KeyPair::'
+    - '\bsignature::ED25519\b'
+  remediation: *sig_rem
+  references: *refs
+  guide: docs/migration-guides/eddsa.md
+  examples:
+    positive:
+      - "use ed25519_dalek::SigningKey;"
+    negative:
+      - "use blake3::Hasher;"
+
+- id: SL-RS-X25519-001
+  title: X25519 / ECDH (x25519-dalek / ring agreement)
+  languages: [rust]
+  extensions: *rs
+  algorithm: X25519
+  primitive: key-exchange
+  category: quantum-vulnerable
+  severity: high
+  confidence: high
+  patterns:
+    - '\bx25519_dalek\b'
+    - '\bagreement::(X25519|ECDH_P256|ECDH_P384)\b'
+  remediation: >
+    Key exchange is the urgent part ("harvest now, decrypt later"). Combine with ML-KEM-768 in a
+    hybrid (X25519MLKEM768), e.g. via rustls with aws-lc-rs.
+  references: *refs
+  guide: docs/migration-guides/ecdh-x25519.md
+  examples:
+    positive:
+      - "use x25519_dalek::{EphemeralSecret, PublicKey};"
+      - "let alg = &agreement::X25519;"
+    negative:
+      - "use chacha20poly1305::ChaCha20Poly1305;"
+
+- id: SL-RS-PQ-001
+  title: Post-quantum algorithm in use (Rust)
+  languages: [rust]
+  extensions: *rs
+  algorithm: ML-KEM/ML-DSA
+  primitive: kem
+  category: pq-ready
+  severity: info
+  confidence: high
+  patterns:
+    - '\b(ml_kem|ml_dsa|slh_dsa|oqs)::'
+    - '\bkem::ML_KEM_(512|768|1024)\b'
+    - '\bX25519MLKEM768\b'
+  remediation: Post-quantum primitive detected.
+  references: *refs
+  guide: docs/migration-guides/hybrid-why.md
+  examples:
+    positive:
+      - "use ml_kem::{MlKem768, KemCore};"
+    negative:
+      - "use rand::rngs::OsRng;"

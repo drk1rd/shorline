@@ -1,0 +1,242 @@
+# Java / Kotlin rule pack (JCA names and Bouncy Castle classes).
+
+- id: SL-JAVA-RSA-001
+  title: RSA key pair generation (JCA)
+  languages: [java, kotlin]
+  extensions: &jvm [".java", ".kt", ".kts", ".scala", ".groovy"]
+  algorithm: RSA
+  primitive: key
+  category: quantum-vulnerable
+  severity: high
+  confidence: high
+  patterns:
+    - 'KeyPairGenerator\.getInstance\s*\(\s*"(RSA|RSASSA-PSS)"'
+    - 'KeyFactory\.getInstance\s*\(\s*"RSA"'
+  remediation: &rsa_rem >
+    Use ML-KEM (FIPS 203) in a hybrid with X25519 for key establishment and ML-DSA (FIPS 204) for
+    signatures. JDK 24+ provides ML-KEM and ML-DSA through the JCA; Bouncy Castle also supports them.
+  references: &rsa_refs
+    - https://openjdk.org/jeps/496
+    - https://openjdk.org/jeps/497
+  guide: docs/migration-guides/rsa.md
+  examples:
+    positive:
+      - 'KeyPairGenerator kpg = KeyPairGenerator.getInstance("RSA");'
+    negative:
+      - 'KeyPairGenerator kpg = KeyPairGenerator.getInstance("ML-DSA");'
+
+- id: SL-JAVA-EC-001
+  title: EC key pair generation (JCA)
+  languages: [java, kotlin]
+  extensions: *jvm
+  algorithm: ECDSA
+  primitive: key
+  category: quantum-vulnerable
+  severity: medium
+  confidence: high
+  patterns:
+    - 'KeyPairGenerator\.getInstance\s*\(\s*"(EC|ECDSA)"'
+    - 'KeyFactory\.getInstance\s*\(\s*"EC"'
+  remediation: &sig_rem >
+    Plan a move to ML-DSA (FIPS 204) signatures, ideally alongside your current algorithm during the
+    transition. JDK 24+ supports ML-DSA ("ML-DSA" in KeyPairGenerator/Signature).
+  references: &sig_refs
+    - https://openjdk.org/jeps/497
+    - https://csrc.nist.gov/pubs/fips/204/final
+  guide: docs/migration-guides/ecdsa.md
+  examples:
+    positive:
+      - 'val kpg = KeyPairGenerator.getInstance("EC")'
+    negative:
+      - 'val kpg = KeyPairGenerator.getInstance("ML-KEM")'
+
+- id: SL-JAVA-EDDSA-001
+  title: EdDSA key pair generation (JCA)
+  languages: [java, kotlin]
+  extensions: *jvm
+  algorithm: Ed25519
+  primitive: signature
+  category: quantum-vulnerable
+  severity: medium
+  confidence: high
+  patterns:
+    - 'KeyPairGenerator\.getInstance\s*\(\s*"(Ed25519|Ed448|EdDSA)"'
+  remediation: *sig_rem
+  references: *sig_refs
+  guide: docs/migration-guides/eddsa.md
+  examples:
+    positive:
+      - 'KeyPairGenerator.getInstance("Ed25519")'
+    negative:
+      - 'String name = "Ed25519";'
+
+- id: SL-JAVA-XDH-001
+  title: XDH / X25519 key pair generation (JCA)
+  languages: [java, kotlin]
+  extensions: *jvm
+  algorithm: X25519
+  primitive: key-exchange
+  category: quantum-vulnerable
+  severity: high
+  confidence: high
+  patterns:
+    - 'KeyPairGenerator\.getInstance\s*\(\s*"(X25519|X448|XDH)"'
+  remediation: &kex_rem >
+    Key exchange is the urgent part ("harvest now, decrypt later"). Use ML-KEM (JDK 24+ "ML-KEM",
+    or Bouncy Castle) in a hybrid with X25519.
+  references: &kex_refs
+    - https://openjdk.org/jeps/496
+  guide: docs/migration-guides/ecdh-x25519.md
+  examples:
+    positive:
+      - 'KeyPairGenerator.getInstance("XDH")'
+    negative:
+      - 'KeyPairGenerator.getInstance("ML-KEM-768")'
+
+- id: SL-JAVA-DSADH-001
+  title: DSA / DH key pair generation (JCA)
+  languages: [java, kotlin]
+  extensions: *jvm
+  algorithm: DH
+  primitive: key-exchange
+  category: quantum-vulnerable
+  severity: high
+  confidence: high
+  patterns:
+    - 'KeyPairGenerator\.getInstance\s*\(\s*"(DSA|DH|DiffieHellman)"'
+  remediation: *kex_rem
+  references: *kex_refs
+  guide: docs/migration-guides/dh-dsa.md
+  examples:
+    positive:
+      - 'KeyPairGenerator.getInstance("DH")'
+    negative:
+      - 'KeyGenerator.getInstance("AES")'
+
+- id: SL-JAVA-SIG-001
+  title: RSA signature (JCA)
+  languages: [java, kotlin]
+  extensions: *jvm
+  algorithm: RSA
+  primitive: signature
+  category: quantum-vulnerable
+  severity: medium
+  confidence: high
+  patterns:
+    - 'Signature\.getInstance\s*\(\s*"([A-Za-z0-9-]*with(RSA|RSA/PSS|RSAandMGF1)|RSASSA-PSS)"'
+  remediation: *sig_rem
+  references: *sig_refs
+  guide: docs/migration-guides/rsa.md
+  examples:
+    positive:
+      - 'Signature s = Signature.getInstance("SHA256withRSA");'
+    negative:
+      - 'Signature s = Signature.getInstance("ML-DSA");'
+
+- id: SL-JAVA-SIG-002
+  title: ECDSA / EdDSA signature (JCA)
+  languages: [java, kotlin]
+  extensions: *jvm
+  algorithm: ECDSA
+  primitive: signature
+  category: quantum-vulnerable
+  severity: medium
+  confidence: high
+  patterns:
+    - 'Signature\.getInstance\s*\(\s*"([A-Za-z0-9-]*with(ECDSA|PLAIN-ECDSA|CVC-ECDSA|ECDSAinP1363Format)|Ed25519|Ed448|EdDSA)"'
+  remediation: *sig_rem
+  references: *sig_refs
+  guide: docs/migration-guides/ecdsa.md
+  examples:
+    positive:
+      - 'Signature.getInstance("SHA256withECDSA")'
+      - 'Signature.getInstance("Ed25519")'
+    negative:
+      - 'Mac.getInstance("HmacSHA256")'
+
+- id: SL-JAVA-CIPHER-001
+  title: RSA encryption (JCA Cipher)
+  languages: [java, kotlin]
+  extensions: *jvm
+  algorithm: RSA
+  primitive: encryption
+  category: quantum-vulnerable
+  severity: high
+  confidence: high
+  patterns:
+    - 'Cipher\.getInstance\s*\(\s*"RSA'
+  remediation: *rsa_rem
+  references: *rsa_refs
+  guide: docs/migration-guides/rsa.md
+  examples:
+    positive:
+      - 'Cipher c = Cipher.getInstance("RSA/ECB/OAEPWithSHA-256AndMGF1Padding");'
+    negative:
+      - 'Cipher c = Cipher.getInstance("AES/GCM/NoPadding");'
+
+- id: SL-JAVA-KA-001
+  title: Key agreement ECDH / DH / XDH (JCA)
+  languages: [java, kotlin]
+  extensions: *jvm
+  algorithm: ECDH
+  primitive: key-exchange
+  category: quantum-vulnerable
+  severity: high
+  confidence: high
+  patterns:
+    - 'KeyAgreement\.getInstance\s*\(\s*"(ECDH|DH|XDH|X25519|X448|DiffieHellman)"'
+  remediation: *kex_rem
+  references: *kex_refs
+  guide: docs/migration-guides/ecdh-x25519.md
+  examples:
+    positive:
+      - 'KeyAgreement ka = KeyAgreement.getInstance("ECDH");'
+    negative:
+      - 'KEM kem = KEM.getInstance("ML-KEM");'
+
+- id: SL-JAVA-BC-001
+  title: Bouncy Castle RSA / EC lightweight API
+  languages: [java, kotlin]
+  extensions: *jvm
+  algorithm: RSA/ECDSA
+  primitive: key
+  category: quantum-vulnerable
+  severity: medium
+  confidence: high
+  patterns:
+    - '\bnew\s+(RSAKeyPairGenerator|ECKeyPairGenerator|RSAEngine|OAEPEncoding|ECDSASigner|Ed25519Signer|Ed25519KeyPairGenerator|X25519Agreement|ECDHBasicAgreement|DSASigner)\s*\('
+  remediation: >
+    Bouncy Castle provides ML-KEM, ML-DSA and SLH-DSA (check your version's release notes);
+    plan a hybrid migration.
+  references:
+    - https://www.bouncycastle.org/download/bouncy-castle-java/
+  guide: docs/migration-guides/rsa.md
+  examples:
+    positive:
+      - 'RSAKeyPairGenerator gen = new RSAKeyPairGenerator();'
+    negative:
+      - 'SHA256Digest d = new SHA256Digest();'
+
+- id: SL-JAVA-PQ-001
+  title: Post-quantum algorithm in use (Java)
+  languages: [java, kotlin]
+  extensions: *jvm
+  algorithm: ML-KEM/ML-DSA
+  primitive: kem
+  category: pq-ready
+  severity: info
+  confidence: high
+  patterns:
+    - 'getInstance\s*\(\s*"(ML-KEM|ML-DSA|SLH-DSA)[^"]*"'
+    - '\b(MLKEM|MLDSA|SLHDSA)(KeyPairGenerator|Signer|Generator|Extractor|Parameters|ParameterSpec)\b'
+  remediation: Post-quantum primitive detected. Prefer a hybrid with a classical algorithm during the transition.
+  references:
+    - https://openjdk.org/jeps/496
+    - https://openjdk.org/jeps/497
+  guide: docs/migration-guides/hybrid-why.md
+  examples:
+    positive:
+      - 'KeyPairGenerator.getInstance("ML-DSA-65")'
+      - 'MLKEMKeyPairGenerator g = new MLKEMKeyPairGenerator();'
+    negative:
+      - 'KeyPairGenerator.getInstance("RSA")'

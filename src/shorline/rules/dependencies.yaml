@@ -1,0 +1,60 @@
+# Package -> crypto signal. `category`: quantum-vulnerable | pq-ready | config-dependent.
+# Dependency findings are low severity / medium confidence: a dependency signals possible use;
+# code rules confirm it. `package` may contain `*` globs.
+
+# --- PyPI ---
+- {ecosystem: pypi, package: rsa, algorithms: [RSA], category: quantum-vulnerable, note: "python-rsa: pure-Python RSA."}
+- {ecosystem: pypi, package: ecdsa, algorithms: [ECDSA], category: quantum-vulnerable, note: "python-ecdsa: pure-Python ECDSA/EdDSA."}
+- {ecosystem: pypi, package: pycryptodome, algorithms: [RSA, ECC, DSA], category: quantum-vulnerable, note: "Provides RSA/ECC/DSA; check code findings for actual use."}
+- {ecosystem: pypi, package: pycryptodomex, algorithms: [RSA, ECC, DSA], category: quantum-vulnerable, note: "Provides RSA/ECC/DSA; check code findings for actual use."}
+- {ecosystem: pypi, package: pynacl, algorithms: [Ed25519, X25519], category: quantum-vulnerable, note: "libsodium bindings: Ed25519 signatures and X25519 boxes."}
+- {ecosystem: pypi, package: paramiko, algorithms: [RSA, ECDSA, Ed25519], category: quantum-vulnerable, note: "SSH client/server with classical host and user keys."}
+- {ecosystem: pypi, package: pyjwt, algorithms: [RSA, ECDSA, EdDSA], category: config-dependent, note: "Algorithm depends on the configured JWT alg."}
+- {ecosystem: pypi, package: python-jose, algorithms: [RSA, ECDSA], category: config-dependent, note: "Algorithm depends on the configured JWT alg."}
+- {ecosystem: pypi, package: authlib, algorithms: [RSA, ECDSA], category: config-dependent, note: "JOSE algorithm depends on configuration."}
+- {ecosystem: pypi, package: liboqs-python, algorithms: [ML-KEM, ML-DSA], category: pq-ready, note: "Open Quantum Safe bindings."}
+- {ecosystem: pypi, package: oqs, algorithms: [ML-KEM, ML-DSA], category: pq-ready, note: "Open Quantum Safe bindings."}
+- {ecosystem: pypi, package: pqcrypto, algorithms: [ML-KEM, ML-DSA], category: pq-ready, note: "Post-quantum primitives."}
+
+# --- npm ---
+- {ecosystem: npm, package: node-rsa, algorithms: [RSA], category: quantum-vulnerable, note: "RSA library."}
+- {ecosystem: npm, package: elliptic, algorithms: [ECDSA, EdDSA], category: quantum-vulnerable, note: "Elliptic-curve library."}
+- {ecosystem: npm, package: tweetnacl, algorithms: [Ed25519, X25519], category: quantum-vulnerable, note: "NaCl signing and box."}
+- {ecosystem: npm, package: node-forge, algorithms: [RSA], category: quantum-vulnerable, note: "Includes RSA and X.509."}
+- {ecosystem: npm, package: "@noble/curves", algorithms: [ECDSA, Ed25519, X25519], category: quantum-vulnerable, note: "Elliptic-curve primitives."}
+- {ecosystem: npm, package: "@noble/ed25519", algorithms: [Ed25519], category: quantum-vulnerable, note: "Ed25519 signatures."}
+- {ecosystem: npm, package: "@noble/secp256k1", algorithms: [ECDSA-secp256k1], category: quantum-vulnerable, note: "secp256k1 ECDSA."}
+- {ecosystem: npm, package: jsonwebtoken, algorithms: [RSA, ECDSA], category: config-dependent, note: "Algorithm depends on the configured alg."}
+- {ecosystem: npm, package: jose, algorithms: [RSA, ECDSA, EdDSA], category: config-dependent, note: "Algorithm depends on the configured alg."}
+- {ecosystem: npm, package: "@noble/post-quantum", algorithms: [ML-KEM, ML-DSA, SLH-DSA], category: pq-ready, note: "Audited post-quantum primitives."}
+
+# --- Go ---
+- {ecosystem: go, package: "github.com/golang-jwt/jwt*", algorithms: [RSA, ECDSA], category: config-dependent, note: "Algorithm depends on the configured signing method."}
+- {ecosystem: go, package: "golang.org/x/crypto", algorithms: [X25519, Ed25519, SSH], category: config-dependent, note: "Includes curve25519, ed25519 and SSH; see code findings."}
+- {ecosystem: go, package: "github.com/cloudflare/circl", algorithms: [ML-KEM, ML-DSA], category: pq-ready, note: "Cloudflare CIRCL includes post-quantum KEMs and signatures."}
+- {ecosystem: go, package: "github.com/open-quantum-safe/liboqs-go", algorithms: [ML-KEM, ML-DSA], category: pq-ready, note: "Open Quantum Safe bindings."}
+
+# --- Cargo ---
+- {ecosystem: cargo, package: rsa, algorithms: [RSA], category: quantum-vulnerable, note: "RustCrypto RSA."}
+- {ecosystem: cargo, package: p256, algorithms: [ECDSA-P256], category: quantum-vulnerable, note: "NIST P-256."}
+- {ecosystem: cargo, package: p384, algorithms: [ECDSA-P384], category: quantum-vulnerable, note: "NIST P-384."}
+- {ecosystem: cargo, package: k256, algorithms: [ECDSA-secp256k1], category: quantum-vulnerable, note: "secp256k1."}
+- {ecosystem: cargo, package: ed25519-dalek, algorithms: [Ed25519], category: quantum-vulnerable, note: "Ed25519 signatures."}
+- {ecosystem: cargo, package: x25519-dalek, algorithms: [X25519], category: quantum-vulnerable, note: "X25519 key exchange."}
+- {ecosystem: cargo, package: ml-kem, algorithms: [ML-KEM], category: pq-ready, note: "RustCrypto ML-KEM."}
+- {ecosystem: cargo, package: ml-dsa, algorithms: [ML-DSA], category: pq-ready, note: "RustCrypto ML-DSA."}
+- {ecosystem: cargo, package: oqs, algorithms: [ML-KEM, ML-DSA], category: pq-ready, note: "Open Quantum Safe bindings."}
+
+# --- Maven ---
+- {ecosystem: maven, package: "org.bouncycastle:bcprov-*", algorithms: [RSA, ECDSA, ML-KEM, ML-DSA], category: config-dependent, note: "Bouncy Castle: classical and (from 1.79) ML-KEM / ML-DSA / SLH-DSA. Check which algorithms your code uses."}
+- {ecosystem: maven, package: "io.jsonwebtoken:jjwt*", algorithms: [RSA, ECDSA], category: config-dependent, note: "Algorithm depends on the configured signature algorithm."}
+- {ecosystem: maven, package: "com.nimbusds:nimbus-jose-jwt", algorithms: [RSA, ECDSA, EdDSA], category: config-dependent, note: "Algorithm depends on configuration."}
+
+# --- RubyGems / Packagist / NuGet ---
+- {ecosystem: rubygems, package: ed25519, algorithms: [Ed25519], category: quantum-vulnerable, note: "Ed25519 signatures."}
+- {ecosystem: rubygems, package: rbnacl, algorithms: [Ed25519, X25519], category: quantum-vulnerable, note: "libsodium bindings."}
+- {ecosystem: rubygems, package: jwt, algorithms: [RSA, ECDSA], category: config-dependent, note: "Algorithm depends on configuration."}
+- {ecosystem: packagist, package: "phpseclib/phpseclib", algorithms: [RSA, ECDSA], category: quantum-vulnerable, note: "Pure-PHP RSA/EC."}
+- {ecosystem: packagist, package: "firebase/php-jwt", algorithms: [RSA, ECDSA], category: config-dependent, note: "Algorithm depends on configuration."}
+- {ecosystem: nuget, package: "BouncyCastle.Cryptography", algorithms: [RSA, ECDSA, ML-KEM, ML-DSA], category: config-dependent, note: "Classical and post-quantum algorithms; check code findings."}
+- {ecosystem: nuget, package: "System.IdentityModel.Tokens.Jwt", algorithms: [RSA, ECDSA], category: config-dependent, note: "Algorithm depends on configuration."}

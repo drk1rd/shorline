@@ -1,0 +1,6 @@
+# shorline scans itself in CI. These paths contain deliberate crypto on purpose:
+# test fixtures and tests, rule packs (patterns + examples), and docs/guides.
+tests/
+src/shorline/rules/
+src/shorline/guides/
+docs/
