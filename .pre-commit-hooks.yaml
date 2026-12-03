@@ -1,0 +1,8 @@
+- id: shorline
+  name: shorline (post-quantum readiness)
+  description: Fail on high-severity RSA / elliptic-curve findings.
+  entry: shorline scan --fail-on high --quiet
+  language: python
+  pass_filenames: false
+  always_run: true
+  minimum_pre_commit_version: "3.0.0"

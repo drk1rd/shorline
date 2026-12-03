@@ -1,0 +1,77 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e '.[dev]'
+      - run: ruff check src tests scripts
+      - run: ruff format --check src tests scripts
+      - run: mypy
+      - run: python scripts/gen_docs.py --check
+
+  test:
+    needs: lint
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        python: ["3.10", "3.11", "3.12", "3.13"]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: pip install -e '.[dev]'
+      - name: pytest (coverage gate 85%)
+        run: pytest --cov --cov-report=term-missing --cov-report=xml
+      - name: dogfood
+        run: shorline scan . --fail-on low --quiet
+
+  build:
+    needs: lint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install build
+      - run: python -m build
+      - name: smoke-test the wheel
+        run: |
+          python -m venv /tmp/w && /tmp/w/bin/pip install dist/*.whl
+          /tmp/w/bin/shorline version
+          /tmp/w/bin/shorline scan tests/fixtures/mixed-repo --format json > /tmp/report.json
+          /tmp/w/bin/shorline explain SL-TLS-001 > /dev/null
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist/
+
+  docker:
+    needs: lint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t shorline:ci .
+      - run: docker run --rm -v "$PWD:/src:ro" shorline:ci scan /src --quiet --fail-on low
+      - name: image size (compressed, as pulled from the registry) < 120 MB
+        run: docker save shorline:ci | gzip -1 | wc -c | awk '{ printf "%.1f MB\n", $1/1048576; if ($1 > 120*1048576) exit 1 }'

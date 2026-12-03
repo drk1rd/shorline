@@ -1,0 +1,166 @@
+name: release
+
+# Tag vX.Y.Z to release. One-time manual setup:
+#  - pypi.org: add a Trusted Publisher for this repo, workflow "release.yml", environment "pypi".
+#  - GitHub: create the "pypi" environment (optionally with required reviewers).
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+env:
+  IMAGE: ghcr.io/${{ github.repository_owner }}/shorline
+
+jobs:
+  dist:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: check tag matches version
+        run: |
+          v=$(python -c "import re;print(re.search(r'__version__ = \"(.+?)\"', open('src/shorline/__init__.py').read()).group(1))")
+          test "v$v" = "${GITHUB_REF_NAME}" || { echo "tag ${GITHUB_REF_NAME} != version $v"; exit 1; }
+      - run: pip install build shiv
+      - run: python -m build
+      - name: zipapp (shiv; contains Linux x86_64 wheels of compiled deps)
+        run: shiv --compressed -c shorline -o dist-extra/shorline.pyz -p "/usr/bin/env python3" dist/*.whl
+      - uses: actions/upload-artifact@v4
+        with: {name: dist, path: dist/}
+      - uses: actions/upload-artifact@v4
+        with: {name: pyz, path: dist-extra/shorline.pyz}
+
+  pypi:
+    needs: dist
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {name: dist, path: dist/}
+      - uses: pypa/gh-action-pypi-publish@release/v1
+
+  binaries:
+    needs: dist
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {os: ubuntu-latest, name: linux-x86_64}
+          - {os: ubuntu-24.04-arm, name: linux-arm64}
+          - {os: macos-latest, name: macos-arm64}
+          - {os: macos-13, name: macos-x86_64}
+          - {os: windows-latest, name: windows-x86_64}
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install . pyinstaller
+      - name: build
+        shell: bash
+        run: |
+          pyinstaller --onefile --name shorline-${{ matrix.name }} \
+            --collect-data shorline --collect-submodules shorline \
+            src/shorline/__main__.py
+          ./dist/shorline-${{ matrix.name }}* version
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bin-${{ matrix.name }}
+          path: dist/shorline-${{ matrix.name }}*
+
+  docker:
+    needs: dist
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+      id-token: write
+      attestations: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: docker/setup-qemu-action@v3
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - id: meta
+        uses: docker/metadata-action@v5
+        with:
+          images: ${{ env.IMAGE }}
+          tags: |
+            type=semver,pattern={{version}}
+            type=semver,pattern={{major}}.{{minor}}
+            type=raw,value=latest
+      - id: push
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          platforms: linux/amd64,linux/arm64
+          push: true
+          tags: ${{ steps.meta.outputs.tags }}
+          labels: ${{ steps.meta.outputs.labels }}
+      - uses: actions/attest-build-provenance@v2
+        with:
+          subject-name: ${{ env.IMAGE }}
+          subject-digest: ${{ steps.push.outputs.digest }}
+          push-to-registry: true
+
+  github-release:
+    needs: [dist, binaries, docker, pypi]
+    if: ${{ !cancelled() && needs.dist.result == 'success' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {path: artifacts, merge-multiple: true}
+      - name: checksums
+        run: |
+          mkdir release && find artifacts -type f -exec cp {} release/ \;
+          cd release && sha256sum * > SHA256SUMS && cat SHA256SUMS
+      - uses: sigstore/gh-action-sigstore-python@v3.0.0
+        with:
+          inputs: ./release/*.whl ./release/*.tar.gz ./release/shorline.pyz
+      - uses: actions/attest-build-provenance@v2
+        with:
+          subject-path: "release/*"
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: release/*
+          generate_release_notes: true
+
+  bump-action-image:
+    # Keeps action/Dockerfile pointing at the image just published, for the next tag.
+    needs: docker
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - name: open PR bumping action/Dockerfile
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          v="${GITHUB_REF_NAME#v}"
+          sed -i "s|^FROM ghcr.io/.*/shorline:.*|FROM ${IMAGE}:${v}|" action/Dockerfile
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "chore/action-image-${v}"
+          git commit -am "action: use shorline image ${v}"
+          git push -u origin HEAD
+          gh pr create --fill

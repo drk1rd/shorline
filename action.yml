@@ -1,0 +1,39 @@
+name: "shorline: post-quantum readiness scan"
+description: "Find RSA and elliptic-curve dependencies in code, configs, keys and certificates. Offline, no telemetry."
+author: "shorline contributors"
+branding:
+  icon: shield
+  color: purple
+inputs:
+  path:
+    description: "Directory to scan, relative to the workspace."
+    required: false
+    default: "."
+  fail-on:
+    description: "Fail the step on findings at or above: critical, high, medium, low, none."
+    required: false
+    default: "high"
+  sarif:
+    description: "Also write a SARIF file for github/codeql-action/upload-sarif."
+    required: false
+    default: "false"
+  sarif-file:
+    description: "Path of the SARIF file to write."
+    required: false
+    default: "shorline.sarif"
+  args:
+    description: "Extra arguments for `shorline scan` (e.g. --hygiene --baseline .shorline-baseline.json)."
+    required: false
+    default: ""
+outputs:
+  sarif-file:
+    description: "Path of the SARIF file, when sarif is true."
+runs:
+  using: docker
+  image: action/Dockerfile
+  args:
+    - ${{ inputs.path }}
+    - ${{ inputs.fail-on }}
+    - ${{ inputs.sarif }}
+    - ${{ inputs.sarif-file }}
+    - ${{ inputs.args }}
