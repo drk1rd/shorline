@@ -3,10 +3,13 @@
 **Find every RSA and elliptic-curve dependency in your code, configs, keys and servers — then fix them.**
 One command. Zero config. Open source.
 
-[![CI](https://github.com/drk1rd/shorline/actions/workflows/ci.yml/badge.svg)](https://github.com/drk1rd/shorline/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/shorline)](https://pypi.org/project/shorline/)
-[![License](https://img.shields.io/badge/license-Apache--2.0-blue)](https://github.com/drk1rd/shorline/blob/main/LICENSE)
-[![PQ readiness: A 100](https://img.shields.io/badge/PQ%20readiness-A%20100-brightgreen)](https://github.com/drk1rd/shorline)
+[![CI](https://img.shields.io/github/actions/workflow/status/drk1rd/shorline/ci.yml?branch=main&label=CI&logo=github)](https://github.com/drk1rd/shorline/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/shorline?logo=pypi&logoColor=white&color=3775A9)](https://pypi.org/project/shorline/)
+[![Python](https://img.shields.io/pypi/pyversions/shorline?logo=python&logoColor=white)](https://pypi.org/project/shorline/)
+[![Docker](https://img.shields.io/badge/docker-ghcr.io%2Fdrk1rd%2Fshorline-2496ED?logo=docker&logoColor=white)](https://github.com/drk1rd/shorline/pkgs/container/shorline)
+[![License](https://img.shields.io/pypi/l/shorline?color=blue)](https://github.com/drk1rd/shorline/blob/main/LICENSE)
+[![PQ readiness: A 100](https://img.shields.io/badge/PQ%20readiness-A%20100-brightgreen)](https://github.com/drk1rd/shorline/blob/main/docs/scoring.md)
+[![Leaderboard](https://img.shields.io/badge/leaderboard-top%201%2C000%20sites-0ca30c)](https://shorline.drk1rd.com/)
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/drk1rd/shorline/main/docs/assets/demo.svg" alt="shorline scan output: a score of 12/100 (grade F), quantum-vulnerable findings in nginx and sshd configs, Python, Java and Go code, certificates and JWTs, one hard-coded algorithm, and one PQ-ready signal" width="860">
