@@ -22,9 +22,15 @@ weekly) and commits it; Cloudflare Pages builds and serves the site from the rep
 3. **Save and Deploy.** The first build publishes the snapshot already in `leaderboard/data/`.
 4. Optional: **Settings → Build → Build watch paths**, include `site/*`,
    `leaderboard/*` and `scripts/leaderboard.py`, so code-only commits don't rebuild the site.
-5. Optional: **Custom domains** to serve it from your own domain.
-6. If the project name or domain differs from `shorline.pages.dev`, update the leaderboard
-   link in `README.md`. Per-site badges use the page's own address, so they need no change.
+5. **Custom domains → Set up a custom domain** → `shorline.drk1rd.com`.
+   - If `drk1rd.com` already uses Cloudflare DNS, Cloudflare adds the record and the
+     certificate for you; it is live within minutes.
+   - If the DNS is elsewhere, add the record your provider is told to create:
+     `CNAME shorline → <project>.pages.dev`, then wait for Cloudflare to verify it.
+6. The README links to `https://shorline.drk1rd.com/`. If you pick another hostname, update
+   that link. Per-site badges use the page's own address, so they need no change.
+7. Optional: add a Cloudflare **Bulk Redirect** from `shorline.pages.dev` to
+   `https://shorline.drk1rd.com`, so badges and links all use one address.
 
 ## How updates flow
 

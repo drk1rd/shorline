@@ -17,7 +17,7 @@ One command. Zero config. Open source.
 ## How ready is the web?
 
 shorline probes the Tranco top 1,000 sites every week and publishes the results:
-**[the post-quantum readiness leaderboard](https://shorline.pages.dev/)**.
+**[the post-quantum readiness leaderboard](https://shorline.drk1rd.com/)**.
 In the first run (2026-12-03), **420 of the 673 sites that answered HTTPS (62%) chose a hybrid post-quantum key exchange**; 151 used classical key exchange only and 102 had no TLS 1.3 at all. Every number comes from a real probe; the raw data is in [`leaderboard/data/`](leaderboard/data/).
 
 > ### Is RSA broken?
