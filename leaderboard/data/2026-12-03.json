@@ -1,0 +1,8238 @@
+{
+ "date": "2026-12-03",
+ "shorline_version": "0.1.0",
+ "tranco_list_id": "94LZ2",
+ "sites": [
+  {
+   "rank": 1,
+   "domain": "google.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "google.com"
+  },
+  {
+   "rank": 2,
+   "domain": "cloudflare.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "cloudflare.com"
+  },
+  {
+   "rank": 3,
+   "domain": "amazonaws.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "amazonaws.com"
+  },
+  {
+   "rank": 4,
+   "domain": "facebook.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "facebook.com"
+  },
+  {
+   "rank": 5,
+   "domain": "fbcdn.net",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "fbcdn.net"
+  },
+  {
+   "rank": 6,
+   "domain": "ezviz7.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "www.ezviz7.com"
+  },
+  {
+   "rank": 7,
+   "domain": "gstatic.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "gstatic.com"
+  },
+  {
+   "rank": 8,
+   "domain": "microsoft.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "SecP256r1MLKEM768",
+   "cert": "RSA-2048",
+   "host": "microsoft.com"
+  },
+  {
+   "rank": 9,
+   "domain": "googleapis.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "googleapis.com"
+  },
+  {
+   "rank": 10,
+   "domain": "youtube.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "youtube.com"
+  },
+  {
+   "rank": 11,
+   "domain": "akamai.net",
+   "status": "unreachable",
+   "error": "could not connect to www.akamai.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.akamai.net"
+  },
+  {
+   "rank": 12,
+   "domain": "apple.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "apple.com"
+  },
+  {
+   "rank": 13,
+   "domain": "instagram.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "instagram.com"
+  },
+  {
+   "rank": 14,
+   "domain": "hicloudcam.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "www.hicloudcam.com"
+  },
+  {
+   "rank": 15,
+   "domain": "akamaiedge.net",
+   "status": "unreachable",
+   "error": "could not connect to www.akamaiedge.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.akamaiedge.net"
+  },
+  {
+   "rank": 16,
+   "domain": "linkedin.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "linkedin.com"
+  },
+  {
+   "rank": 17,
+   "domain": "azure.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "azure.com"
+  },
+  {
+   "rank": 18,
+   "domain": "twitter.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "twitter.com"
+  },
+  {
+   "rank": 19,
+   "domain": "appsflyersdk.com",
+   "status": "unreachable",
+   "error": "could not connect to www.appsflyersdk.com:443: [Errno 61] Connection refused",
+   "host": "www.appsflyersdk.com"
+  },
+  {
+   "rank": 20,
+   "domain": "akadns.net",
+   "status": "unreachable",
+   "error": "could not connect to www.akadns.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.akadns.net"
+  },
+  {
+   "rank": 21,
+   "domain": "mail.ru",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "mail.ru"
+  },
+  {
+   "rank": 22,
+   "domain": "googlevideo.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "googlevideo.com"
+  },
+  {
+   "rank": 23,
+   "domain": "googletagmanager.com",
+   "status": "unreachable",
+   "error": "could not connect to www.googletagmanager.com:443: [Errno 61] Connection refused",
+   "host": "www.googletagmanager.com"
+  },
+  {
+   "rank": 24,
+   "domain": "office.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "secp384r1",
+   "cert": "RSA-2048",
+   "host": "office.com"
+  },
+  {
+   "rank": 25,
+   "domain": "cloudfront.net",
+   "status": "unreachable",
+   "error": "could not connect to www.cloudfront.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.cloudfront.net"
+  },
+  {
+   "rank": 26,
+   "domain": "domaincontrol.com",
+   "status": "unreachable",
+   "error": "could not connect to www.domaincontrol.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.domaincontrol.com"
+  },
+  {
+   "rank": 27,
+   "domain": "amazon.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "amazon.com"
+  },
+  {
+   "rank": 28,
+   "domain": "live.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "secp384r1",
+   "cert": "RSA-2048",
+   "host": "live.com"
+  },
+  {
+   "rank": 29,
+   "domain": "sharepoint.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "secp384r1",
+   "cert": "RSA-2048",
+   "host": "sharepoint.com"
+  },
+  {
+   "rank": 30,
+   "domain": "cloud.microsoft",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "cloud.microsoft"
+  },
+  {
+   "rank": 31,
+   "domain": "aaplimg.com",
+   "status": "unreachable",
+   "error": "could not connect to www.aaplimg.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.aaplimg.com"
+  },
+  {
+   "rank": 32,
+   "domain": "dzen.ru",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "ECDSA-P256",
+   "host": "dzen.ru"
+  },
+  {
+   "rank": 33,
+   "domain": "github.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "ECDSA-P256",
+   "host": "github.com"
+  },
+  {
+   "rank": 34,
+   "domain": "gtld-servers.net",
+   "status": "unreachable",
+   "error": "could not connect to www.gtld-servers.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.gtld-servers.net"
+  },
+  {
+   "rank": 35,
+   "domain": "gwfb.net",
+   "status": "unreachable",
+   "error": "could not connect to www.gwfb.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.gwfb.net"
+  },
+  {
+   "rank": 36,
+   "domain": "trafficmanager.net",
+   "status": "unreachable",
+   "error": "could not connect to www.trafficmanager.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.trafficmanager.net"
+  },
+  {
+   "rank": 37,
+   "domain": "wikipedia.org",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "ECDSA-P256",
+   "host": "wikipedia.org"
+  },
+  {
+   "rank": 38,
+   "domain": "netflix.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "ECDSA-P256",
+   "host": "netflix.com"
+  },
+  {
+   "rank": 39,
+   "domain": "office.net",
+   "status": "unreachable",
+   "error": "could not connect to www.office.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.office.net"
+  },
+  {
+   "rank": 40,
+   "domain": "triplinkintl.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "triplinkintl.com"
+  },
+  {
+   "rank": 41,
+   "domain": "apple-dns.net",
+   "status": "unreachable",
+   "error": "could not connect to www.apple-dns.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.apple-dns.net"
+  },
+  {
+   "rank": 42,
+   "domain": "fastly.net",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "fastly.net"
+  },
+  {
+   "rank": 43,
+   "domain": "whatsapp.net",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "whatsapp.net"
+  },
+  {
+   "rank": 44,
+   "domain": "bing.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "secp384r1",
+   "cert": "RSA-2048",
+   "host": "bing.com"
+  },
+  {
+   "rank": 45,
+   "domain": "x.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "x.com"
+  },
+  {
+   "rank": 46,
+   "domain": "pv-cdn.net",
+   "status": "unreachable",
+   "error": "could not connect to www.pv-cdn.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.pv-cdn.net"
+  },
+  {
+   "rank": 47,
+   "domain": "doubleclick.net",
+   "status": "unreachable",
+   "error": "could not connect to www.doubleclick.net:443: [Errno 61] Connection refused",
+   "host": "www.doubleclick.net"
+  },
+  {
+   "rank": 48,
+   "domain": "googleusercontent.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "googleusercontent.com"
+  },
+  {
+   "rank": 49,
+   "domain": "centinel-analytica.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "centinel-analytica.com"
+  },
+  {
+   "rank": 50,
+   "domain": "googlesyndication.com",
+   "status": "unreachable",
+   "error": "could not connect to www.googlesyndication.com:443: [Errno 61] Connection refused",
+   "host": "www.googlesyndication.com"
+  },
+  {
+   "rank": 51,
+   "domain": "windows.net",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "windows.net"
+  },
+  {
+   "rank": 52,
+   "domain": "youtu.be",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "youtu.be"
+  },
+  {
+   "rank": 53,
+   "domain": "pinterest.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "pinterest.com"
+  },
+  {
+   "rank": 54,
+   "domain": "microsoftonline.com",
+   "status": "unreachable",
+   "error": "could not connect to www.microsoftonline.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.microsoftonline.com"
+  },
+  {
+   "rank": 55,
+   "domain": "w2rt6byl5nf1opmc-a.com",
+   "status": "unreachable",
+   "error": "could not connect to www.w2rt6byl5nf1opmc-a.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.w2rt6byl5nf1opmc-a.com"
+  },
+  {
+   "rank": 56,
+   "domain": "cloudflare.net",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "cloudflare.net"
+  },
+  {
+   "rank": 57,
+   "domain": "zoom.us",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "zoom.us"
+  },
+  {
+   "rank": 58,
+   "domain": "icloud.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "icloud.com"
+  },
+  {
+   "rank": 59,
+   "domain": "skype.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "skype.com"
+  },
+  {
+   "rank": 60,
+   "domain": "goo.gl",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "goo.gl"
+  },
+  {
+   "rank": 61,
+   "domain": "wordpress.org",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "wordpress.org"
+  },
+  {
+   "rank": 62,
+   "domain": "adobe.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "adobe.com"
+  },
+  {
+   "rank": 63,
+   "domain": "tiktok.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "tiktok.com"
+  },
+  {
+   "rank": 64,
+   "domain": "whatsapp.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "whatsapp.com"
+  },
+  {
+   "rank": 65,
+   "domain": "windowsupdate.com",
+   "status": "unreachable",
+   "error": "could not connect to www.windowsupdate.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.windowsupdate.com"
+  },
+  {
+   "rank": 66,
+   "domain": "digicert.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "digicert.com"
+  },
+  {
+   "rank": 67,
+   "domain": "wa.me",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "wa.me"
+  },
+  {
+   "rank": 68,
+   "domain": "gandi.net",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-4096",
+   "host": "gandi.net"
+  },
+  {
+   "rank": 69,
+   "domain": "gvt1.com",
+   "status": "unreachable",
+   "error": "could not connect to www.gvt1.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.gvt1.com"
+  },
+  {
+   "rank": 70,
+   "domain": "myfritz.net",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "myfritz.net"
+  },
+  {
+   "rank": 71,
+   "domain": "googledomains.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "googledomains.com"
+  },
+  {
+   "rank": 72,
+   "domain": "yahoo.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "ECDSA-P256",
+   "host": "yahoo.com"
+  },
+  {
+   "rank": 73,
+   "domain": "lsrelayaccess.com",
+   "status": "unreachable",
+   "error": "could not connect to www.lsrelayaccess.com:443: timed out",
+   "host": "www.lsrelayaccess.com"
+  },
+  {
+   "rank": 74,
+   "domain": "a2z.com",
+   "status": "unreachable",
+   "error": "could not connect to www.a2z.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.a2z.com"
+  },
+  {
+   "rank": 75,
+   "domain": "edgekey.net",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "www.edgekey.net"
+  },
+  {
+   "rank": 76,
+   "domain": "tiktokcdn.com",
+   "status": "unreachable",
+   "error": "could not connect to www.tiktokcdn.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.tiktokcdn.com"
+  },
+  {
+   "rank": 77,
+   "domain": "spotify.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "spotify.com"
+  },
+  {
+   "rank": 78,
+   "domain": "amazonvideo.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "amazonvideo.com"
+  },
+  {
+   "rank": 79,
+   "domain": "opera.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "ECDSA-P256",
+   "host": "opera.com"
+  },
+  {
+   "rank": 80,
+   "domain": "h264.io",
+   "status": "unreachable",
+   "error": "could not connect to www.h264.io:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.h264.io"
+  },
+  {
+   "rank": 81,
+   "domain": "b-cdn.net",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "b-cdn.net"
+  },
+  {
+   "rank": 82,
+   "domain": "roblox.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "roblox.com"
+  },
+  {
+   "rank": 83,
+   "domain": "vimeo.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "vimeo.com"
+  },
+  {
+   "rank": 84,
+   "domain": "aws.dev",
+   "status": "unreachable",
+   "error": "could not connect to www.aws.dev:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.aws.dev"
+  },
+  {
+   "rank": 85,
+   "domain": "epicgames.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "epicgames.com"
+  },
+  {
+   "rank": 86,
+   "domain": "ntp.org",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "ntp.org"
+  },
+  {
+   "rank": 87,
+   "domain": "baidu.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "baidu.com"
+  },
+  {
+   "rank": 88,
+   "domain": "qq.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "qq.com"
+  },
+  {
+   "rank": 89,
+   "domain": "3gppnetwork.org",
+   "status": "unreachable",
+   "error": "could not connect to www.3gppnetwork.org:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.3gppnetwork.org"
+  },
+  {
+   "rank": 90,
+   "domain": "tiktokv.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "tiktokv.com"
+  },
+  {
+   "rank": 91,
+   "domain": "workers.dev",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "workers.dev"
+  },
+  {
+   "rank": 92,
+   "domain": "nginx.org",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "ECDSA-P256",
+   "host": "nginx.org"
+  },
+  {
+   "rank": 93,
+   "domain": "cdninstagram.com",
+   "status": "unreachable",
+   "error": "could not connect to www.cdninstagram.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.cdninstagram.com"
+  },
+  {
+   "rank": 94,
+   "domain": "mozilla.org",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "mozilla.org"
+  },
+  {
+   "rank": 95,
+   "domain": "intuit.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "intuit.com"
+  },
+  {
+   "rank": 96,
+   "domain": "cdn77.org",
+   "status": "unreachable",
+   "error": "could not connect to www.cdn77.org:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.cdn77.org"
+  },
+  {
+   "rank": 97,
+   "domain": "f5.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "f5.com"
+  },
+  {
+   "rank": 98,
+   "domain": "blogspot.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "blogspot.com"
+  },
+  {
+   "rank": 99,
+   "domain": "t.me",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "t.me"
+  },
+  {
+   "rank": 100,
+   "domain": "msn.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "secp384r1",
+   "cert": "RSA-2048",
+   "host": "msn.com"
+  },
+  {
+   "rank": 101,
+   "domain": "wordpress.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "wordpress.com"
+  },
+  {
+   "rank": 102,
+   "domain": "nginx.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "nginx.com"
+  },
+  {
+   "rank": 103,
+   "domain": "edgesuite.net",
+   "status": "unreachable",
+   "error": "could not connect to www.edgesuite.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.edgesuite.net"
+  },
+  {
+   "rank": 104,
+   "domain": "sentry.io",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "sentry.io"
+  },
+  {
+   "rank": 105,
+   "domain": "yandex.ru",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "ECDSA-P256",
+   "host": "yandex.ru"
+  },
+  {
+   "rank": 106,
+   "domain": "t-online.de",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "t-online.de"
+  },
+  {
+   "rank": 107,
+   "domain": "2mdn.net",
+   "status": "unreachable",
+   "error": "could not connect to www.2mdn.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.2mdn.net"
+  },
+  {
+   "rank": 108,
+   "domain": "europa.eu",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "secp256r1",
+   "cert": "RSA-2048",
+   "host": "europa.eu"
+  },
+  {
+   "rank": 109,
+   "domain": "chatgpt.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "chatgpt.com"
+  },
+  {
+   "rank": 110,
+   "domain": "ui.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "ui.com"
+  },
+  {
+   "rank": 111,
+   "domain": "akam.net",
+   "status": "unreachable",
+   "error": "could not connect to www.akam.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.akam.net"
+  },
+  {
+   "rank": 112,
+   "domain": "reddit.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "reddit.com"
+  },
+  {
+   "rank": 113,
+   "domain": "azurefd.net",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "SecP256r1MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "www.azurefd.net"
+  },
+  {
+   "rank": 114,
+   "domain": "root-servers.net",
+   "status": "unreachable",
+   "error": "could not connect to www.root-servers.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.root-servers.net"
+  },
+  {
+   "rank": 115,
+   "domain": "gvt2.com",
+   "status": "unreachable",
+   "error": "could not connect to www.gvt2.com:443: [Errno 61] Connection refused",
+   "host": "www.gvt2.com"
+  },
+  {
+   "rank": 116,
+   "domain": "aliyuncs.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "ECDSA-P256",
+   "host": "aliyuncs.com"
+  },
+  {
+   "rank": 117,
+   "domain": "bit.ly",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "bit.ly"
+  },
+  {
+   "rank": 118,
+   "domain": "webex.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "webex.com"
+  },
+  {
+   "rank": 119,
+   "domain": "fastly-edge.com",
+   "status": "unreachable",
+   "error": "could not connect to www.fastly-edge.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.fastly-edge.com"
+  },
+  {
+   "rank": 120,
+   "domain": "amazon.dev",
+   "status": "unreachable",
+   "error": "could not connect to www.amazon.dev:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.amazon.dev"
+  },
+  {
+   "rank": 121,
+   "domain": "samsung.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "samsung.com"
+  },
+  {
+   "rank": 122,
+   "domain": "openai.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "openai.com"
+  },
+  {
+   "rank": 123,
+   "domain": "yandex.net",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "ECDSA-P256",
+   "host": "yandex.net"
+  },
+  {
+   "rank": 124,
+   "domain": "lencr.org",
+   "status": "unreachable",
+   "error": "could not connect to www.lencr.org:443: timed out",
+   "host": "www.lencr.org"
+  },
+  {
+   "rank": 125,
+   "domain": "adobe.io",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "adobe.io"
+  },
+  {
+   "rank": 126,
+   "domain": "github.io",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "github.io"
+  },
+  {
+   "rank": 127,
+   "domain": "nih.gov",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "nih.gov"
+  },
+  {
+   "rank": 128,
+   "domain": "windows.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "windows.com"
+  },
+  {
+   "rank": 129,
+   "domain": "office365.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "office365.com"
+  },
+  {
+   "rank": 130,
+   "domain": "dropbox.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "dropbox.com"
+  },
+  {
+   "rank": 131,
+   "domain": "static.microsoft",
+   "status": "unreachable",
+   "error": "could not connect to www.static.microsoft:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.static.microsoft"
+  },
+  {
+   "rank": 132,
+   "domain": "ytimg.com",
+   "status": "unreachable",
+   "error": "could not connect to www.ytimg.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.ytimg.com"
+  },
+  {
+   "rank": 133,
+   "domain": "registrar-servers.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P384",
+   "host": "registrar-servers.com"
+  },
+  {
+   "rank": 134,
+   "domain": "outlook.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "secp384r1",
+   "cert": "RSA-2048",
+   "host": "outlook.com"
+  },
+  {
+   "rank": 135,
+   "domain": "android.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "android.com"
+  },
+  {
+   "rank": 136,
+   "domain": "duckdns.org",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "duckdns.org"
+  },
+  {
+   "rank": 137,
+   "domain": "apache.org",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "apache.org"
+  },
+  {
+   "rank": 138,
+   "domain": "nflxso.net",
+   "status": "unreachable",
+   "error": "could not connect to www.nflxso.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.nflxso.net"
+  },
+  {
+   "rank": 139,
+   "domain": "cloudflare-dns.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "cloudflare-dns.com"
+  },
+  {
+   "rank": 140,
+   "domain": "tm-azurefd.net",
+   "status": "unreachable",
+   "error": "could not connect to www.tm-azurefd.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.tm-azurefd.net"
+  },
+  {
+   "rank": 141,
+   "domain": "nic.ru",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "nic.ru"
+  },
+  {
+   "rank": 142,
+   "domain": "archive.org",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "archive.org"
+  },
+  {
+   "rank": 143,
+   "domain": "akamaized.net",
+   "status": "unreachable",
+   "error": "could not connect to www.akamaized.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.akamaized.net"
+  },
+  {
+   "rank": 144,
+   "domain": "dns-parking.com",
+   "status": "unreachable",
+   "error": "could not connect to www.dns-parking.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.dns-parking.com"
+  },
+  {
+   "rank": 145,
+   "domain": "azurewebsites.net",
+   "status": "unreachable",
+   "error": "could not connect to www.azurewebsites.net:443: [Errno 61] Connection refused",
+   "host": "www.azurewebsites.net"
+  },
+  {
+   "rank": 146,
+   "domain": "dotaplabs.net",
+   "status": "unreachable",
+   "error": "could not connect to www.dotaplabs.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.dotaplabs.net"
+  },
+  {
+   "rank": 147,
+   "domain": "spo-msedge.net",
+   "status": "unreachable",
+   "error": "could not connect to www.spo-msedge.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.spo-msedge.net"
+  },
+  {
+   "rank": 148,
+   "domain": "shopify.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "shopify.com"
+  },
+  {
+   "rank": 149,
+   "domain": "forms.gle",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "forms.gle"
+  },
+  {
+   "rank": 150,
+   "domain": "okcdn.ru",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "okcdn.ru"
+  },
+  {
+   "rank": 151,
+   "domain": "virginm.net",
+   "status": "unreachable",
+   "error": "could not connect to www.virginm.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.virginm.net"
+  },
+  {
+   "rank": 152,
+   "domain": "jomodns.com",
+   "status": "unreachable",
+   "error": "could not connect to www.jomodns.com:443: timed out",
+   "host": "www.jomodns.com"
+  },
+  {
+   "rank": 153,
+   "domain": "tumblr.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "tumblr.com"
+  },
+  {
+   "rank": 154,
+   "domain": "crashlytics.com",
+   "status": "unreachable",
+   "error": "could not connect to www.crashlytics.com:443: [Errno 61] Connection refused",
+   "host": "www.crashlytics.com"
+  },
+  {
+   "rank": 155,
+   "domain": "nytimes.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "nytimes.com"
+  },
+  {
+   "rank": 156,
+   "domain": "trbcdn.net",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "secp384r1",
+   "cert": "RSA-2048",
+   "host": "trbcdn.net"
+  },
+  {
+   "rank": 157,
+   "domain": "meraki.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "meraki.com"
+  },
+  {
+   "rank": 158,
+   "domain": "cnn.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P384",
+   "host": "cnn.com"
+  },
+  {
+   "rank": 159,
+   "domain": "discord.gg",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "discord.gg"
+  },
+  {
+   "rank": 160,
+   "domain": "ubuntu.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "ubuntu.com"
+  },
+  {
+   "rank": 161,
+   "domain": "ipify.org",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "ipify.org"
+  },
+  {
+   "rank": 162,
+   "domain": "samsungcloud.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "samsungcloud.com"
+  },
+  {
+   "rank": 163,
+   "domain": "forter.com",
+   "status": "unreachable",
+   "error": "could not connect to www.forter.com:443: [Errno 61] Connection refused",
+   "host": "www.forter.com"
+  },
+  {
+   "rank": 164,
+   "domain": "telegram.org",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "telegram.org"
+  },
+  {
+   "rank": 165,
+   "domain": "vk.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "vk.com"
+  },
+  {
+   "rank": 166,
+   "domain": "creativecommons.org",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "creativecommons.org"
+  },
+  {
+   "rank": 167,
+   "domain": "gravatar.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "gravatar.com"
+  },
+  {
+   "rank": 168,
+   "domain": "pages.dev",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "pages.dev"
+  },
+  {
+   "rank": 169,
+   "domain": "amazon-adsystem.com",
+   "status": "unreachable",
+   "error": "could not connect to www.amazon-adsystem.com:443: [Errno 61] Connection refused",
+   "host": "www.amazon-adsystem.com"
+  },
+  {
+   "rank": 170,
+   "domain": "ksyuncdn.com",
+   "status": "unreachable",
+   "error": "could not connect to www.ksyuncdn.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.ksyuncdn.com"
+  },
+  {
+   "rank": 171,
+   "domain": "supertms.com",
+   "status": "unreachable",
+   "error": "could not connect to www.supertms.com:443: timed out",
+   "host": "www.supertms.com"
+  },
+  {
+   "rank": 172,
+   "domain": "w3.org",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "w3.org"
+  },
+  {
+   "rank": 173,
+   "domain": "telekom.net",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "telekom.net"
+  },
+  {
+   "rank": 174,
+   "domain": "paypal.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "www.paypal.com"
+  },
+  {
+   "rank": 175,
+   "domain": "firefox-portal-detection.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "host": "firefox-portal-detection.com"
+  },
+  {
+   "rank": 176,
+   "domain": "google-analytics.com",
+   "status": "unreachable",
+   "error": "could not connect to www.google-analytics.com:443: [Errno 61] Connection refused",
+   "host": "www.google-analytics.com"
+  },
+  {
+   "rank": 177,
+   "domain": "dnsowl.com",
+   "status": "unreachable",
+   "error": "could not connect to www.dnsowl.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.dnsowl.com"
+  },
+  {
+   "rank": 178,
+   "domain": "reg.ru",
+   "status": "unreachable",
+   "error": "could not connect to www.reg.ru:443: timed out",
+   "host": "www.reg.ru"
+  },
+  {
+   "rank": 179,
+   "domain": "snapchat.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "snapchat.com"
+  },
+  {
+   "rank": 180,
+   "domain": "discord.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "discord.com"
+  },
+  {
+   "rank": 181,
+   "domain": "flickr.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "flickr.com"
+  },
+  {
+   "rank": 182,
+   "domain": "macromedia.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "www.macromedia.com"
+  },
+  {
+   "rank": 183,
+   "domain": "example.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "example.com"
+  },
+  {
+   "rank": 184,
+   "domain": "pki.goog",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "pki.goog"
+  },
+  {
+   "rank": 185,
+   "domain": "ax-msedge.net",
+   "status": "unreachable",
+   "error": "could not connect to www.ax-msedge.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.ax-msedge.net"
+  },
+  {
+   "rank": 186,
+   "domain": "doi.org",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "doi.org"
+  },
+  {
+   "rank": 187,
+   "domain": "omtrdc.net",
+   "status": "unreachable",
+   "error": "could not connect to www.omtrdc.net:443: [Errno 61] Connection refused",
+   "host": "www.omtrdc.net"
+  },
+  {
+   "rank": 188,
+   "domain": "hcaptcha.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "hcaptcha.com"
+  },
+  {
+   "rank": 189,
+   "domain": "awswaf.com",
+   "status": "unreachable",
+   "error": "could not connect to www.awswaf.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.awswaf.com"
+  },
+  {
+   "rank": 190,
+   "domain": "youtube-nocookie.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "youtube-nocookie.com"
+  },
+  {
+   "rank": 191,
+   "domain": "nflximg.com",
+   "status": "unreachable",
+   "error": "could not connect to www.nflximg.com:443: timed out",
+   "host": "www.nflximg.com"
+  },
+  {
+   "rank": 192,
+   "domain": "theguardian.com",
+   "status": "unreachable",
+   "error": "could not connect to www.theguardian.com:443: timed out",
+   "host": "www.theguardian.com"
+  },
+  {
+   "rank": 193,
+   "domain": "scorecardresearch.com",
+   "status": "unreachable",
+   "error": "could not connect to www.scorecardresearch.com:443: [Errno 61] Connection refused",
+   "host": "www.scorecardresearch.com"
+  },
+  {
+   "rank": 194,
+   "domain": "soundcloud.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "soundcloud.com"
+  },
+  {
+   "rank": 195,
+   "domain": "kaspersky.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "kaspersky.com"
+  },
+  {
+   "rank": 196,
+   "domain": "mts.ru",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "mts.ru"
+  },
+  {
+   "rank": 197,
+   "domain": "astrumu.io",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "ECDSA-P256",
+   "host": "astrumu.io"
+  },
+  {
+   "rank": 198,
+   "domain": "brave.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "brave.com"
+  },
+  {
+   "rank": 199,
+   "domain": "ebay.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "www.ebay.com"
+  },
+  {
+   "rank": 200,
+   "domain": "msedge.net",
+   "status": "unreachable",
+   "error": "could not connect to www.msedge.net:443: timed out",
+   "host": "www.msedge.net"
+  },
+  {
+   "rank": 201,
+   "domain": "unity3d.com",
+   "status": "unreachable",
+   "error": "could not connect to www.unity3d.com:443: timed out",
+   "cert": "RSA-2048",
+   "host": "www.unity3d.com"
+  },
+  {
+   "rank": 202,
+   "domain": "medium.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "medium.com"
+  },
+  {
+   "rank": 203,
+   "domain": "playstation.net",
+   "status": "unreachable",
+   "error": "could not connect to www.playstation.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.playstation.net"
+  },
+  {
+   "rank": 204,
+   "domain": "tbcache.com",
+   "status": "unreachable",
+   "error": "could not connect to www.tbcache.com:443: timed out",
+   "host": "www.tbcache.com"
+  },
+  {
+   "rank": 205,
+   "domain": "wikimedia.org",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "ECDSA-P256",
+   "host": "wikimedia.org"
+  },
+  {
+   "rank": 206,
+   "domain": "skyhigh.cloud",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-4096",
+   "host": "skyhigh.cloud"
+  },
+  {
+   "rank": 207,
+   "domain": "godaddy.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "godaddy.com"
+  },
+  {
+   "rank": 208,
+   "domain": "roku.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "roku.com"
+  },
+  {
+   "rank": 209,
+   "domain": "withgoogle.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "withgoogle.com"
+  },
+  {
+   "rank": 210,
+   "domain": "azureedge.net",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "SecP256r1MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "www.azureedge.net"
+  },
+  {
+   "rank": 211,
+   "domain": "avcdn.net",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "www.avcdn.net"
+  },
+  {
+   "rank": 212,
+   "domain": "ttdns2.com",
+   "status": "unreachable",
+   "error": "could not connect to www.ttdns2.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.ttdns2.com"
+  },
+  {
+   "rank": 213,
+   "domain": "vk.ru",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "vk.ru"
+  },
+  {
+   "rank": 214,
+   "domain": "publicnode.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "publicnode.com"
+  },
+  {
+   "rank": 215,
+   "domain": "iiko.it",
+   "status": "unreachable",
+   "error": "could not connect to www.iiko.it:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.iiko.it"
+  },
+  {
+   "rank": 216,
+   "domain": "comcast.net",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "comcast.net"
+  },
+  {
+   "rank": 217,
+   "domain": "bbc.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "www.bbc.com"
+  },
+  {
+   "rank": 218,
+   "domain": "hichina.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "ECDSA-P256",
+   "host": "www.hichina.com"
+  },
+  {
+   "rank": 219,
+   "domain": "app-measurement.com",
+   "status": "unreachable",
+   "error": "could not connect to www.app-measurement.com:443: [Errno 61] Connection refused",
+   "host": "www.app-measurement.com"
+  },
+  {
+   "rank": 220,
+   "domain": "quickconnect.to",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "quickconnect.to"
+  },
+  {
+   "rank": 221,
+   "domain": "namecheap.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P384",
+   "host": "namecheap.com"
+  },
+  {
+   "rank": 222,
+   "domain": "criteo.com",
+   "status": "unreachable",
+   "error": "could not connect to www.criteo.com:443: [Errno 61] Connection refused",
+   "host": "www.criteo.com"
+  },
+  {
+   "rank": 223,
+   "domain": "sciencedirect.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "sciencedirect.com"
+  },
+  {
+   "rank": 224,
+   "domain": "oracle.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "oracle.com"
+  },
+  {
+   "rank": 225,
+   "domain": "googletagservices.com",
+   "status": "unreachable",
+   "error": "could not connect to www.googletagservices.com:443: [Errno 61] Connection refused",
+   "host": "www.googletagservices.com"
+  },
+  {
+   "rank": 226,
+   "domain": "forbes.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "www.forbes.com"
+  },
+  {
+   "rank": 227,
+   "domain": "stripe.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "ECDSA-P256",
+   "host": "stripe.com"
+  },
+  {
+   "rank": 228,
+   "domain": "nist.gov",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "nist.gov"
+  },
+  {
+   "rank": 229,
+   "domain": "wsdvs.com",
+   "status": "unreachable",
+   "error": "could not connect to www.wsdvs.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.wsdvs.com"
+  },
+  {
+   "rank": 230,
+   "domain": "weather.com",
+   "status": "unreachable",
+   "error": "could not connect to www.weather.com:443: timed out",
+   "cert": "ECDSA-P256",
+   "host": "www.weather.com"
+  },
+  {
+   "rank": 231,
+   "domain": "crcdn.pro",
+   "status": "unreachable",
+   "error": "could not connect to www.crcdn.pro:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.crcdn.pro"
+  },
+  {
+   "rank": 232,
+   "domain": "cdngslb.com",
+   "status": "unreachable",
+   "error": "could not connect to www.cdngslb.com:443: timed out",
+   "host": "www.cdngslb.com"
+  },
+  {
+   "rank": 233,
+   "domain": "cisco.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "cisco.com"
+  },
+  {
+   "rank": 234,
+   "domain": "mit.edu",
+   "status": "unreachable",
+   "error": "could not connect to www.mit.edu:443: timed out",
+   "cert": "RSA-2048",
+   "host": "www.mit.edu"
+  },
+  {
+   "rank": 235,
+   "domain": "xiaomi.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "xiaomi.com"
+  },
+  {
+   "rank": 236,
+   "domain": "twitch.tv",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "www.twitch.tv"
+  },
+  {
+   "rank": 237,
+   "domain": "mtgglobals.com",
+   "status": "unreachable",
+   "error": "could not connect to www.mtgglobals.com:443: [Errno 61] Connection refused",
+   "host": "www.mtgglobals.com"
+  },
+  {
+   "rank": 238,
+   "domain": "amplitude.com",
+   "status": "unreachable",
+   "error": "could not connect to www.amplitude.com:443: [Errno 61] Connection refused",
+   "host": "www.amplitude.com"
+  },
+  {
+   "rank": 239,
+   "domain": "adtrafficquality.google",
+   "status": "unreachable",
+   "error": "could not connect to www.adtrafficquality.google:443: [Errno 61] Connection refused",
+   "host": "www.adtrafficquality.google"
+  },
+  {
+   "rank": 240,
+   "domain": "xcal.tv",
+   "status": "unreachable",
+   "error": "could not connect to www.xcal.tv:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.xcal.tv"
+  },
+  {
+   "rank": 241,
+   "domain": "researchgate.net",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "researchgate.net"
+  },
+  {
+   "rank": 242,
+   "domain": "bbc.co.uk",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "bbc.co.uk"
+  },
+  {
+   "rank": 243,
+   "domain": "akamaihd.net",
+   "status": "unreachable",
+   "error": "could not connect to www.akamaihd.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.akamaihd.net"
+  },
+  {
+   "rank": 244,
+   "domain": "demdex.net",
+   "status": "unreachable",
+   "error": "could not connect to www.demdex.net:443: [Errno 61] Connection refused",
+   "host": "www.demdex.net"
+  },
+  {
+   "rank": 245,
+   "domain": "app-analytics-services.com",
+   "status": "unreachable",
+   "error": "could not connect to www.app-analytics-services.com:443: [Errno 61] Connection refused",
+   "host": "www.app-analytics-services.com"
+  },
+  {
+   "rank": 246,
+   "domain": "sfx.ms",
+   "status": "unreachable",
+   "error": "could not connect to www.sfx.ms:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.sfx.ms"
+  },
+  {
+   "rank": 247,
+   "domain": "shifen.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "host": "www.shifen.com"
+  },
+  {
+   "rank": 248,
+   "domain": "msftconnecttest.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "www.msftconnecttest.com"
+  },
+  {
+   "rank": 249,
+   "domain": "ttvnw.net",
+   "status": "unreachable",
+   "error": "could not connect to www.ttvnw.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.ttvnw.net"
+  },
+  {
+   "rank": 250,
+   "domain": "sourceforge.net",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "sourceforge.net"
+  },
+  {
+   "rank": 251,
+   "domain": "applovin.com",
+   "status": "unreachable",
+   "error": "could not connect to www.applovin.com:443: [Errno 61] Connection refused",
+   "host": "www.applovin.com"
+  },
+  {
+   "rank": 252,
+   "domain": "googleblog.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "googleblog.com"
+  },
+  {
+   "rank": 253,
+   "domain": "salesforce.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "salesforce.com"
+  },
+  {
+   "rank": 254,
+   "domain": "t.co",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "t.co"
+  },
+  {
+   "rank": 255,
+   "domain": "bytefcdn-oversea.com",
+   "status": "unreachable",
+   "error": "could not connect to www.bytefcdn-oversea.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.bytefcdn-oversea.com"
+  },
+  {
+   "rank": 256,
+   "domain": "yccdn.ru",
+   "status": "unreachable",
+   "error": "could not connect to www.yccdn.ru:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.yccdn.ru"
+  },
+  {
+   "rank": 257,
+   "domain": "ailawandorder.com",
+   "status": "unreachable",
+   "error": "could not connect to www.ailawandorder.com:443: timed out",
+   "host": "www.ailawandorder.com"
+  },
+  {
+   "rank": 258,
+   "domain": "rbxcdn.com",
+   "status": "unreachable",
+   "error": "could not connect to www.rbxcdn.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.rbxcdn.com"
+  },
+  {
+   "rank": 259,
+   "domain": "shopifysvc.com",
+   "status": "unreachable",
+   "error": "could not connect to www.shopifysvc.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.shopifysvc.com"
+  },
+  {
+   "rank": 260,
+   "domain": "aliyuncsslbintl.com",
+   "status": "unreachable",
+   "error": "could not connect to www.aliyuncsslbintl.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.aliyuncsslbintl.com"
+  },
+  {
+   "rank": 261,
+   "domain": "dnsmadeeasy.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "dnsmadeeasy.com"
+  },
+  {
+   "rank": 262,
+   "domain": "yandexcloud.net",
+   "status": "unreachable",
+   "error": "could not connect to www.yandexcloud.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.yandexcloud.net"
+  },
+  {
+   "rank": 263,
+   "domain": "alibabadns.com",
+   "status": "unreachable",
+   "error": "could not connect to www.alibabadns.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.alibabadns.com"
+  },
+  {
+   "rank": 264,
+   "domain": "charter.net",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "charter.net"
+  },
+  {
+   "rank": 265,
+   "domain": "who.int",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "who.int"
+  },
+  {
+   "rank": 266,
+   "domain": "canva.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "canva.com"
+  },
+  {
+   "rank": 267,
+   "domain": "cpanel.net",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "cpanel.net"
+  },
+  {
+   "rank": 268,
+   "domain": "cdn-apple.com",
+   "status": "unreachable",
+   "error": "could not connect to www.cdn-apple.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.cdn-apple.com"
+  },
+  {
+   "rank": 269,
+   "domain": "hubspot.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "hubspot.com"
+  },
+  {
+   "rank": 270,
+   "domain": "r2zb9by05ne1mdf3-a.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "r2zb9by05ne1mdf3-a.com"
+  },
+  {
+   "rank": 271,
+   "domain": "onelink.me",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "onelink.me"
+  },
+  {
+   "rank": 272,
+   "domain": "imdb.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "imdb.com"
+  },
+  {
+   "rank": 273,
+   "domain": "ip-api.com",
+   "status": "unreachable",
+   "error": "could not connect to www.ip-api.com:443: timed out",
+   "host": "www.ip-api.com"
+  },
+  {
+   "rank": 274,
+   "domain": "linktr.ee",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "linktr.ee"
+  },
+  {
+   "rank": 275,
+   "domain": "alidns.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "ECDSA-P256",
+   "host": "alidns.com"
+  },
+  {
+   "rank": 276,
+   "domain": "wixsite.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "www.wixsite.com"
+  },
+  {
+   "rank": 277,
+   "domain": "datadoghq.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "datadoghq.com"
+  },
+  {
+   "rank": 278,
+   "domain": "googleadservices.com",
+   "status": "unreachable",
+   "error": "could not connect to www.googleadservices.com:443: [Errno 61] Connection refused",
+   "host": "www.googleadservices.com"
+  },
+  {
+   "rank": 279,
+   "domain": "telecid.ru",
+   "status": "unreachable",
+   "error": "could not connect to www.telecid.ru:443: [Errno 61] Connection refused",
+   "host": "www.telecid.ru"
+  },
+  {
+   "rank": 280,
+   "domain": "mybluehost.me",
+   "status": "unreachable",
+   "error": "could not connect to www.mybluehost.me:443: [Errno 61] Connection refused",
+   "host": "www.mybluehost.me"
+  },
+  {
+   "rank": 281,
+   "domain": "slack.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "slack.com"
+  },
+  {
+   "rank": 282,
+   "domain": "online-metrix.net",
+   "status": "unreachable",
+   "error": "could not connect to www.online-metrix.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.online-metrix.net"
+  },
+  {
+   "rank": 283,
+   "domain": "nflxvideo.net",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "host": "nflxvideo.net"
+  },
+  {
+   "rank": 284,
+   "domain": "ibm.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "www.ibm.com"
+  },
+  {
+   "rank": 285,
+   "domain": "zendesk.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "zendesk.com"
+  },
+  {
+   "rank": 286,
+   "domain": "launchdarkly.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "ECDSA-P256",
+   "host": "launchdarkly.com"
+  },
+  {
+   "rank": 287,
+   "domain": "chatgpt.site",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "chatgpt.site"
+  },
+  {
+   "rank": 288,
+   "domain": "hp.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "hp.com"
+  },
+  {
+   "rank": 289,
+   "domain": "reuters.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "reuters.com"
+  },
+  {
+   "rank": 290,
+   "domain": "nature.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "nature.com"
+  },
+  {
+   "rank": 291,
+   "domain": "www.gov.uk",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "www.gov.uk"
+  },
+  {
+   "rank": 292,
+   "domain": "ozon.ru",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-4096",
+   "host": "ozon.ru"
+  },
+  {
+   "rank": 293,
+   "domain": "archive.ph",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "host": "archive.ph"
+  },
+  {
+   "rank": 294,
+   "domain": "afternic.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "afternic.com"
+  },
+  {
+   "rank": 295,
+   "domain": "myshopify.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "myshopify.com"
+  },
+  {
+   "rank": 296,
+   "domain": "telegram.me",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "telegram.me"
+  },
+  {
+   "rank": 297,
+   "domain": "ggpht.com",
+   "status": "unreachable",
+   "error": "could not connect to www.ggpht.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.ggpht.com"
+  },
+  {
+   "rank": 298,
+   "domain": "steampowered.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "steampowered.com"
+  },
+  {
+   "rank": 299,
+   "domain": "wac-msedge.net",
+   "status": "unreachable",
+   "error": "could not connect to www.wac-msedge.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.wac-msedge.net"
+  },
+  {
+   "rank": 300,
+   "domain": "tiktokcdn-us.com",
+   "status": "unreachable",
+   "error": "could not connect to www.tiktokcdn-us.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.tiktokcdn-us.com"
+  },
+  {
+   "rank": 301,
+   "domain": "jsdelivr.net",
+   "status": "unreachable",
+   "error": "could not connect to www.jsdelivr.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.jsdelivr.net"
+  },
+  {
+   "rank": 302,
+   "domain": "booking.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "booking.com"
+  },
+  {
+   "rank": 303,
+   "domain": "media-amazon.com",
+   "status": "unreachable",
+   "error": "could not connect to www.media-amazon.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.media-amazon.com"
+  },
+  {
+   "rank": 304,
+   "domain": "anthropic.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "anthropic.com"
+  },
+  {
+   "rank": 305,
+   "domain": "vercel-dns-016.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "www.vercel-dns-016.com"
+  },
+  {
+   "rank": 306,
+   "domain": "tinyurl.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "tinyurl.com"
+  },
+  {
+   "rank": 307,
+   "domain": "grammarly.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "grammarly.com"
+  },
+  {
+   "rank": 308,
+   "domain": "springer.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "springer.com"
+  },
+  {
+   "rank": 309,
+   "domain": "casalemedia.com",
+   "status": "unreachable",
+   "error": "could not connect to www.casalemedia.com:443: [Errno 61] Connection refused",
+   "host": "www.casalemedia.com"
+  },
+  {
+   "rank": 310,
+   "domain": "wiley.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "wiley.com"
+  },
+  {
+   "rank": 311,
+   "domain": "gamepass.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "host": "gamepass.com"
+  },
+  {
+   "rank": 312,
+   "domain": "launchpad.net",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "launchpad.net"
+  },
+  {
+   "rank": 313,
+   "domain": "avast.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "avast.com"
+  },
+  {
+   "rank": 314,
+   "domain": "miui.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "miui.com"
+  },
+  {
+   "rank": 315,
+   "domain": "cloudflareinsights.com",
+   "status": "unreachable",
+   "error": "could not connect to www.cloudflareinsights.com:443: [Errno 61] Connection refused",
+   "host": "www.cloudflareinsights.com"
+  },
+  {
+   "rank": 316,
+   "domain": "spov-msedge.net",
+   "status": "unreachable",
+   "error": "could not connect to www.spov-msedge.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.spov-msedge.net"
+  },
+  {
+   "rank": 317,
+   "domain": "msftncsi.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "www.msftncsi.com"
+  },
+  {
+   "rank": 318,
+   "domain": "vungle.com",
+   "status": "unreachable",
+   "error": "could not connect to www.vungle.com:443: [Errno 61] Connection refused",
+   "host": "www.vungle.com"
+  },
+  {
+   "rank": 319,
+   "domain": "vkuserphoto.ru",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "vkuserphoto.ru"
+  },
+  {
+   "rank": 320,
+   "domain": "byteoversea.net",
+   "status": "unreachable",
+   "error": "could not connect to www.byteoversea.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.byteoversea.net"
+  },
+  {
+   "rank": 321,
+   "domain": "wsj.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "wsj.com"
+  },
+  {
+   "rank": 322,
+   "domain": "name-services.com",
+   "status": "unreachable",
+   "error": "could not connect to www.name-services.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.name-services.com"
+  },
+  {
+   "rank": 323,
+   "domain": "appsflyer.com",
+   "status": "unreachable",
+   "error": "could not connect to www.appsflyer.com:443: [Errno 61] Connection refused",
+   "host": "www.appsflyer.com"
+  },
+  {
+   "rank": 324,
+   "domain": "douyincdn.com",
+   "status": "unreachable",
+   "error": "could not connect to www.douyincdn.com:443: [Errno 65] No route to host",
+   "host": "www.douyincdn.com"
+  },
+  {
+   "rank": 325,
+   "domain": "debian.org",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "debian.org"
+  },
+  {
+   "rank": 326,
+   "domain": "heytapmobile.com",
+   "status": "unreachable",
+   "error": "could not connect to www.heytapmobile.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.heytapmobile.com"
+  },
+  {
+   "rank": 327,
+   "domain": "imcmdb.net",
+   "status": "unreachable",
+   "error": "could not connect to www.imcmdb.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.imcmdb.net"
+  },
+  {
+   "rank": 328,
+   "domain": "php.net",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "php.net"
+  },
+  {
+   "rank": 329,
+   "domain": "vedcdnlb.com",
+   "status": "unreachable",
+   "error": "could not connect to www.vedcdnlb.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.vedcdnlb.com"
+  },
+  {
+   "rank": 330,
+   "domain": "trustpilot.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "trustpilot.com"
+  },
+  {
+   "rank": 331,
+   "domain": "amazon.co.uk",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "amazon.co.uk"
+  },
+  {
+   "rank": 332,
+   "domain": "alicdn.com",
+   "status": "unreachable",
+   "error": "could not connect to www.alicdn.com:443: timed out",
+   "host": "www.alicdn.com"
+  },
+  {
+   "rank": 333,
+   "domain": "rubiconproject.com",
+   "status": "unreachable",
+   "error": "could not connect to www.rubiconproject.com:443: [Errno 61] Connection refused",
+   "host": "www.rubiconproject.com"
+  },
+  {
+   "rank": 334,
+   "domain": "volcfcdndvs.com",
+   "status": "unreachable",
+   "error": "could not connect to www.volcfcdndvs.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.volcfcdndvs.com"
+  },
+  {
+   "rank": 335,
+   "domain": "weibo.com",
+   "status": "unreachable",
+   "error": "could not connect to www.weibo.com:443: timed out",
+   "host": "www.weibo.com"
+  },
+  {
+   "rank": 336,
+   "domain": "espn.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "espn.com"
+  },
+  {
+   "rank": 337,
+   "domain": "harvard.edu",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "harvard.edu"
+  },
+  {
+   "rank": 338,
+   "domain": "archive.is",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "host": "archive.is"
+  },
+  {
+   "rank": 339,
+   "domain": "paloaltonetworks.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "paloaltonetworks.com"
+  },
+  {
+   "rank": 340,
+   "domain": "dynatrace.com",
+   "status": "unreachable",
+   "error": "could not connect to www.dynatrace.com:443: [Errno 61] Connection refused",
+   "host": "www.dynatrace.com"
+  },
+  {
+   "rank": 341,
+   "domain": "clarity.ms",
+   "status": "unreachable",
+   "error": "could not connect to www.clarity.ms:443: [Errno 61] Connection refused",
+   "host": "www.clarity.ms"
+  },
+  {
+   "rank": 342,
+   "domain": "okta.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "okta.com"
+  },
+  {
+   "rank": 343,
+   "domain": "plex.direct",
+   "status": "unreachable",
+   "error": "could not connect to www.plex.direct:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.plex.direct"
+  },
+  {
+   "rank": 344,
+   "domain": "autodesk.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "autodesk.com"
+  },
+  {
+   "rank": 345,
+   "domain": "etsy.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "etsy.com"
+  },
+  {
+   "rank": 346,
+   "domain": "on.aws",
+   "status": "unreachable",
+   "error": "could not connect to www.on.aws:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.on.aws"
+  },
+  {
+   "rank": 347,
+   "domain": "smartadserver.com",
+   "status": "unreachable",
+   "error": "could not connect to www.smartadserver.com:443: [Errno 61] Connection refused",
+   "host": "www.smartadserver.com"
+  },
+  {
+   "rank": 348,
+   "domain": "manulife-sinochem.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "host": "www.manulife-sinochem.com"
+  },
+  {
+   "rank": 349,
+   "domain": "nvidia.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "nvidia.com"
+  },
+  {
+   "rank": 350,
+   "domain": "tradingview.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "tradingview.com"
+  },
+  {
+   "rank": 351,
+   "domain": "ea.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "ea.com"
+  },
+  {
+   "rank": 352,
+   "domain": "naver.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "www.naver.com"
+  },
+  {
+   "rank": 353,
+   "domain": "steamserver.net",
+   "status": "unreachable",
+   "error": "could not connect to www.steamserver.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.steamserver.net"
+  },
+  {
+   "rank": 354,
+   "domain": "branch.io",
+   "status": "unreachable",
+   "error": "could not connect to www.branch.io:443: [Errno 61] Connection refused",
+   "host": "www.branch.io"
+  },
+  {
+   "rank": 355,
+   "domain": "gnu.org",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "host": "www.gnu.org"
+  },
+  {
+   "rank": 356,
+   "domain": "mobile.de",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "mobile.de"
+  },
+  {
+   "rank": 357,
+   "domain": "cdc.gov",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "cdc.gov"
+  },
+  {
+   "rank": 358,
+   "domain": "bilibili.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "bilibili.com"
+  },
+  {
+   "rank": 359,
+   "domain": "ok.ru",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "ok.ru"
+  },
+  {
+   "rank": 360,
+   "domain": "bsky.app",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "bsky.app"
+  },
+  {
+   "rank": 361,
+   "domain": "grammarly.io",
+   "status": "unreachable",
+   "error": "could not connect to www.grammarly.io:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.grammarly.io"
+  },
+  {
+   "rank": 362,
+   "domain": "elasticbeanstalk.com",
+   "status": "unreachable",
+   "error": "could not connect to www.elasticbeanstalk.com:443: timed out",
+   "host": "www.elasticbeanstalk.com"
+  },
+  {
+   "rank": 363,
+   "domain": "tp-link.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "tp-link.com"
+  },
+  {
+   "rank": 364,
+   "domain": "dotomi.com",
+   "status": "unreachable",
+   "error": "could not connect to www.dotomi.com:443: [Errno 61] Connection refused",
+   "host": "www.dotomi.com"
+  },
+  {
+   "rank": 365,
+   "domain": "dell.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "dell.com"
+  },
+  {
+   "rank": 366,
+   "domain": "twimg.com",
+   "status": "unreachable",
+   "error": "could not connect to www.twimg.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.twimg.com"
+  },
+  {
+   "rank": 367,
+   "domain": "xboxlive.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "xboxlive.com"
+  },
+  {
+   "rank": 368,
+   "domain": "netease.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "host": "netease.com"
+  },
+  {
+   "rank": 369,
+   "domain": "awsglobalaccelerator.com",
+   "status": "unreachable",
+   "error": "could not connect to www.awsglobalaccelerator.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.awsglobalaccelerator.com"
+  },
+  {
+   "rank": 370,
+   "domain": "un.org",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "un.org"
+  },
+  {
+   "rank": 371,
+   "domain": "checkpoint.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "checkpoint.com"
+  },
+  {
+   "rank": 372,
+   "domain": "cdnbuild.net",
+   "status": "unreachable",
+   "error": "could not connect to www.cdnbuild.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.cdnbuild.net"
+  },
+  {
+   "rank": 373,
+   "domain": "cookiedatabase.org",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "cookiedatabase.org"
+  },
+  {
+   "rank": 374,
+   "domain": "browser-intake-datadoghq.com",
+   "status": "unreachable",
+   "error": "could not connect to www.browser-intake-datadoghq.com:443: [Errno 61] Connection refused",
+   "host": "www.browser-intake-datadoghq.com"
+  },
+  {
+   "rank": 375,
+   "domain": "live-video.net",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "live-video.net"
+  },
+  {
+   "rank": 376,
+   "domain": "aliyun.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "ECDSA-P256",
+   "host": "aliyun.com"
+  },
+  {
+   "rank": 377,
+   "domain": "weebly.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "weebly.com"
+  },
+  {
+   "rank": 378,
+   "domain": "google.cn",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "google.cn"
+  },
+  {
+   "rank": 379,
+   "domain": "userapi.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "userapi.com"
+  },
+  {
+   "rank": 380,
+   "domain": "amazon.de",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "amazon.de"
+  },
+  {
+   "rank": 381,
+   "domain": "dns.google",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "dns.google"
+  },
+  {
+   "rank": 382,
+   "domain": "allawnos.com",
+   "status": "unreachable",
+   "error": "could not connect to www.allawnos.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.allawnos.com"
+  },
+  {
+   "rank": 383,
+   "domain": "stanford.edu",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "ECDSA-P256",
+   "host": "www.stanford.edu"
+  },
+  {
+   "rank": 384,
+   "domain": "wps.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "wps.com"
+  },
+  {
+   "rank": 385,
+   "domain": "amazontrust.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "amazontrust.com"
+  },
+  {
+   "rank": 386,
+   "domain": "globo.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "globo.com"
+  },
+  {
+   "rank": 387,
+   "domain": "alibaba.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "ECDSA-P256",
+   "host": "alibaba.com"
+  },
+  {
+   "rank": 388,
+   "domain": "namebrightdns.com",
+   "status": "unreachable",
+   "error": "could not connect to www.namebrightdns.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.namebrightdns.com"
+  },
+  {
+   "rank": 389,
+   "domain": "nexthink.cloud",
+   "status": "unreachable",
+   "error": "could not connect to www.nexthink.cloud:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.nexthink.cloud"
+  },
+  {
+   "rank": 390,
+   "domain": "nasa.gov",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "nasa.gov"
+  },
+  {
+   "rank": 391,
+   "domain": "claude.ai",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "claude.ai"
+  },
+  {
+   "rank": 392,
+   "domain": "worldnic.com",
+   "status": "unreachable",
+   "error": "could not connect to www.worldnic.com:443: timed out",
+   "host": "www.worldnic.com"
+  },
+  {
+   "rank": 393,
+   "domain": "issuu.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "issuu.com"
+  },
+  {
+   "rank": 394,
+   "domain": "samsungcloudsolution.com",
+   "status": "unreachable",
+   "error": "could not connect to www.samsungcloudsolution.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.samsungcloudsolution.com"
+  },
+  {
+   "rank": 395,
+   "domain": "myhuaweicloud.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "www.myhuaweicloud.com"
+  },
+  {
+   "rank": 396,
+   "domain": "plesk.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "plesk.com"
+  },
+  {
+   "rank": 397,
+   "domain": "adobe.net",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "adobe.net"
+  },
+  {
+   "rank": 398,
+   "domain": "adnxs.com",
+   "status": "unreachable",
+   "error": "could not connect to www.adnxs.com:443: [Errno 61] Connection refused",
+   "host": "www.adnxs.com"
+  },
+  {
+   "rank": 399,
+   "domain": "taobao.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "ECDSA-P256",
+   "host": "taobao.com"
+  },
+  {
+   "rank": 400,
+   "domain": "go.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "go.com"
+  },
+  {
+   "rank": 401,
+   "domain": "bloomberg.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "bloomberg.com"
+  },
+  {
+   "rank": 402,
+   "domain": "tiktokv.us",
+   "status": "unreachable",
+   "error": "could not connect to www.tiktokv.us:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.tiktokv.us"
+  },
+  {
+   "rank": 403,
+   "domain": "impervadns.net",
+   "status": "unreachable",
+   "error": "could not connect to www.impervadns.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.impervadns.net"
+  },
+  {
+   "rank": 404,
+   "domain": "spotifycdn.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "host": "www.spotifycdn.com"
+  },
+  {
+   "rank": 405,
+   "domain": "licdn.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "www.licdn.com"
+  },
+  {
+   "rank": 406,
+   "domain": "arubanetworks.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "arubanetworks.com"
+  },
+  {
+   "rank": 407,
+   "domain": "bunnyinfra.net",
+   "status": "unreachable",
+   "error": "could not connect to www.bunnyinfra.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.bunnyinfra.net"
+  },
+  {
+   "rank": 408,
+   "domain": "ibyteimg.com",
+   "status": "unreachable",
+   "error": "could not connect to www.ibyteimg.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.ibyteimg.com"
+  },
+  {
+   "rank": 409,
+   "domain": "gitlab.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "gitlab.com"
+  },
+  {
+   "rank": 410,
+   "domain": "yandex.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "ECDSA-P256",
+   "host": "yandex.com"
+  },
+  {
+   "rank": 411,
+   "domain": "washingtonpost.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "www.washingtonpost.com"
+  },
+  {
+   "rank": 412,
+   "domain": "tencent-cloud.net",
+   "status": "unreachable",
+   "error": "could not connect to www.tencent-cloud.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.tencent-cloud.net"
+  },
+  {
+   "rank": 413,
+   "domain": "scdn.co",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "www.scdn.co"
+  },
+  {
+   "rank": 414,
+   "domain": "adobedc.net",
+   "status": "unreachable",
+   "error": "could not connect to www.adobedc.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.adobedc.net"
+  },
+  {
+   "rank": 415,
+   "domain": "capcutapi.com",
+   "status": "unreachable",
+   "error": "could not connect to www.capcutapi.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.capcutapi.com"
+  },
+  {
+   "rank": 416,
+   "domain": "visualstudio.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "secp384r1",
+   "cert": "RSA-2048",
+   "host": "visualstudio.com"
+  },
+  {
+   "rank": 417,
+   "domain": "miit.gov.cn",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "www.miit.gov.cn"
+  },
+  {
+   "rank": 418,
+   "domain": "aliexpress.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "ECDSA-P256",
+   "host": "aliexpress.com"
+  },
+  {
+   "rank": 419,
+   "domain": "opendns.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "opendns.com"
+  },
+  {
+   "rank": 420,
+   "domain": "calendly.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "calendly.com"
+  },
+  {
+   "rank": 421,
+   "domain": "myqcloud.com",
+   "status": "unreachable",
+   "error": "could not connect to www.myqcloud.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.myqcloud.com"
+  },
+  {
+   "rank": 422,
+   "domain": "unsplash.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "unsplash.com"
+  },
+  {
+   "rank": 423,
+   "domain": "163.com",
+   "status": "unreachable",
+   "error": "could not connect to www.163.com:443: timed out",
+   "host": "www.163.com"
+  },
+  {
+   "rank": 424,
+   "domain": "taboola.com",
+   "status": "unreachable",
+   "error": "could not connect to www.taboola.com:443: [Errno 61] Connection refused",
+   "host": "www.taboola.com"
+  },
+  {
+   "rank": 425,
+   "domain": "icanhazip.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "icanhazip.com"
+  },
+  {
+   "rank": 426,
+   "domain": "temu.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "temu.com"
+  },
+  {
+   "rank": 427,
+   "domain": "line.me",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "line.me"
+  },
+  {
+   "rank": 428,
+   "domain": "steamcommunity.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "steamcommunity.com"
+  },
+  {
+   "rank": 429,
+   "domain": "tiktokcdn-eu.com",
+   "status": "unreachable",
+   "error": "could not connect to www.tiktokcdn-eu.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.tiktokcdn-eu.com"
+  },
+  {
+   "rank": 430,
+   "domain": "substack.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "substack.com"
+  },
+  {
+   "rank": 431,
+   "domain": "duckduckgo.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "duckduckgo.com"
+  },
+  {
+   "rank": 432,
+   "domain": "vercel-dns-017.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "www.vercel-dns-017.com"
+  },
+  {
+   "rank": 433,
+   "domain": "kwai-pro.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "www.kwai-pro.com"
+  },
+  {
+   "rank": 434,
+   "domain": "gcdn.co",
+   "status": "unreachable",
+   "error": "server rejected the probe ClientHello (alert internal_error)",
+   "host": "www.gcdn.co"
+  },
+  {
+   "rank": 435,
+   "domain": "arxiv.org",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "arxiv.org"
+  },
+  {
+   "rank": 436,
+   "domain": "expireddomains.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "expireddomains.com"
+  },
+  {
+   "rank": 437,
+   "domain": "beian.gov.cn",
+   "status": "unreachable",
+   "error": "could not connect to www.beian.gov.cn:443: [Errno 61] Connection refused",
+   "host": "www.beian.gov.cn"
+  },
+  {
+   "rank": 438,
+   "domain": "tiktokv.eu",
+   "status": "unreachable",
+   "error": "could not connect to www.tiktokv.eu:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.tiktokv.eu"
+  },
+  {
+   "rank": 439,
+   "domain": "name.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "name.com"
+  },
+  {
+   "rank": 440,
+   "domain": "heytapdl.com",
+   "status": "unreachable",
+   "error": "could not connect to www.heytapdl.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.heytapdl.com"
+  },
+  {
+   "rank": 441,
+   "domain": "bluehost.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "bluehost.com"
+  },
+  {
+   "rank": 442,
+   "domain": "aol.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "aol.com"
+  },
+  {
+   "rank": 443,
+   "domain": "netcraze.io",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "secp256r1",
+   "cert": "ECDSA-P384",
+   "host": "netcraze.io"
+  },
+  {
+   "rank": 444,
+   "domain": "run.app",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "run.app"
+  },
+  {
+   "rank": 445,
+   "domain": "mi.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "mi.com"
+  },
+  {
+   "rank": 446,
+   "domain": "openstreetmap.org",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "openstreetmap.org"
+  },
+  {
+   "rank": 447,
+   "domain": "mcafee.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "mcafee.com"
+  },
+  {
+   "rank": 448,
+   "domain": "spaceweb.pro",
+   "status": "unreachable",
+   "error": "could not connect to www.spaceweb.pro:443: timed out",
+   "host": "www.spaceweb.pro"
+  },
+  {
+   "rank": 449,
+   "domain": "firetvcaptiveportal.com",
+   "status": "unreachable",
+   "error": "could not connect to www.firetvcaptiveportal.com:443: timed out",
+   "host": "www.firetvcaptiveportal.com"
+  },
+  {
+   "rank": 450,
+   "domain": "tiktokpangle.us",
+   "status": "unreachable",
+   "error": "could not connect to www.tiktokpangle.us:443: [Errno 61] Connection refused",
+   "host": "www.tiktokpangle.us"
+  },
+  {
+   "rank": 451,
+   "domain": "duolingo.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "duolingo.com"
+  },
+  {
+   "rank": 452,
+   "domain": "dailymotion.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "secp256r1",
+   "cert": "RSA-2048",
+   "host": "dailymotion.com"
+  },
+  {
+   "rank": 453,
+   "domain": "mangosip.ru",
+   "status": "unreachable",
+   "error": "could not connect to www.mangosip.ru:443: timed out",
+   "host": "www.mangosip.ru"
+  },
+  {
+   "rank": 454,
+   "domain": "indeed.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "indeed.com"
+  },
+  {
+   "rank": 455,
+   "domain": "atlassian.net",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "atlassian.net"
+  },
+  {
+   "rank": 456,
+   "domain": "statsigapi.net",
+   "status": "unreachable",
+   "error": "could not connect to www.statsigapi.net:443: [Errno 61] Connection refused",
+   "host": "www.statsigapi.net"
+  },
+  {
+   "rank": 457,
+   "domain": "nmrodam.com",
+   "status": "unreachable",
+   "error": "could not connect to www.nmrodam.com:443: [Errno 61] Connection refused",
+   "host": "www.nmrodam.com"
+  },
+  {
+   "rank": 458,
+   "domain": "braze.com",
+   "status": "unreachable",
+   "error": "could not connect to www.braze.com:443: [Errno 61] Connection refused",
+   "host": "www.braze.com"
+  },
+  {
+   "rank": 459,
+   "domain": "intel.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "intel.com"
+  },
+  {
+   "rank": 460,
+   "domain": "drom.ru",
+   "status": "unreachable",
+   "error": "could not connect to www.drom.ru:443: timed out",
+   "cert": "RSA-2048",
+   "host": "www.drom.ru"
+  },
+  {
+   "rank": 461,
+   "domain": "eye4.cn",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "eye4.cn"
+  },
+  {
+   "rank": 462,
+   "domain": "facebook.net",
+   "status": "unreachable",
+   "error": "could not connect to www.facebook.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.facebook.net"
+  },
+  {
+   "rank": 463,
+   "domain": "teamviewer.com",
+   "status": "unreachable",
+   "error": "could not connect to www.teamviewer.com:443: timed out",
+   "cert": "RSA-2048",
+   "host": "www.teamviewer.com"
+  },
+  {
+   "rank": 464,
+   "domain": "ripn.net",
+   "status": "unreachable",
+   "error": "could not connect to www.ripn.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.ripn.net"
+  },
+  {
+   "rank": 465,
+   "domain": "yahoo.co.jp",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "yahoo.co.jp"
+  },
+  {
+   "rank": 466,
+   "domain": "featureassets.org",
+   "status": "unreachable",
+   "error": "could not connect to www.featureassets.org:443: [Errno 61] Connection refused",
+   "host": "www.featureassets.org"
+  },
+  {
+   "rank": 467,
+   "domain": "mzstatic.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "mzstatic.com"
+  },
+  {
+   "rank": 468,
+   "domain": "g.page",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "g.page"
+  },
+  {
+   "rank": 469,
+   "domain": "prodregistryv2.org",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "prodregistryv2.org"
+  },
+  {
+   "rank": 470,
+   "domain": "trendmicro.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "secp384r1",
+   "cert": "ECDSA-P256",
+   "host": "trendmicro.com"
+  },
+  {
+   "rank": 471,
+   "domain": "pixabay.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "pixabay.com"
+  },
+  {
+   "rank": 472,
+   "domain": "speedtest.net",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "speedtest.net"
+  },
+  {
+   "rank": 473,
+   "domain": "cursor.sh",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "cursor.sh"
+  },
+  {
+   "rank": 474,
+   "domain": "hostgator.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "hostgator.com"
+  },
+  {
+   "rank": 475,
+   "domain": "huawei.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "host": "huawei.com"
+  },
+  {
+   "rank": 476,
+   "domain": "footprintdns.com",
+   "status": "unreachable",
+   "error": "could not connect to www.footprintdns.com:443: [Errno 61] Connection refused",
+   "host": "www.footprintdns.com"
+  },
+  {
+   "rank": 477,
+   "domain": "kwai.net",
+   "status": "unreachable",
+   "error": "connection closed by server without a response",
+   "host": "www.kwai.net"
+  },
+  {
+   "rank": 478,
+   "domain": "shein.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "shein.com"
+  },
+  {
+   "rank": 479,
+   "domain": "dual-s-msedge.net",
+   "status": "unreachable",
+   "error": "could not connect to www.dual-s-msedge.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.dual-s-msedge.net"
+  },
+  {
+   "rank": 480,
+   "domain": "walmart.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "walmart.com"
+  },
+  {
+   "rank": 481,
+   "domain": "sina.com.cn",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "www.sina.com.cn"
+  },
+  {
+   "rank": 482,
+   "domain": "ietf.org",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "ietf.org"
+  },
+  {
+   "rank": 483,
+   "domain": "goodreads.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "goodreads.com"
+  },
+  {
+   "rank": 484,
+   "domain": "tplinkcloud.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "tplinkcloud.com"
+  },
+  {
+   "rank": 485,
+   "domain": "cnbc.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "cnbc.com"
+  },
+  {
+   "rank": 486,
+   "domain": "azure-dns.com",
+   "status": "unreachable",
+   "error": "could not connect to www.azure-dns.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.azure-dns.com"
+  },
+  {
+   "rank": 487,
+   "domain": "selectel.ru",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "selectel.ru"
+  },
+  {
+   "rank": 488,
+   "domain": "bx-msedge.net",
+   "status": "unreachable",
+   "error": "could not connect to www.bx-msedge.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.bx-msedge.net"
+  },
+  {
+   "rank": 489,
+   "domain": "dyndns.org",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "dyndns.org"
+  },
+  {
+   "rank": 490,
+   "domain": "markmonitor.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "markmonitor.com"
+  },
+  {
+   "rank": 491,
+   "domain": "force.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "force.com"
+  },
+  {
+   "rank": 492,
+   "domain": "wbx2.com",
+   "status": "unreachable",
+   "error": "could not connect to www.wbx2.com:443: timed out",
+   "host": "www.wbx2.com"
+  },
+  {
+   "rank": 493,
+   "domain": "amazon.co.jp",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "amazon.co.jp"
+  },
+  {
+   "rank": 494,
+   "domain": "gandi-ns.fr",
+   "status": "unreachable",
+   "error": "could not connect to www.gandi-ns.fr:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.gandi-ns.fr"
+  },
+  {
+   "rank": 495,
+   "domain": "oraclecloud.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "oraclecloud.com"
+  },
+  {
+   "rank": 496,
+   "domain": "share.google",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "share.google"
+  },
+  {
+   "rank": 497,
+   "domain": "adsafeprotected.com",
+   "status": "unreachable",
+   "error": "could not connect to www.adsafeprotected.com:443: [Errno 61] Connection refused",
+   "host": "www.adsafeprotected.com"
+  },
+  {
+   "rank": 498,
+   "domain": "businessinsider.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "businessinsider.com"
+  },
+  {
+   "rank": 499,
+   "domain": "scribd.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "scribd.com"
+  },
+  {
+   "rank": 500,
+   "domain": "dropcatch.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "dropcatch.com"
+  },
+  {
+   "rank": 501,
+   "domain": "foxnews.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "www.foxnews.com"
+  },
+  {
+   "rank": 502,
+   "domain": "usgovcloudapi.net",
+   "status": "unreachable",
+   "error": "could not connect to www.usgovcloudapi.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.usgovcloudapi.net"
+  },
+  {
+   "rank": 503,
+   "domain": "quora.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "quora.com"
+  },
+  {
+   "rank": 504,
+   "domain": "amagi.tv",
+   "status": "unreachable",
+   "error": "not a TLS response",
+   "host": "www.amagi.tv"
+  },
+  {
+   "rank": 505,
+   "domain": "eventbrite.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "eventbrite.com"
+  },
+  {
+   "rank": 506,
+   "domain": "wp.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "wp.com"
+  },
+  {
+   "rank": 507,
+   "domain": "openx.net",
+   "status": "unreachable",
+   "error": "could not connect to www.openx.net:443: [Errno 61] Connection refused",
+   "host": "www.openx.net"
+  },
+  {
+   "rank": 508,
+   "domain": "indiatimes.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "indiatimes.com"
+  },
+  {
+   "rank": 509,
+   "domain": "conviva.com",
+   "status": "unreachable",
+   "error": "could not connect to www.conviva.com:443: [Errno 61] Connection refused",
+   "host": "www.conviva.com"
+  },
+  {
+   "rank": 510,
+   "domain": "klaviyo.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "klaviyo.com"
+  },
+  {
+   "rank": 511,
+   "domain": "shop.app",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "shop.app"
+  },
+  {
+   "rank": 512,
+   "domain": "npr.org",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "npr.org"
+  },
+  {
+   "rank": 513,
+   "domain": "addtoany.com",
+   "status": "unreachable",
+   "error": "could not connect to www.addtoany.com:443: [Errno 61] Connection refused",
+   "host": "www.addtoany.com"
+  },
+  {
+   "rank": 514,
+   "domain": "usercontent.goog",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "usercontent.goog"
+  },
+  {
+   "rank": 515,
+   "domain": "e2ro.com",
+   "status": "unreachable",
+   "error": "could not connect to www.e2ro.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.e2ro.com"
+  },
+  {
+   "rank": 516,
+   "domain": "list-manage.com",
+   "status": "unreachable",
+   "error": "could not connect to www.list-manage.com:443: timed out",
+   "host": "www.list-manage.com"
+  },
+  {
+   "rank": 517,
+   "domain": "docker.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "docker.com"
+  },
+  {
+   "rank": 518,
+   "domain": "statista.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P384",
+   "host": "statista.com"
+  },
+  {
+   "rank": 519,
+   "domain": "google.de",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "google.de"
+  },
+  {
+   "rank": 520,
+   "domain": "blogger.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "blogger.com"
+  },
+  {
+   "rank": 521,
+   "domain": "inmobi.com",
+   "status": "unreachable",
+   "error": "could not connect to www.inmobi.com:443: [Errno 61] Connection refused",
+   "host": "www.inmobi.com"
+  },
+  {
+   "rank": 522,
+   "domain": "netangels.ru",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "netangels.ru"
+  },
+  {
+   "rank": 523,
+   "domain": "wcdnga.com",
+   "status": "unreachable",
+   "error": "could not connect to www.wcdnga.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.wcdnga.com"
+  },
+  {
+   "rank": 524,
+   "domain": "icloud-content.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "icloud-content.com"
+  },
+  {
+   "rank": 525,
+   "domain": "ddnss.de",
+   "status": "unreachable",
+   "error": "could not connect to www.ddnss.de:443: timed out",
+   "host": "www.ddnss.de"
+  },
+  {
+   "rank": 526,
+   "domain": "immedia-semi.com",
+   "status": "unreachable",
+   "error": "could not connect to www.immedia-semi.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.immedia-semi.com"
+  },
+  {
+   "rank": 527,
+   "domain": "capcut.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "capcut.com"
+  },
+  {
+   "rank": 528,
+   "domain": "adobedtm.com",
+   "status": "unreachable",
+   "error": "could not connect to www.adobedtm.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.adobedtm.com"
+  },
+  {
+   "rank": 529,
+   "domain": "pixiepuff.ru",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "ECDSA-P256",
+   "host": "pixiepuff.ru"
+  },
+  {
+   "rank": 530,
+   "domain": "crpt.ru",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "crpt.ru"
+  },
+  {
+   "rank": 531,
+   "domain": "amzn.to",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "amzn.to"
+  },
+  {
+   "rank": 532,
+   "domain": "nease.net",
+   "status": "unreachable",
+   "error": "could not connect to www.nease.net:443: timed out",
+   "host": "www.nease.net"
+  },
+  {
+   "rank": 533,
+   "domain": "gmail.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "gmail.com"
+  },
+  {
+   "rank": 534,
+   "domain": "mysql.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "mysql.com"
+  },
+  {
+   "rank": 535,
+   "domain": "trueconf.net",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "trueconf.net"
+  },
+  {
+   "rank": 536,
+   "domain": "kaspersky-labs.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "ECDSA-P384",
+   "host": "www.kaspersky-labs.com"
+  },
+  {
+   "rank": 537,
+   "domain": "nr-data.net",
+   "status": "unreachable",
+   "error": "could not connect to www.nr-data.net:443: [Errno 61] Connection refused",
+   "host": "www.nr-data.net"
+  },
+  {
+   "rank": 538,
+   "domain": "firefox.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "firefox.com"
+  },
+  {
+   "rank": 539,
+   "domain": "sophos.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "sophos.com"
+  },
+  {
+   "rank": 540,
+   "domain": "mozilla.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "mozilla.com"
+  },
+  {
+   "rank": 541,
+   "domain": "3lift.com",
+   "status": "unreachable",
+   "error": "could not connect to www.3lift.com:443: [Errno 61] Connection refused",
+   "host": "www.3lift.com"
+  },
+  {
+   "rank": 542,
+   "domain": "cornell.edu",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "cornell.edu"
+  },
+  {
+   "rank": 543,
+   "domain": "ipv4only.arpa",
+   "status": "unreachable",
+   "error": "could not connect to www.ipv4only.arpa:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.ipv4only.arpa"
+  },
+  {
+   "rank": 544,
+   "domain": "bdydns.com",
+   "status": "unreachable",
+   "error": "could not connect to www.bdydns.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.bdydns.com"
+  },
+  {
+   "rank": 545,
+   "domain": "sc-gw.com",
+   "status": "unreachable",
+   "error": "could not connect to www.sc-gw.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.sc-gw.com"
+  },
+  {
+   "rank": 546,
+   "domain": "qlivecdn.com",
+   "status": "unreachable",
+   "error": "could not connect to www.qlivecdn.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.qlivecdn.com"
+  },
+  {
+   "rank": 547,
+   "domain": "google.com.hk",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "google.com.hk"
+  },
+  {
+   "rank": 548,
+   "domain": "svc.ms",
+   "status": "unreachable",
+   "error": "could not connect to www.svc.ms:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.svc.ms"
+  },
+  {
+   "rank": 549,
+   "domain": "rocket-cdn.com",
+   "status": "unreachable",
+   "error": "could not connect to www.rocket-cdn.com:443: [Errno 61] Connection refused",
+   "host": "www.rocket-cdn.com"
+  },
+  {
+   "rank": 550,
+   "domain": "fast.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "fast.com"
+  },
+  {
+   "rank": 551,
+   "domain": "tandfonline.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "tandfonline.com"
+  },
+  {
+   "rank": 552,
+   "domain": "exp-tas.com",
+   "status": "unreachable",
+   "error": "could not connect to www.exp-tas.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.exp-tas.com"
+  },
+  {
+   "rank": 553,
+   "domain": "mega.co.nz",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "mega.co.nz"
+  },
+  {
+   "rank": 554,
+   "domain": "threads.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "threads.com"
+  },
+  {
+   "rank": 555,
+   "domain": "eset.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-3072",
+   "host": "eset.com"
+  },
+  {
+   "rank": 556,
+   "domain": "stackoverflow.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "stackoverflow.com"
+  },
+  {
+   "rank": 557,
+   "domain": "oup.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "oup.com"
+  },
+  {
+   "rank": 558,
+   "domain": "maricopa.gov",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "ECDSA-P256",
+   "host": "maricopa.gov"
+  },
+  {
+   "rank": 559,
+   "domain": "dnspod.net",
+   "status": "unreachable",
+   "error": "could not connect to www.dnspod.net:443: timed out",
+   "host": "www.dnspod.net"
+  },
+  {
+   "rank": 560,
+   "domain": "atlassian.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "atlassian.com"
+  },
+  {
+   "rank": 561,
+   "domain": "sohu.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "sohu.com"
+  },
+  {
+   "rank": 562,
+   "domain": "pubmatic.com",
+   "status": "unreachable",
+   "error": "could not connect to www.pubmatic.com:443: [Errno 61] Connection refused",
+   "host": "www.pubmatic.com"
+  },
+  {
+   "rank": 563,
+   "domain": "ezvizlife.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "ezvizlife.com"
+  },
+  {
+   "rank": 564,
+   "domain": "whecloud.com",
+   "status": "unreachable",
+   "error": "could not connect to www.whecloud.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.whecloud.com"
+  },
+  {
+   "rank": 565,
+   "domain": "discord.media",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "discord.media"
+  },
+  {
+   "rank": 566,
+   "domain": "ca.gov",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "SecP256r1MLKEM768",
+   "cert": "RSA-2048",
+   "host": "ca.gov"
+  },
+  {
+   "rank": 567,
+   "domain": "fandom.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "fandom.com"
+  },
+  {
+   "rank": 568,
+   "domain": "chinamobile.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "host": "www.chinamobile.com"
+  },
+  {
+   "rank": 569,
+   "domain": "behance.net",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "behance.net"
+  },
+  {
+   "rank": 570,
+   "domain": "media.net",
+   "status": "unreachable",
+   "error": "could not connect to www.media.net:443: [Errno 61] Connection refused",
+   "host": "www.media.net"
+  },
+  {
+   "rank": 571,
+   "domain": "dashnxdomain.net",
+   "status": "unreachable",
+   "error": "could not connect to www.dashnxdomain.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.dashnxdomain.net"
+  },
+  {
+   "rank": 572,
+   "domain": "goskope.com",
+   "status": "unreachable",
+   "error": "could not connect to www.goskope.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.goskope.com"
+  },
+  {
+   "rank": 573,
+   "domain": "wired.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "wired.com"
+  },
+  {
+   "rank": 574,
+   "domain": "ft.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "ft.com"
+  },
+  {
+   "rank": 575,
+   "domain": "adsrvr.org",
+   "status": "unreachable",
+   "error": "could not connect to www.adsrvr.org:443: [Errno 61] Connection refused",
+   "host": "www.adsrvr.org"
+  },
+  {
+   "rank": 576,
+   "domain": "timeweb.ru",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "timeweb.ru"
+  },
+  {
+   "rank": 577,
+   "domain": "dailymail.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "dailymail.com"
+  },
+  {
+   "rank": 578,
+   "domain": "vercel.app",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "vercel.app"
+  },
+  {
+   "rank": 579,
+   "domain": "mediatek.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "mediatek.com"
+  },
+  {
+   "rank": 580,
+   "domain": "byteglb.com",
+   "status": "unreachable",
+   "error": "could not connect to www.byteglb.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.byteglb.com"
+  },
+  {
+   "rank": 581,
+   "domain": "samsungqbe.com",
+   "status": "unreachable",
+   "error": "could not connect to www.samsungqbe.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.samsungqbe.com"
+  },
+  {
+   "rank": 582,
+   "domain": "deviantart.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "deviantart.com"
+  },
+  {
+   "rank": 583,
+   "domain": "squarespacedns.com",
+   "status": "unreachable",
+   "error": "could not connect to www.squarespacedns.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.squarespacedns.com"
+  },
+  {
+   "rank": 584,
+   "domain": "360yield.com",
+   "status": "unreachable",
+   "error": "could not connect to www.360yield.com:443: [Errno 61] Connection refused",
+   "host": "www.360yield.com"
+  },
+  {
+   "rank": 585,
+   "domain": "comcast.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "comcast.com"
+  },
+  {
+   "rank": 586,
+   "domain": "noaa.gov",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "noaa.gov"
+  },
+  {
+   "rank": 587,
+   "domain": "rakuten.co.jp",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "rakuten.co.jp"
+  },
+  {
+   "rank": 588,
+   "domain": "slideshare.net",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "slideshare.net"
+  },
+  {
+   "rank": 589,
+   "domain": "uol.com.br",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "uol.com.br"
+  },
+  {
+   "rank": 590,
+   "domain": "aboutads.info",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "aboutads.info"
+  },
+  {
+   "rank": 591,
+   "domain": "edgecdn.ru",
+   "status": "unreachable",
+   "error": "server rejected the probe ClientHello (alert internal_error)",
+   "host": "www.edgecdn.ru"
+  },
+  {
+   "rank": 592,
+   "domain": "live.net",
+   "status": "unreachable",
+   "error": "could not connect to www.live.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.live.net"
+  },
+  {
+   "rank": 593,
+   "domain": "cloudns.net",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-4096",
+   "host": "cloudns.net"
+  },
+  {
+   "rank": 594,
+   "domain": "time.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "time.com"
+  },
+  {
+   "rank": 595,
+   "domain": "max.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "max.com"
+  },
+  {
+   "rank": 596,
+   "domain": "playstation.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "playstation.com"
+  },
+  {
+   "rank": 597,
+   "domain": "resolver.arpa",
+   "status": "unreachable",
+   "error": "could not connect to www.resolver.arpa:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.resolver.arpa"
+  },
+  {
+   "rank": 598,
+   "domain": "samsungapps.com",
+   "status": "unreachable",
+   "error": "could not connect to www.samsungapps.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.samsungapps.com"
+  },
+  {
+   "rank": 599,
+   "domain": "ks-cdn.com",
+   "status": "unreachable",
+   "error": "could not connect to www.ks-cdn.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.ks-cdn.com"
+  },
+  {
+   "rank": 600,
+   "domain": "herokudns.com",
+   "status": "unreachable",
+   "error": "could not connect to www.herokudns.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.herokudns.com"
+  },
+  {
+   "rank": 601,
+   "domain": "supercell.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "supercell.com"
+  },
+  {
+   "rank": 602,
+   "domain": "ieee.org",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "secp256r1",
+   "cert": "RSA-2048",
+   "host": "ieee.org"
+  },
+  {
+   "rank": 603,
+   "domain": "wix.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "secp256r1",
+   "cert": "RSA-2048",
+   "host": "wix.com"
+  },
+  {
+   "rank": 604,
+   "domain": "tripadvisor.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "tripadvisor.com"
+  },
+  {
+   "rank": 605,
+   "domain": "mdpi.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "mdpi.com"
+  },
+  {
+   "rank": 606,
+   "domain": "rlcdn.com",
+   "status": "unreachable",
+   "error": "could not connect to www.rlcdn.com:443: [Errno 61] Connection refused",
+   "host": "www.rlcdn.com"
+  },
+  {
+   "rank": 607,
+   "domain": "vidaahub.com",
+   "status": "unreachable",
+   "error": "could not connect to www.vidaahub.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.vidaahub.com"
+  },
+  {
+   "rank": 608,
+   "domain": "jquery.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "jquery.com"
+  },
+  {
+   "rank": 609,
+   "domain": "unesco.org",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "ECDSA-P384",
+   "host": "unesco.org"
+  },
+  {
+   "rank": 610,
+   "domain": "squarespace.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "squarespace.com"
+  },
+  {
+   "rank": 611,
+   "domain": "intercom.io",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "intercom.io"
+  },
+  {
+   "rank": 612,
+   "domain": "hotjar.com",
+   "status": "unreachable",
+   "error": "could not connect to www.hotjar.com:443: [Errno 61] Connection refused",
+   "host": "www.hotjar.com"
+  },
+  {
+   "rank": 613,
+   "domain": "techcrunch.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "techcrunch.com"
+  },
+  {
+   "rank": 614,
+   "domain": "target.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "target.com"
+  },
+  {
+   "rank": 615,
+   "domain": "bamgrid.com",
+   "status": "unreachable",
+   "error": "could not connect to www.bamgrid.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.bamgrid.com"
+  },
+  {
+   "rank": 616,
+   "domain": "onetrust.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "onetrust.com"
+  },
+  {
+   "rank": 617,
+   "domain": "cdn20.com",
+   "status": "unreachable",
+   "error": "could not connect to www.cdn20.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.cdn20.com"
+  },
+  {
+   "rank": 618,
+   "domain": "twc.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "www.twc.com"
+  },
+  {
+   "rank": 619,
+   "domain": "ring.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "ring.com"
+  },
+  {
+   "rank": 620,
+   "domain": "iso.org",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "iso.org"
+  },
+  {
+   "rank": 621,
+   "domain": "sagepub.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "sagepub.com"
+  },
+  {
+   "rank": 622,
+   "domain": "stackadapt.com",
+   "status": "unreachable",
+   "error": "could not connect to www.stackadapt.com:443: [Errno 61] Connection refused",
+   "host": "www.stackadapt.com"
+  },
+  {
+   "rank": 623,
+   "domain": "amazon.fr",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "amazon.fr"
+  },
+  {
+   "rank": 624,
+   "domain": "optimizely.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "optimizely.com"
+  },
+  {
+   "rank": 625,
+   "domain": "doubleverify.com",
+   "status": "unreachable",
+   "error": "could not connect to www.doubleverify.com:443: [Errno 61] Connection refused",
+   "host": "www.doubleverify.com"
+  },
+  {
+   "rank": 626,
+   "domain": "vkuser.net",
+   "status": "unreachable",
+   "error": "could not connect to www.vkuser.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.vkuser.net"
+  },
+  {
+   "rank": 627,
+   "domain": "t-msedge.net",
+   "status": "unreachable",
+   "error": "could not connect to www.t-msedge.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.t-msedge.net"
+  },
+  {
+   "rank": 628,
+   "domain": "smaato.net",
+   "status": "unreachable",
+   "error": "could not connect to www.smaato.net:443: [Errno 61] Connection refused",
+   "host": "www.smaato.net"
+  },
+  {
+   "rank": 629,
+   "domain": "digitalocean.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "digitalocean.com"
+  },
+  {
+   "rank": 630,
+   "domain": "box.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "box.com"
+  },
+  {
+   "rank": 631,
+   "domain": "accuweather.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "accuweather.com"
+  },
+  {
+   "rank": 632,
+   "domain": "dreamhost.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "dreamhost.com"
+  },
+  {
+   "rank": 633,
+   "domain": "avito.ru",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "avito.ru"
+  },
+  {
+   "rank": 634,
+   "domain": "ikea.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "ikea.com"
+  },
+  {
+   "rank": 635,
+   "domain": "githubusercontent.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "www.githubusercontent.com"
+  },
+  {
+   "rank": 636,
+   "domain": "meta.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "meta.com"
+  },
+  {
+   "rank": 637,
+   "domain": "ups.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "ups.com"
+  },
+  {
+   "rank": 638,
+   "domain": "msidentity.com",
+   "status": "unreachable",
+   "error": "could not connect to www.msidentity.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.msidentity.com"
+  },
+  {
+   "rank": 639,
+   "domain": "vercel-dns-3.com",
+   "status": "unreachable",
+   "error": "could not connect to www.vercel-dns-3.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.vercel-dns-3.com"
+  },
+  {
+   "rank": 640,
+   "domain": "gtm-a2b2.com",
+   "status": "unreachable",
+   "error": "could not connect to www.gtm-a2b2.com:443: timed out",
+   "host": "www.gtm-a2b2.com"
+  },
+  {
+   "rank": 641,
+   "domain": "telegraph.co.uk",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "telegraph.co.uk"
+  },
+  {
+   "rank": 642,
+   "domain": "shopee.com.br",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "shopee.com.br"
+  },
+  {
+   "rank": 643,
+   "domain": "telephony.goog",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "ECDSA-P256",
+   "host": "telephony.goog"
+  },
+  {
+   "rank": 644,
+   "domain": "merriam-webster.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "merriam-webster.com"
+  },
+  {
+   "rank": 645,
+   "domain": "loc.gov",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "loc.gov"
+  },
+  {
+   "rank": 646,
+   "domain": "t-s1-msedge.net",
+   "status": "unreachable",
+   "error": "could not connect to www.t-s1-msedge.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.t-s1-msedge.net"
+  },
+  {
+   "rank": 647,
+   "domain": "service.gov.uk",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "service.gov.uk"
+  },
+  {
+   "rank": 648,
+   "domain": "bitrix24.ru",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "bitrix24.ru"
+  },
+  {
+   "rank": 649,
+   "domain": "supabase.co",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "supabase.co"
+  },
+  {
+   "rank": 650,
+   "domain": "bytedns1.com",
+   "status": "unreachable",
+   "error": "could not connect to www.bytedns1.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.bytedns1.com"
+  },
+  {
+   "rank": 651,
+   "domain": "verisign.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "verisign.com"
+  },
+  {
+   "rank": 652,
+   "domain": "amazon.ca",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "amazon.ca"
+  },
+  {
+   "rank": 653,
+   "domain": "usatoday.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "usatoday.com"
+  },
+  {
+   "rank": 654,
+   "domain": "xiaomi.net",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "host": "www.xiaomi.net"
+  },
+  {
+   "rank": 655,
+   "domain": "attn.tv",
+   "status": "unreachable",
+   "error": "could not connect to www.attn.tv:443: [Errno 61] Connection refused",
+   "host": "www.attn.tv"
+  },
+  {
+   "rank": 656,
+   "domain": "imrworldwide.com",
+   "status": "unreachable",
+   "error": "could not connect to www.imrworldwide.com:443: [Errno 61] Connection refused",
+   "host": "www.imrworldwide.com"
+  },
+  {
+   "rank": 657,
+   "domain": "inner-active.mobi",
+   "status": "unreachable",
+   "error": "could not connect to www.inner-active.mobi:443: [Errno 61] Connection refused",
+   "host": "www.inner-active.mobi"
+  },
+  {
+   "rank": 658,
+   "domain": "nike.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "nike.com"
+  },
+  {
+   "rank": 659,
+   "domain": "hicloud.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-3072",
+   "host": "www.hicloud.com"
+  },
+  {
+   "rank": 660,
+   "domain": "berkeley.edu",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "www.berkeley.edu"
+  },
+  {
+   "rank": 661,
+   "domain": "easebar.com",
+   "status": "unreachable",
+   "error": "could not connect to www.easebar.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.easebar.com"
+  },
+  {
+   "rank": 662,
+   "domain": "ui-dns.com",
+   "status": "unreachable",
+   "error": "could not connect to www.ui-dns.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.ui-dns.com"
+  },
+  {
+   "rank": 663,
+   "domain": "fontawesome.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "fontawesome.com"
+  },
+  {
+   "rank": 664,
+   "domain": "oneme.ru",
+   "status": "unreachable",
+   "error": "could not connect to www.oneme.ru:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.oneme.ru"
+  },
+  {
+   "rank": 665,
+   "domain": "tencent.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "host": "tencent.com"
+  },
+  {
+   "rank": 666,
+   "domain": "jotform.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "jotform.com"
+  },
+  {
+   "rank": 667,
+   "domain": "bidswitch.net",
+   "status": "unreachable",
+   "error": "could not connect to www.bidswitch.net:443: [Errno 61] Connection refused",
+   "host": "www.bidswitch.net"
+  },
+  {
+   "rank": 668,
+   "domain": "rfc-editor.org",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "rfc-editor.org"
+  },
+  {
+   "rank": 669,
+   "domain": "zpath.net",
+   "status": "unreachable",
+   "error": "could not connect to www.zpath.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.zpath.net"
+  },
+  {
+   "rank": 670,
+   "domain": "ddns.net",
+   "status": "unreachable",
+   "error": "could not connect to www.ddns.net:443: timed out",
+   "host": "www.ddns.net"
+  },
+  {
+   "rank": 671,
+   "domain": "spectrum.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "www.spectrum.com"
+  },
+  {
+   "rank": 672,
+   "domain": "dyingbirds.com",
+   "status": "unreachable",
+   "error": "could not connect to www.dyingbirds.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.dyingbirds.com"
+  },
+  {
+   "rank": 673,
+   "domain": "binance.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "binance.com"
+  },
+  {
+   "rank": 674,
+   "domain": "fda.gov",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "fda.gov"
+  },
+  {
+   "rank": 675,
+   "domain": "elpais.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "elpais.com"
+  },
+  {
+   "rank": 676,
+   "domain": "tubi.io",
+   "status": "unreachable",
+   "error": "could not connect to www.tubi.io:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.tubi.io"
+  },
+  {
+   "rank": 677,
+   "domain": "primevideo.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "primevideo.com"
+  },
+  {
+   "rank": 678,
+   "domain": "cambridge.org",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "ECDSA-P256",
+   "host": "cambridge.org"
+  },
+  {
+   "rank": 679,
+   "domain": "amazon.in",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "amazon.in"
+  },
+  {
+   "rank": 680,
+   "domain": "sussybaka.store",
+   "status": "unreachable",
+   "error": "could not connect to www.sussybaka.store:443: timed out",
+   "host": "www.sussybaka.store"
+  },
+  {
+   "rank": 681,
+   "domain": "enacdn.net",
+   "status": "unreachable",
+   "error": "could not connect to www.enacdn.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.enacdn.net"
+  },
+  {
+   "rank": 682,
+   "domain": "cbsnews.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "cbsnews.com"
+  },
+  {
+   "rank": 683,
+   "domain": "xhamster.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "xhamster.com"
+  },
+  {
+   "rank": 684,
+   "domain": "britannica.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "britannica.com"
+  },
+  {
+   "rank": 685,
+   "domain": "nintendo.net",
+   "status": "unreachable",
+   "error": "could not connect to www.nintendo.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.nintendo.net"
+  },
+  {
+   "rank": 686,
+   "domain": "kick.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "kick.com"
+  },
+  {
+   "rank": 687,
+   "domain": "alipaydns.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "alipaydns.com"
+  },
+  {
+   "rank": 688,
+   "domain": "free.fr",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "free.fr"
+  },
+  {
+   "rank": 689,
+   "domain": "spiegel.de",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "spiegel.de"
+  },
+  {
+   "rank": 690,
+   "domain": "dnse0.com",
+   "status": "unreachable",
+   "error": "could not connect to www.dnse0.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.dnse0.com"
+  },
+  {
+   "rank": 691,
+   "domain": "stripchat.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "stripchat.com"
+  },
+  {
+   "rank": 692,
+   "domain": "surveymonkey.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "surveymonkey.com"
+  },
+  {
+   "rank": 693,
+   "domain": "itch.io",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "itch.io"
+  },
+  {
+   "rank": 694,
+   "domain": "redhat.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-4096",
+   "host": "redhat.com"
+  },
+  {
+   "rank": 695,
+   "domain": "life360.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "life360.com"
+  },
+  {
+   "rank": 696,
+   "domain": "globalsign.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "globalsign.com"
+  },
+  {
+   "rank": 697,
+   "domain": "lemonde.fr",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "lemonde.fr"
+  },
+  {
+   "rank": 698,
+   "domain": "fb.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "fb.com"
+  },
+  {
+   "rank": 699,
+   "domain": "palmplaystore.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "ECDSA-P256",
+   "host": "palmplaystore.com"
+  },
+  {
+   "rank": 700,
+   "domain": "gosuslugi.ru",
+   "status": "unreachable",
+   "error": "could not connect to www.gosuslugi.ru:443: timed out",
+   "host": "www.gosuslugi.ru"
+  },
+  {
+   "rank": 701,
+   "domain": "deepseek.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "deepseek.com"
+  },
+  {
+   "rank": 702,
+   "domain": "yahoodns.net",
+   "status": "unreachable",
+   "error": "could not connect to www.yahoodns.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.yahoodns.net"
+  },
+  {
+   "rank": 703,
+   "domain": "outbrain.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "outbrain.com"
+  },
+  {
+   "rank": 704,
+   "domain": "beget.ru",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "beget.ru"
+  },
+  {
+   "rank": 705,
+   "domain": "deepl.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "deepl.com"
+  },
+  {
+   "rank": 706,
+   "domain": "bandcamp.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "bandcamp.com"
+  },
+  {
+   "rank": 707,
+   "domain": "typekit.net",
+   "status": "unreachable",
+   "error": "could not connect to www.typekit.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.typekit.net"
+  },
+  {
+   "rank": 708,
+   "domain": "vecdnlb.com",
+   "status": "unreachable",
+   "error": "could not connect to www.vecdnlb.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.vecdnlb.com"
+  },
+  {
+   "rank": 709,
+   "domain": "asus.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "secp384r1",
+   "cert": "RSA-2048",
+   "host": "asus.com"
+  },
+  {
+   "rank": 710,
+   "domain": "amazon.es",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "amazon.es"
+  },
+  {
+   "rank": 711,
+   "domain": "gumgum.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "gumgum.com"
+  },
+  {
+   "rank": 712,
+   "domain": "sberbank.ru",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "secp256r1",
+   "cert": "RSA-2048",
+   "host": "sberbank.ru"
+  },
+  {
+   "rank": 713,
+   "domain": "dv.tech",
+   "status": "unreachable",
+   "error": "could not connect to www.dv.tech:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.dv.tech"
+  },
+  {
+   "rank": 714,
+   "domain": "bugsnag.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "bugsnag.com"
+  },
+  {
+   "rank": 715,
+   "domain": "uber.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "uber.com"
+  },
+  {
+   "rank": 716,
+   "domain": "quantserve.com",
+   "status": "unreachable",
+   "error": "could not connect to www.quantserve.com:443: [Errno 61] Connection refused",
+   "host": "www.quantserve.com"
+  },
+  {
+   "rank": 717,
+   "domain": "rings.solutions",
+   "status": "unreachable",
+   "error": "could not connect to www.rings.solutions:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.rings.solutions"
+  },
+  {
+   "rank": 718,
+   "domain": "pinimg.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "pinimg.com"
+  },
+  {
+   "rank": 719,
+   "domain": "shopeemobile.com",
+   "status": "unreachable",
+   "error": "could not connect to www.shopeemobile.com:443: timed out",
+   "host": "www.shopeemobile.com"
+  },
+  {
+   "rank": 720,
+   "domain": "cookielaw.org",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "cookielaw.org"
+  },
+  {
+   "rank": 721,
+   "domain": "wildberries.ru",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "wildberries.ru"
+  },
+  {
+   "rank": 722,
+   "domain": "zoho.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "zoho.com"
+  },
+  {
+   "rank": 723,
+   "domain": "bidr.io",
+   "status": "unreachable",
+   "error": "could not connect to www.bidr.io:443: [Errno 61] Connection refused",
+   "host": "www.bidr.io"
+  },
+  {
+   "rank": 724,
+   "domain": "hstgr.net",
+   "status": "unreachable",
+   "error": "server rejected the probe ClientHello (alert internal_error)",
+   "host": "www.hstgr.net"
+  },
+  {
+   "rank": 725,
+   "domain": "amazon.it",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "amazon.it"
+  },
+  {
+   "rank": 726,
+   "domain": "python.org",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "python.org"
+  },
+  {
+   "rank": 727,
+   "domain": "mynetname.net",
+   "status": "unreachable",
+   "error": "could not connect to www.mynetname.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.mynetname.net"
+  },
+  {
+   "rank": 728,
+   "domain": "wpguardian.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "wpguardian.com"
+  },
+  {
+   "rank": 729,
+   "domain": "ivi.ru",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "ivi.ru"
+  },
+  {
+   "rank": 730,
+   "domain": "craigslist.org",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "ECDSA-P256",
+   "host": "craigslist.org"
+  },
+  {
+   "rank": 731,
+   "domain": "wpguardian.io",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "wpguardian.io"
+  },
+  {
+   "rank": 732,
+   "domain": "newrelic.com",
+   "status": "unreachable",
+   "error": "could not connect to www.newrelic.com:443: [Errno 61] Connection refused",
+   "host": "www.newrelic.com"
+  },
+  {
+   "rank": 733,
+   "domain": "agkn.com",
+   "status": "unreachable",
+   "error": "could not connect to www.agkn.com:443: [Errno 61] Connection refused",
+   "host": "www.agkn.com"
+  },
+  {
+   "rank": 734,
+   "domain": "creativecdn.com",
+   "status": "unreachable",
+   "error": "could not connect to www.creativecdn.com:443: [Errno 61] Connection refused",
+   "host": "www.creativecdn.com"
+  },
+  {
+   "rank": 735,
+   "domain": "pangle.io",
+   "status": "unreachable",
+   "error": "could not connect to www.pangle.io:443: [Errno 61] Connection refused",
+   "host": "www.pangle.io"
+  },
+  {
+   "rank": 736,
+   "domain": "anydesk.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "anydesk.com"
+  },
+  {
+   "rank": 737,
+   "domain": "ya.ru",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "ECDSA-P256",
+   "host": "ya.ru"
+  },
+  {
+   "rank": 738,
+   "domain": "nel.goog",
+   "status": "unreachable",
+   "error": "could not connect to www.nel.goog:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.nel.goog"
+  },
+  {
+   "rank": 739,
+   "domain": "sentinelone.net",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "www.sentinelone.net"
+  },
+  {
+   "rank": 740,
+   "domain": "yelp.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "yelp.com"
+  },
+  {
+   "rank": 741,
+   "domain": "airbnb.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "airbnb.com"
+  },
+  {
+   "rank": 742,
+   "domain": "cloudinary.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "cloudinary.com"
+  },
+  {
+   "rank": 743,
+   "domain": "lijit.com",
+   "status": "unreachable",
+   "error": "could not connect to www.lijit.com:443: [Errno 61] Connection refused",
+   "host": "www.lijit.com"
+  },
+  {
+   "rank": 744,
+   "domain": "360.cn",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "www.360.cn"
+  },
+  {
+   "rank": 745,
+   "domain": "jamfcloud.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "www.jamfcloud.com"
+  },
+  {
+   "rank": 746,
+   "domain": "shopee.co.id",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "shopee.co.id"
+  },
+  {
+   "rank": 747,
+   "domain": "googlezip.net",
+   "status": "unreachable",
+   "error": "could not connect to www.googlezip.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.googlezip.net"
+  },
+  {
+   "rank": 748,
+   "domain": "mediafire.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "mediafire.com"
+  },
+  {
+   "rank": 749,
+   "domain": "homedepot.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "homedepot.com"
+  },
+  {
+   "rank": 750,
+   "domain": "bild.de",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "bild.de"
+  },
+  {
+   "rank": 751,
+   "domain": "auth0.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "auth0.com"
+  },
+  {
+   "rank": 752,
+   "domain": "wattpad.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "wattpad.com"
+  },
+  {
+   "rank": 753,
+   "domain": "agora.io",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "agora.io"
+  },
+  {
+   "rank": 754,
+   "domain": "1rx.io",
+   "status": "unreachable",
+   "error": "could not connect to www.1rx.io:443: [Errno 61] Connection refused",
+   "host": "www.1rx.io"
+  },
+  {
+   "rank": 755,
+   "domain": "incapdns.net",
+   "status": "unreachable",
+   "error": "could not connect to www.incapdns.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.incapdns.net"
+  },
+  {
+   "rank": 756,
+   "domain": "translate.goog",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "translate.goog"
+  },
+  {
+   "rank": 757,
+   "domain": "dbankcloud.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "host": "www.dbankcloud.com"
+  },
+  {
+   "rank": 758,
+   "domain": "sedo.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-4096",
+   "host": "sedo.com"
+  },
+  {
+   "rank": 759,
+   "domain": "viber.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "viber.com"
+  },
+  {
+   "rank": 760,
+   "domain": "mhverifier.ru",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "ECDSA-P256",
+   "host": "mhverifier.ru"
+  },
+  {
+   "rank": 761,
+   "domain": "apnews.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "apnews.com"
+  },
+  {
+   "rank": 762,
+   "domain": "marriott.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "marriott.com"
+  },
+  {
+   "rank": 763,
+   "domain": "safebrowsing.apple",
+   "status": "unreachable",
+   "error": "could not connect to www.safebrowsing.apple:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.safebrowsing.apple"
+  },
+  {
+   "rank": 764,
+   "domain": "independent.co.uk",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "independent.co.uk"
+  },
+  {
+   "rank": 765,
+   "domain": "adriver.ru",
+   "status": "unreachable",
+   "error": "could not connect to www.adriver.ru:443: [Errno 61] Connection refused",
+   "host": "www.adriver.ru"
+  },
+  {
+   "rank": 766,
+   "domain": "dailymail.co.uk",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "dailymail.co.uk"
+  },
+  {
+   "rank": 767,
+   "domain": "ovscdns.com",
+   "status": "unreachable",
+   "error": "could not connect to www.ovscdns.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.ovscdns.com"
+  },
+  {
+   "rank": 768,
+   "domain": "lenovo.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "lenovo.com"
+  },
+  {
+   "rank": 769,
+   "domain": "netlify.app",
+   "status": "unreachable",
+   "error": "could not connect to www.netlify.app:443: timed out",
+   "host": "www.netlify.app"
+  },
+  {
+   "rank": 770,
+   "domain": "hihonorcloud.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "host": "hihonorcloud.com"
+  },
+  {
+   "rank": 771,
+   "domain": "nikkei.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "nikkei.com"
+  },
+  {
+   "rank": 772,
+   "domain": "mailchimp.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "mailchimp.com"
+  },
+  {
+   "rank": 773,
+   "domain": "criteo.net",
+   "status": "unreachable",
+   "error": "could not connect to www.criteo.net:443: [Errno 61] Connection refused",
+   "host": "www.criteo.net"
+  },
+  {
+   "rank": 774,
+   "domain": "wp.pl",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "wp.pl"
+  },
+  {
+   "rank": 775,
+   "domain": "cnet.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "cnet.com"
+  },
+  {
+   "rank": 776,
+   "domain": "samsungosp.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "www.samsungosp.com"
+  },
+  {
+   "rank": 777,
+   "domain": "cdnhwc1.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "host": "www.cdnhwc1.com"
+  },
+  {
+   "rank": 778,
+   "domain": "cmediahub.ru",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "ECDSA-P256",
+   "host": "www.cmediahub.ru"
+  },
+  {
+   "rank": 779,
+   "domain": "ovh.net",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-4096",
+   "host": "ovh.net"
+  },
+  {
+   "rank": 780,
+   "domain": "service-now.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "service-now.com"
+  },
+  {
+   "rank": 781,
+   "domain": "visa.cn",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "www.visa.cn"
+  },
+  {
+   "rank": 782,
+   "domain": "shalltry.com",
+   "status": "unreachable",
+   "error": "could not connect to www.shalltry.com:443: [Errno 61] Connection refused",
+   "host": "www.shalltry.com"
+  },
+  {
+   "rank": 783,
+   "domain": "welt.de",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "welt.de"
+  },
+  {
+   "rank": 784,
+   "domain": "arcgis.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "arcgis.com"
+  },
+  {
+   "rank": 785,
+   "domain": "moloco.com",
+   "status": "unreachable",
+   "error": "could not connect to www.moloco.com:443: [Errno 61] Connection refused",
+   "host": "www.moloco.com"
+  },
+  {
+   "rank": 786,
+   "domain": "zillow.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "zillow.com"
+  },
+  {
+   "rank": 787,
+   "domain": "amazon.co.za",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "amazon.co.za"
+  },
+  {
+   "rank": 788,
+   "domain": "crwdcntrl.net",
+   "status": "unreachable",
+   "error": "could not connect to www.crwdcntrl.net:443: [Errno 61] Connection refused",
+   "host": "www.crwdcntrl.net"
+  },
+  {
+   "rank": 789,
+   "domain": "steamstatic.com",
+   "status": "unreachable",
+   "error": "could not connect to www.steamstatic.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.steamstatic.com"
+  },
+  {
+   "rank": 790,
+   "domain": "fbsbx.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "fbsbx.com"
+  },
+  {
+   "rank": 791,
+   "domain": "google.co.uk",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "google.co.uk"
+  },
+  {
+   "rank": 792,
+   "domain": "prnewswire.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "prnewswire.com"
+  },
+  {
+   "rank": 793,
+   "domain": "mckinsey.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "mckinsey.com"
+  },
+  {
+   "rank": 794,
+   "domain": "bestbuy.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "bestbuy.com"
+  },
+  {
+   "rank": 795,
+   "domain": "gpcloudservice.com",
+   "status": "unreachable",
+   "error": "could not connect to www.gpcloudservice.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.gpcloudservice.com"
+  },
+  {
+   "rank": 796,
+   "domain": "erome.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "erome.com"
+  },
+  {
+   "rank": 797,
+   "domain": "instructure.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "instructure.com"
+  },
+  {
+   "rank": 798,
+   "domain": "netflix.net",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "netflix.net"
+  },
+  {
+   "rank": 799,
+   "domain": "vtwenty.com",
+   "status": "unreachable",
+   "error": "could not connect to www.vtwenty.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.vtwenty.com"
+  },
+  {
+   "rank": 800,
+   "domain": "liadm.com",
+   "status": "unreachable",
+   "error": "could not connect to www.liadm.com:443: [Errno 61] Connection refused",
+   "host": "www.liadm.com"
+  },
+  {
+   "rank": 801,
+   "domain": "discordapp.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "discordapp.com"
+  },
+  {
+   "rank": 802,
+   "domain": "rakuten.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "rakuten.com"
+  },
+  {
+   "rank": 803,
+   "domain": "linode.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "linode.com"
+  },
+  {
+   "rank": 804,
+   "domain": "chess.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "chess.com"
+  },
+  {
+   "rank": 805,
+   "domain": "eeroup.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "eeroup.com"
+  },
+  {
+   "rank": 806,
+   "domain": "azure-devices.net",
+   "status": "unreachable",
+   "error": "could not connect to www.azure-devices.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.azure-devices.net"
+  },
+  {
+   "rank": 807,
+   "domain": "recaptcha.net",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "recaptcha.net"
+  },
+  {
+   "rank": 808,
+   "domain": "kleinanzeigen.de",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "kleinanzeigen.de"
+  },
+  {
+   "rank": 809,
+   "domain": "px-cloud.net",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "px-cloud.net"
+  },
+  {
+   "rank": 810,
+   "domain": "teads.tv",
+   "status": "unreachable",
+   "error": "could not connect to www.teads.tv:443: [Errno 61] Connection refused",
+   "host": "www.teads.tv"
+  },
+  {
+   "rank": 811,
+   "domain": "onlyfans.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "onlyfans.com"
+  },
+  {
+   "rank": 812,
+   "domain": "g.co",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "g.co"
+  },
+  {
+   "rank": 813,
+   "domain": "freilassing.ru",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "freilassing.ru"
+  },
+  {
+   "rank": 814,
+   "domain": "herokuapp.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "host": "herokuapp.com"
+  },
+  {
+   "rank": 815,
+   "domain": "hugedomains.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "hugedomains.com"
+  },
+  {
+   "rank": 816,
+   "domain": "imgur.com",
+   "status": "unreachable",
+   "error": "could not connect to www.imgur.com:443: timed out",
+   "cert": "RSA-2048",
+   "host": "www.imgur.com"
+  },
+  {
+   "rank": 817,
+   "domain": "33across.com",
+   "status": "unreachable",
+   "error": "could not connect to www.33across.com:443: [Errno 61] Connection refused",
+   "host": "www.33across.com"
+  },
+  {
+   "rank": 818,
+   "domain": "sc-cdn.net",
+   "status": "unreachable",
+   "error": "could not connect to www.sc-cdn.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.sc-cdn.net"
+  },
+  {
+   "rank": 819,
+   "domain": "contentsquare.net",
+   "status": "unreachable",
+   "error": "could not connect to www.contentsquare.net:443: [Errno 61] Connection refused",
+   "host": "www.contentsquare.net"
+  },
+  {
+   "rank": 820,
+   "domain": "cdnhwc2.com",
+   "status": "unreachable",
+   "error": "could not connect to www.cdnhwc2.com:443: timed out",
+   "cert": "RSA-2048",
+   "host": "www.cdnhwc2.com"
+  },
+  {
+   "rank": 821,
+   "domain": "disneyplus.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "disneyplus.com"
+  },
+  {
+   "rank": 822,
+   "domain": "statuspage.io",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "ECDSA-P256",
+   "host": "statuspage.io"
+  },
+  {
+   "rank": 823,
+   "domain": "vivo.com.cn",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "ECDSA-P256",
+   "host": "vivo.com.cn"
+  },
+  {
+   "rank": 824,
+   "domain": "a-mo.net",
+   "status": "unreachable",
+   "error": "could not connect to www.a-mo.net:443: [Errno 61] Connection refused",
+   "host": "www.a-mo.net"
+  },
+  {
+   "rank": 825,
+   "domain": "adjust.com",
+   "status": "unreachable",
+   "error": "could not connect to www.adjust.com:443: [Errno 61] Connection refused",
+   "host": "www.adjust.com"
+  },
+  {
+   "rank": 826,
+   "domain": "nstld.com",
+   "status": "unreachable",
+   "error": "could not connect to www.nstld.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.nstld.com"
+  },
+  {
+   "rank": 827,
+   "domain": "www.gov.br",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "secp256r1",
+   "cert": "RSA-2048",
+   "host": "www.gov.br"
+  },
+  {
+   "rank": 828,
+   "domain": "ngenix.net",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "ngenix.net"
+  },
+  {
+   "rank": 829,
+   "domain": "ameblo.jp",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "ameblo.jp"
+  },
+  {
+   "rank": 830,
+   "domain": "people.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "people.com"
+  },
+  {
+   "rank": 831,
+   "domain": "frontiersin.org",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "frontiersin.org"
+  },
+  {
+   "rank": 832,
+   "domain": "mixpanel.com",
+   "status": "unreachable",
+   "error": "could not connect to www.mixpanel.com:443: [Errno 61] Connection refused",
+   "host": "www.mixpanel.com"
+  },
+  {
+   "rank": 833,
+   "domain": "cloudsink.net",
+   "status": "unreachable",
+   "error": "could not connect to www.cloudsink.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.cloudsink.net"
+  },
+  {
+   "rank": 834,
+   "domain": "cpmstar.com",
+   "status": "unreachable",
+   "error": "could not connect to www.cpmstar.com:443: [Errno 61] Connection refused",
+   "host": "www.cpmstar.com"
+  },
+  {
+   "rank": 835,
+   "domain": "adform.net",
+   "status": "unreachable",
+   "error": "could not connect to www.adform.net:443: [Errno 61] Connection refused",
+   "host": "www.adform.net"
+  },
+  {
+   "rank": 836,
+   "domain": "digitaloceanspaces.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "digitaloceanspaces.com"
+  },
+  {
+   "rank": 837,
+   "domain": "fiverr.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "ECDSA-P256",
+   "host": "fiverr.com"
+  },
+  {
+   "rank": 838,
+   "domain": "my.com",
+   "status": "unreachable",
+   "error": "could not connect to www.my.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.my.com"
+  },
+  {
+   "rank": 839,
+   "domain": "salesforceliveagent.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "salesforceliveagent.com"
+  },
+  {
+   "rank": 840,
+   "domain": "livejournal.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "host": "livejournal.com"
+  },
+  {
+   "rank": 841,
+   "domain": "focus.de",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "focus.de"
+  },
+  {
+   "rank": 842,
+   "domain": "usps.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "usps.com"
+  },
+  {
+   "rank": 843,
+   "domain": "readthedocs.io",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "readthedocs.io"
+  },
+  {
+   "rank": 844,
+   "domain": "theverge.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "theverge.com"
+  },
+  {
+   "rank": 845,
+   "domain": "appspot.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "appspot.com"
+  },
+  {
+   "rank": 846,
+   "domain": "allegro.pl",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "allegro.pl"
+  },
+  {
+   "rank": 847,
+   "domain": "usda.gov",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "usda.gov"
+  },
+  {
+   "rank": 848,
+   "domain": "google.com.br",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "google.com.br"
+  },
+  {
+   "rank": 849,
+   "domain": "seznam.cz",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-4096",
+   "host": "seznam.cz"
+  },
+  {
+   "rank": 850,
+   "domain": "discogs.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "discogs.com"
+  },
+  {
+   "rank": 851,
+   "domain": "pendo.io",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "pendo.io"
+  },
+  {
+   "rank": 852,
+   "domain": "turn.com",
+   "status": "unreachable",
+   "error": "could not connect to www.turn.com:443: [Errno 61] Connection refused",
+   "host": "www.turn.com"
+  },
+  {
+   "rank": 853,
+   "domain": "xvideos.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "xvideos.com"
+  },
+  {
+   "rank": 854,
+   "domain": "adgrx.com",
+   "status": "unreachable",
+   "error": "could not connect to www.adgrx.com:443: [Errno 61] Connection refused",
+   "host": "www.adgrx.com"
+  },
+  {
+   "rank": 855,
+   "domain": "dnse2.com",
+   "status": "unreachable",
+   "error": "could not connect to www.dnse2.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.dnse2.com"
+  },
+  {
+   "rank": 856,
+   "domain": "unpkg.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "unpkg.com"
+  },
+  {
+   "rank": 857,
+   "domain": "2gis.com",
+   "status": "unreachable",
+   "error": "could not connect to www.2gis.com:443: timed out",
+   "cert": "ECDSA-P256",
+   "host": "www.2gis.com"
+  },
+  {
+   "rank": 858,
+   "domain": "ssl-images-amazon.com",
+   "status": "unreachable",
+   "error": "could not connect to www.ssl-images-amazon.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.ssl-images-amazon.com"
+  },
+  {
+   "rank": 859,
+   "domain": "deloitte.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "deloitte.com"
+  },
+  {
+   "rank": 860,
+   "domain": "ted.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "ted.com"
+  },
+  {
+   "rank": 861,
+   "domain": "worldbank.org",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "worldbank.org"
+  },
+  {
+   "rank": 862,
+   "domain": "pexels.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "pexels.com"
+  },
+  {
+   "rank": 863,
+   "domain": "ebay.de",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "ebay.de"
+  },
+  {
+   "rank": 864,
+   "domain": "flipkart.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "flipkart.com"
+  },
+  {
+   "rank": 865,
+   "domain": "ahacdn.me",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "ahacdn.me"
+  },
+  {
+   "rank": 866,
+   "domain": "imgsmail.ru",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "imgsmail.ru"
+  },
+  {
+   "rank": 867,
+   "domain": "me.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "me.com"
+  },
+  {
+   "rank": 868,
+   "domain": "figma.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "figma.com"
+  },
+  {
+   "rank": 869,
+   "domain": "unrulymedia.com",
+   "status": "unreachable",
+   "error": "could not connect to www.unrulymedia.com:443: [Errno 61] Connection refused",
+   "host": "www.unrulymedia.com"
+  },
+  {
+   "rank": 870,
+   "domain": "nbcnews.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "nbcnews.com"
+  },
+  {
+   "rank": 871,
+   "domain": "poki.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "poki.com"
+  },
+  {
+   "rank": 872,
+   "domain": "agoda.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "secp256r1",
+   "cert": "RSA-2048",
+   "host": "agoda.com"
+  },
+  {
+   "rank": 873,
+   "domain": "bankofamerica.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "bankofamerica.com"
+  },
+  {
+   "rank": 874,
+   "domain": "onetag-sys.com",
+   "status": "unreachable",
+   "error": "could not connect to www.onetag-sys.com:443: [Errno 61] Connection refused",
+   "host": "www.onetag-sys.com"
+  },
+  {
+   "rank": 875,
+   "domain": "ebay.co.uk",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "ebay.co.uk"
+  },
+  {
+   "rank": 876,
+   "domain": "wyzecam.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "wyzecam.com"
+  },
+  {
+   "rank": 877,
+   "domain": "epa.gov",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-4096",
+   "host": "www.epa.gov"
+  },
+  {
+   "rank": 878,
+   "domain": "myspace.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "myspace.com"
+  },
+  {
+   "rank": 879,
+   "domain": "academia.edu",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "academia.edu"
+  },
+  {
+   "rank": 880,
+   "domain": "amazon.com.br",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "amazon.com.br"
+  },
+  {
+   "rank": 881,
+   "domain": "mercadolivre.com.br",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "mercadolivre.com.br"
+  },
+  {
+   "rank": 882,
+   "domain": "biblegateway.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "biblegateway.com"
+  },
+  {
+   "rank": 883,
+   "domain": "zoom.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "zoom.com"
+  },
+  {
+   "rank": 884,
+   "domain": "company-target.com",
+   "status": "unreachable",
+   "error": "could not connect to www.company-target.com:443: [Errno 61] Connection refused",
+   "host": "www.company-target.com"
+  },
+  {
+   "rank": 885,
+   "domain": "smilewanted.com",
+   "status": "unreachable",
+   "error": "could not connect to www.smilewanted.com:443: [Errno 61] Connection refused",
+   "host": "www.smilewanted.com"
+  },
+  {
+   "rank": 886,
+   "domain": "appcenter.ms",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "SecP256r1MLKEM768",
+   "cert": "RSA-2048",
+   "host": "appcenter.ms"
+  },
+  {
+   "rank": 887,
+   "domain": "themoviedb.org",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "themoviedb.org"
+  },
+  {
+   "rank": 888,
+   "domain": "spamhaus.org",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "spamhaus.org"
+  },
+  {
+   "rank": 889,
+   "domain": "amazonalexa.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "amazonalexa.com"
+  },
+  {
+   "rank": 890,
+   "domain": "fwmrm.net",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "fwmrm.net"
+  },
+  {
+   "rank": 891,
+   "domain": "cloudflarestorage.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "cloudflarestorage.com"
+  },
+  {
+   "rank": 892,
+   "domain": "uk.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "uk.com"
+  },
+  {
+   "rank": 893,
+   "domain": "lg.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "lg.com"
+  },
+  {
+   "rank": 894,
+   "domain": "no-ip.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "no-ip.com"
+  },
+  {
+   "rank": 895,
+   "domain": "networkadvertising.org",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "networkadvertising.org"
+  },
+  {
+   "rank": 896,
+   "domain": "pimpbunny.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "pimpbunny.com"
+  },
+  {
+   "rank": 897,
+   "domain": "pornhub.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "ECDSA-P256",
+   "host": "pornhub.com"
+  },
+  {
+   "rank": 898,
+   "domain": "allaboutcookies.org",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "allaboutcookies.org"
+  },
+  {
+   "rank": 899,
+   "domain": "otto.de",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "otto.de"
+  },
+  {
+   "rank": 900,
+   "domain": "qualtrics.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "qualtrics.com"
+  },
+  {
+   "rank": 901,
+   "domain": "paramountplus.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "paramountplus.com"
+  },
+  {
+   "rank": 902,
+   "domain": "jetbrains.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "jetbrains.com"
+  },
+  {
+   "rank": 903,
+   "domain": "tiktokw.us",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "www.tiktokw.us"
+  },
+  {
+   "rank": 904,
+   "domain": "docker.io",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "docker.io"
+  },
+  {
+   "rank": 905,
+   "domain": "classlink.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "classlink.com"
+  },
+  {
+   "rank": 906,
+   "domain": "blizzard.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "blizzard.com"
+  },
+  {
+   "rank": 907,
+   "domain": "msftauth.net",
+   "status": "unreachable",
+   "error": "could not connect to www.msftauth.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.msftauth.net"
+  },
+  {
+   "rank": 908,
+   "domain": "seedtag.com",
+   "status": "unreachable",
+   "error": "could not connect to www.seedtag.com:443: [Errno 61] Connection refused",
+   "host": "www.seedtag.com"
+  },
+  {
+   "rank": 909,
+   "domain": "privacy-mgmt.com",
+   "status": "unreachable",
+   "error": "could not connect to www.privacy-mgmt.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.privacy-mgmt.com"
+  },
+  {
+   "rank": 910,
+   "domain": "pvp.net",
+   "status": "unreachable",
+   "error": "could not connect to www.pvp.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.pvp.net"
+  },
+  {
+   "rank": 911,
+   "domain": "nexusmods.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "nexusmods.com"
+  },
+  {
+   "rank": 912,
+   "domain": "coupang.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "coupang.com"
+  },
+  {
+   "rank": 913,
+   "domain": "disqus.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "disqus.com"
+  },
+  {
+   "rank": 914,
+   "domain": "nintendo.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "nintendo.com"
+  },
+  {
+   "rank": 915,
+   "domain": "flashtalking.com",
+   "status": "unreachable",
+   "error": "could not connect to www.flashtalking.com:443: [Errno 61] Connection refused",
+   "host": "www.flashtalking.com"
+  },
+  {
+   "rank": 916,
+   "domain": "princeton.edu",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "princeton.edu"
+  },
+  {
+   "rank": 917,
+   "domain": "kargo.com",
+   "status": "unreachable",
+   "error": "could not connect to www.kargo.com:443: [Errno 61] Connection refused",
+   "host": "www.kargo.com"
+  },
+  {
+   "rank": 918,
+   "domain": "vivoglobal.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "ECDSA-P256",
+   "host": "vivoglobal.com"
+  },
+  {
+   "rank": 919,
+   "domain": "ad-tech.ru",
+   "status": "unreachable",
+   "error": "could not connect to www.ad-tech.ru:443: [Errno 61] Connection refused",
+   "host": "www.ad-tech.ru"
+  },
+  {
+   "rank": 920,
+   "domain": "latimes.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "latimes.com"
+  },
+  {
+   "rank": 921,
+   "domain": "corriere.it",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "corriere.it"
+  },
+  {
+   "rank": 922,
+   "domain": "hbr.org",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "hbr.org"
+  },
+  {
+   "rank": 923,
+   "domain": "note.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "note.com"
+  },
+  {
+   "rank": 924,
+   "domain": "unruly.co",
+   "status": "unreachable",
+   "error": "could not connect to www.unruly.co:443: [Errno 61] Connection refused",
+   "host": "www.unruly.co"
+  },
+  {
+   "rank": 925,
+   "domain": "volcgslb.com",
+   "status": "unreachable",
+   "error": "could not connect to www.volcgslb.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.volcgslb.com"
+  },
+  {
+   "rank": 926,
+   "domain": "character.ai",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "character.ai"
+  },
+  {
+   "rank": 927,
+   "domain": "go-mpulse.net",
+   "status": "unreachable",
+   "error": "could not connect to www.go-mpulse.net:443: [Errno 61] Connection refused",
+   "host": "www.go-mpulse.net"
+  },
+  {
+   "rank": 928,
+   "domain": "state.gov",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "state.gov"
+  },
+  {
+   "rank": 929,
+   "domain": "patreon.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "patreon.com"
+  },
+  {
+   "rank": 930,
+   "domain": "repubblica.it",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "repubblica.it"
+  },
+  {
+   "rank": 931,
+   "domain": "cootlogix.com",
+   "status": "unreachable",
+   "error": "could not connect to www.cootlogix.com:443: [Errno 61] Connection refused",
+   "host": "www.cootlogix.com"
+  },
+  {
+   "rank": 932,
+   "domain": "akamaitech.net",
+   "status": "unreachable",
+   "error": "could not connect to www.akamaitech.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.akamaitech.net"
+  },
+  {
+   "rank": 933,
+   "domain": "bund.de",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-4096",
+   "host": "bund.de"
+  },
+  {
+   "rank": 934,
+   "domain": "ctecdn.cn",
+   "status": "unreachable",
+   "error": "could not connect to www.ctecdn.cn:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.ctecdn.cn"
+  },
+  {
+   "rank": 935,
+   "domain": "alphonso.tv",
+   "status": "unreachable",
+   "error": "could not connect to www.alphonso.tv:443: [Errno 61] Connection refused",
+   "host": "www.alphonso.tv"
+  },
+  {
+   "rank": 936,
+   "domain": "pbs.org",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P384",
+   "host": "pbs.org"
+  },
+  {
+   "rank": 937,
+   "domain": "pikabu.ru",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "pikabu.ru"
+  },
+  {
+   "rank": 938,
+   "domain": "genius.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "ECDSA-P256",
+   "host": "genius.com"
+  },
+  {
+   "rank": 939,
+   "domain": "mayoclinic.org",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "mayoclinic.org"
+  },
+  {
+   "rank": 940,
+   "domain": "onet.pl",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "onet.pl"
+  },
+  {
+   "rank": 941,
+   "domain": "chaturbate.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "chaturbate.com"
+  },
+  {
+   "rank": 942,
+   "domain": "share-dns.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "www.share-dns.com"
+  },
+  {
+   "rank": 943,
+   "domain": "mercadolibre.com.ar",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "mercadolibre.com.ar"
+  },
+  {
+   "rank": 944,
+   "domain": "curseforge.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "curseforge.com"
+  },
+  {
+   "rank": 945,
+   "domain": "a-msedge.net",
+   "status": "unreachable",
+   "error": "could not connect to www.a-msedge.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.a-msedge.net"
+  },
+  {
+   "rank": 946,
+   "domain": "eu-1-id5-sync.com",
+   "status": "unreachable",
+   "error": "could not connect to www.eu-1-id5-sync.com:443: [Errno 61] Connection refused",
+   "host": "www.eu-1-id5-sync.com"
+  },
+  {
+   "rank": 947,
+   "domain": "leiniao.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "www.leiniao.com"
+  },
+  {
+   "rank": 948,
+   "domain": "app-ads-services.com",
+   "status": "unreachable",
+   "error": "could not connect to www.app-ads-services.com:443: [Errno 61] Connection refused",
+   "host": "www.app-ads-services.com"
+  },
+  {
+   "rank": 949,
+   "domain": "amazon.com.au",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "amazon.com.au"
+  },
+  {
+   "rank": 950,
+   "domain": "hilton.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "hilton.com"
+  },
+  {
+   "rank": 951,
+   "domain": "huffpost.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "huffpost.com"
+  },
+  {
+   "rank": 952,
+   "domain": "posthog.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "www.posthog.com"
+  },
+  {
+   "rank": 953,
+   "domain": "ssa.gov",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "ssa.gov"
+  },
+  {
+   "rank": 954,
+   "domain": "youku.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "ECDSA-P256",
+   "host": "youku.com"
+  },
+  {
+   "rank": 955,
+   "domain": "hm.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "hm.com"
+  },
+  {
+   "rank": 956,
+   "domain": "odoo.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "odoo.com"
+  },
+  {
+   "rank": 957,
+   "domain": "lowes.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "lowes.com"
+  },
+  {
+   "rank": 958,
+   "domain": "perplexity.ai",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "perplexity.ai"
+  },
+  {
+   "rank": 959,
+   "domain": "xhamster46.desi",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "xhamster46.desi"
+  },
+  {
+   "rank": 960,
+   "domain": "revenuecat.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "www.revenuecat.com"
+  },
+  {
+   "rank": 961,
+   "domain": "caixa.gov.br",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "secp256r1",
+   "cert": "RSA-2048",
+   "host": "caixa.gov.br"
+  },
+  {
+   "rank": 962,
+   "domain": "kwcdn.com",
+   "status": "unreachable",
+   "error": "could not connect to www.kwcdn.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.kwcdn.com"
+  },
+  {
+   "rank": 963,
+   "domain": "wswebcdn.com",
+   "status": "unreachable",
+   "error": "could not connect to www.wswebcdn.com:443: timed out",
+   "host": "www.wswebcdn.com"
+  },
+  {
+   "rank": 964,
+   "domain": "xnxx.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "xnxx.com"
+  },
+  {
+   "rank": 965,
+   "domain": "change.org",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "change.org"
+  },
+  {
+   "rank": 966,
+   "domain": "huggingface.co",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "huggingface.co"
+  },
+  {
+   "rank": 967,
+   "domain": "washington.edu",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "washington.edu"
+  },
+  {
+   "rank": 968,
+   "domain": "opera-api.com",
+   "status": "unreachable",
+   "error": "could not connect to www.opera-api.com:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.opera-api.com"
+  },
+  {
+   "rank": 969,
+   "domain": "inkuai.com",
+   "status": "unreachable",
+   "error": "could not connect to www.inkuai.com:443: timed out",
+   "host": "www.inkuai.com"
+  },
+  {
+   "rank": 970,
+   "domain": "jd.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "jd.com"
+  },
+  {
+   "rank": 971,
+   "domain": "sofascore.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "sofascore.com"
+  },
+  {
+   "rank": 972,
+   "domain": "sfdc.net",
+   "status": "unreachable",
+   "error": "could not connect to www.sfdc.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.sfdc.net"
+  },
+  {
+   "rank": 973,
+   "domain": "thenai.org",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "thenai.org"
+  },
+  {
+   "rank": 974,
+   "domain": "usgovtrafficmanager.net",
+   "status": "unreachable",
+   "error": "could not connect to www.usgovtrafficmanager.net:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.usgovtrafficmanager.net"
+  },
+  {
+   "rank": 975,
+   "domain": "flightradar24.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "flightradar24.com"
+  },
+  {
+   "rank": 976,
+   "domain": "att.net",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "att.net"
+  },
+  {
+   "rank": 977,
+   "domain": "manutouch.com.cn",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "secp256r1",
+   "host": "manutouch.com.cn"
+  },
+  {
+   "rank": 978,
+   "domain": "presage.io",
+   "status": "unreachable",
+   "error": "could not connect to www.presage.io:443: [Errno 61] Connection refused",
+   "host": "www.presage.io"
+  },
+  {
+   "rank": 979,
+   "domain": "btloader.com",
+   "status": "unreachable",
+   "error": "could not connect to www.btloader.com:443: [Errno 61] Connection refused",
+   "host": "www.btloader.com"
+  },
+  {
+   "rank": 980,
+   "domain": "costco.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "costco.com"
+  },
+  {
+   "rank": 981,
+   "domain": "ancestry.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "ancestry.com"
+  },
+  {
+   "rank": 982,
+   "domain": "office365.us",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "secp384r1",
+   "cert": "RSA-2048",
+   "host": "www.office365.us"
+  },
+  {
+   "rank": 983,
+   "domain": "clever.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "clever.com"
+  },
+  {
+   "rank": 984,
+   "domain": "docomo.ne.jp",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "docomo.ne.jp"
+  },
+  {
+   "rank": 985,
+   "domain": "n-tv.de",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "n-tv.de"
+  },
+  {
+   "rank": 986,
+   "domain": "parklogic.com",
+   "status": "unreachable",
+   "error": "could not connect to www.parklogic.com:443: [Errno 61] Connection refused",
+   "host": "www.parklogic.com"
+  },
+  {
+   "rank": 987,
+   "domain": "ys7.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "ys7.com"
+  },
+  {
+   "rank": 988,
+   "domain": "amemv.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "secp256r1",
+   "host": "amemv.com"
+  },
+  {
+   "rank": 989,
+   "domain": "playrix.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "playrix.com"
+  },
+  {
+   "rank": 990,
+   "domain": "threema.ch",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "threema.ch"
+  },
+  {
+   "rank": 991,
+   "domain": "ecosia.org",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "ECDSA-P256",
+   "host": "ecosia.org"
+  },
+  {
+   "rank": 992,
+   "domain": "heytapmobi.com",
+   "status": "classical",
+   "tls": "TLS 1.3",
+   "group": "x25519",
+   "cert": "RSA-2048",
+   "host": "heytapmobi.com"
+  },
+  {
+   "rank": 993,
+   "domain": "oecd.org",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "oecd.org"
+  },
+  {
+   "rank": 994,
+   "domain": "twilio.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "twilio.com"
+  },
+  {
+   "rank": 995,
+   "domain": "linenshorts.ru",
+   "status": "unreachable",
+   "error": "could not connect to www.linenshorts.ru:443: [Errno 8] nodename nor servname provided, or not known",
+   "host": "www.linenshorts.ru"
+  },
+  {
+   "rank": 996,
+   "domain": "mailchi.mp",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "mailchi.mp"
+  },
+  {
+   "rank": 997,
+   "domain": "porkbun.com",
+   "status": "tls12",
+   "tls": "TLS 1.2",
+   "cert": "RSA-2048",
+   "host": "porkbun.com"
+  },
+  {
+   "rank": 998,
+   "domain": "t-mobile.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "t-mobile.com"
+  },
+  {
+   "rank": 999,
+   "domain": "xing.com",
+   "status": "pq",
+   "tls": "TLS 1.3",
+   "group": "X25519MLKEM768",
+   "cert": "RSA-2048",
+   "host": "xing.com"
+  },
+  {
+   "rank": 1000,
+   "domain": "shiabank.com",
+   "status": "unreachable",
+   "error": "could not connect to www.shiabank.com:443: [Errno 61] Connection refused",
+   "host": "www.shiabank.com"
+  }
+ ]
+}

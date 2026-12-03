@@ -1,0 +1,73 @@
+name: leaderboard
+
+# Weekly: probe the Tranco top 1,000 (minus leaderboard/optout.txt), commit the snapshot to
+# leaderboard/data/, and deploy the static site to GitHub Pages.
+# One-time setup: Settings → Pages → Source: "GitHub Actions".
+
+on:
+  schedule:
+    - cron: "17 6 * * 1" # Mondays 06:17 UTC
+  workflow_dispatch:
+    inputs:
+      probe:
+        description: "Run a fresh probe (false = rebuild the site from committed data)"
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+    paths: ["site/**", "leaderboard/optout.txt", "scripts/leaderboard.py"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: leaderboard
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    if: github.event_name == 'schedule' || inputs.probe
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install .
+      - name: probe (5 at a time, one ClientHello + one handshake per site)
+        run: python scripts/leaderboard.py collect --concurrency 5
+      - name: commit snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add leaderboard/data
+          git diff --cached --quiet && exit 0
+          git commit -m "leaderboard: snapshot $(date -u +%F)"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+  deploy:
+    needs: probe
+    if: ${{ !cancelled() && (needs.probe.result == 'success' || needs.probe.result == 'skipped') }}
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install .
+      - run: python scripts/leaderboard.py build --out _site
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: _site}
+      - id: deploy
+        uses: actions/deploy-pages@v4

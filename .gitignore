@@ -16,3 +16,5 @@ htmlcov/
 shorline-fixes.patch
 shorline.sarif
 .DS_Store
+_site/
+.claude/

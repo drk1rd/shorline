@@ -1,0 +1,4 @@
+# Domains listed here are never probed and are removed from every published snapshot.
+# To opt out, open a pull request adding your domain (one per line), or open an issue
+# titled "leaderboard opt-out: <domain>", or report it privately through GitHub's
+# "Report a vulnerability" form (see SECURITY.md). We act on requests within 7 days.
