@@ -6,22 +6,6 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
-### Added
-
-- Public post-quantum readiness leaderboard of the Tranco top 1,000 sites: weekly GitHub
-  Actions probe, committed snapshots in `leaderboard/data/`, static site in `site/` served
-  from Cloudflare Pages, per-site
-  badges, opt-out list and issue template
-- `shorline probe --concurrency N` (default 5)
-- SSH probe fixtures from genuine OpenSSH 8.2p1 and 8.9p1 servers
-- README demo image generated from a real scan (`scripts/gen_demo.py`)
-- Issue templates (false positive, new rule, leaderboard opt-out) and a PR template
-
-### Fixed
-
-- `shorline probe` crashed with a traceback when a server's certificate failed verification
-  and the unverified retry then timed out; it now reports a probe error for that target
-
 ## [0.1.0] - 2026-12-03
 
 ### Added
@@ -44,3 +28,13 @@ All notable changes to this project are documented here. The format follows
 - Baselines, inline and file-wide suppressions, `.shorline.toml` / `[tool.shorline]`
 - `shorline explain` with 12 migration guides; `shorline rules`
 - GitHub Action, pre-commit hook, Docker image, zipapp and release pipeline
+- Public post-quantum readiness leaderboard of the Tranco top 1,000 sites: weekly GitHub
+  Actions probe, committed snapshots in `leaderboard/data/`, static site in `site/` served
+  from Cloudflare Pages, per-site badges, opt-out list and issue template
+- `shorline probe --concurrency N` (default 5)
+- SSH probe fixtures from genuine OpenSSH 8.2p1 and 8.9p1 servers
+- README demo image generated from a real scan (`scripts/gen_demo.py`)
+- Issue templates (false positive, new rule, leaderboard opt-out) and a PR template
+
+[Unreleased]: https://github.com/drk1rd/shorline/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/drk1rd/shorline/releases/tag/v0.1.0

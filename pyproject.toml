@@ -54,6 +54,8 @@ shorline = "shorline.cli:main"
 
 [project.urls]
 Homepage = "https://github.com/drk1rd/shorline"
+Leaderboard = "https://shorline.drk1rd.com"
+Documentation = "https://github.com/drk1rd/shorline/tree/main/docs"
 Issues = "https://github.com/drk1rd/shorline/issues"
 Changelog = "https://github.com/drk1rd/shorline/blob/main/CHANGELOG.md"
 

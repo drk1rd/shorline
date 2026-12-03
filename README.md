@@ -5,11 +5,11 @@ One command. Zero config. Open source.
 
 [![CI](https://github.com/drk1rd/shorline/actions/workflows/ci.yml/badge.svg)](https://github.com/drk1rd/shorline/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/shorline)](https://pypi.org/project/shorline/)
-[![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
+[![License](https://img.shields.io/badge/license-Apache--2.0-blue)](https://github.com/drk1rd/shorline/blob/main/LICENSE)
 [![PQ readiness: A 100](https://img.shields.io/badge/PQ%20readiness-A%20100-brightgreen)](https://github.com/drk1rd/shorline)
 
 <p align="center">
-  <img src="docs/assets/demo.svg" alt="shorline scan output: a score of 12/100 (grade F), quantum-vulnerable findings in nginx and sshd configs, Python, Java and Go code, certificates and JWTs, one hard-coded algorithm, and one PQ-ready signal" width="860">
+  <img src="https://raw.githubusercontent.com/drk1rd/shorline/main/docs/assets/demo.svg" alt="shorline scan output: a score of 12/100 (grade F), quantum-vulnerable findings in nginx and sshd configs, Python, Java and Go code, certificates and JWTs, one hard-coded algorithm, and one PQ-ready signal" width="860">
 </p>
 
 <p align="center"><b>Try it now, nothing to install:</b> <code>uvx shorline scan .</code> &nbsp;·&nbsp; <code>uvx shorline probe yourdomain.com</code></p>
@@ -18,7 +18,7 @@ One command. Zero config. Open source.
 
 shorline probes the Tranco top 1,000 sites every week and publishes the results:
 **[the post-quantum readiness leaderboard](https://shorline.drk1rd.com/)**.
-In the first run (2026-12-03), **420 of the 673 sites that answered HTTPS (62%) chose a hybrid post-quantum key exchange**; 151 used classical key exchange only and 102 had no TLS 1.3 at all. Every number comes from a real probe; the raw data is in [`leaderboard/data/`](leaderboard/data/).
+In the first run (2026-12-03), **420 of the 673 sites that answered HTTPS (62%) chose a hybrid post-quantum key exchange**; 151 used classical key exchange only and 102 had no TLS 1.3 at all. Every number comes from a real probe; the raw data is in [`leaderboard/data/`](https://github.com/drk1rd/shorline/tree/main/leaderboard/data/).
 
 > ### Is RSA broken?
 > **No.** No public break of RSA or elliptic-curve cryptography has been demonstrated, and US
@@ -80,7 +80,7 @@ answer with a HelloRetryRequest naming its preferred group, which tells us wheth
 | JWT | `RS*`, `PS*`, `ES*`, `EdDSA` in code and config |
 | Live servers | TLS key exchange + certificate, SSH KEX + host key algorithms |
 
-See [docs/rules.md](docs/rules.md) for every rule, and [docs/migration-guides/](docs/migration-guides/)
+See [docs/rules.md](https://github.com/drk1rd/shorline/blob/main/docs/rules.md) for every rule, and [docs/migration-guides/](https://github.com/drk1rd/shorline/tree/main/docs/migration-guides/)
 for what to do about each one.
 
 ## Fixes
@@ -160,13 +160,13 @@ useful evidence for:
   for national security systems.
 - **NIST IR 8547**: [transition to PQC standards](https://csrc.nist.gov/pubs/ir/8547/ipd).
 
-Other formats: `--format json` ([schema](docs/schema/report.schema.json)), `sarif`, `markdown`.
+Other formats: `--format json` ([schema](https://github.com/drk1rd/shorline/blob/main/docs/schema/report.schema.json)), `sarif`, `markdown`.
 
 ## Scoring
 
 The score runs from 0 to 100, with grades A–F. It is deterministic: quantum-vulnerable findings
 cost points by severity, hard-coded algorithms cost a little, and PQ-ready signals earn a
-little back. See [docs/scoring.md](docs/scoring.md) for the full formula and a worked example.
+little back. See [docs/scoring.md](https://github.com/drk1rd/shorline/blob/main/docs/scoring.md) for the full formula and a worked example.
 **The score is a motivator, not a certification.**
 
 ```bash
@@ -206,7 +206,7 @@ key = rsa.generate_private_key(65537, 3072)  # shorline: ignore SL-PY-RSA-001 --
 
 ## Contributing: add a rule in 10 minutes
 
-Rules are YAML in [`src/shorline/rules/`](src/shorline/rules/). Each rule carries its own tests:
+Rules are YAML in [`src/shorline/rules/`](https://github.com/drk1rd/shorline/tree/main/src/shorline/rules/). Each rule carries its own tests:
 
 ```yaml
 - id: SL-GO-ECDH-001
@@ -228,7 +228,7 @@ Rules are YAML in [`src/shorline/rules/`](src/shorline/rules/). Each rule carrie
     negative: ["k, _ := mlkem.GenerateKey768()"]
 ```
 
-Then run `pytest tests/test_rules_examples.py`. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Then run `pytest tests/test_rules_examples.py`. See [CONTRIBUTING.md](https://github.com/drk1rd/shorline/blob/main/CONTRIBUTING.md).
 
 ## Non-goals
 
@@ -249,4 +249,4 @@ Then run `pytest tests/test_rules_examples.py`. See [CONTRIBUTING.md](CONTRIBUTI
 
 ## License
 
-[Apache-2.0](LICENSE)
+[Apache-2.0](https://github.com/drk1rd/shorline/blob/main/LICENSE)
