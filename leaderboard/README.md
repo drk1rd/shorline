@@ -14,6 +14,8 @@
 | `tls12` | no TLS 1.3 |
 | `unreachable` | no TLS answer on port 443 from `domain` or `www.domain`; not counted in percentages |
 
+The site is hosted on Cloudflare Pages; see `docs/leaderboard-hosting.md`.
+
 Build the site locally with `python scripts/leaderboard.py build` and open `_site/index.html`
 through a local web server (`python -m http.server -d _site`).
 

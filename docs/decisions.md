@@ -136,3 +136,10 @@ is built from those files at deploy time. An opt-out also removes the domain fro
 snapshots when the site is built. **Why.** The history is auditable in git, the trend needs no
 database, and every number on the page traces to a probe result.
 
+## 18. Cloudflare Pages builds the site; Actions only collects
+
+**Decision.** The weekly workflow probes and commits; Cloudflare Pages, connected to the repo,
+runs `scripts/leaderboard.py build` on each push to `main`. **Why.** No Cloudflare API token has
+to live in GitHub secrets, and Cloudflare's CDN serves the badge JSON that every README embeds.
+**Alternative.** GitHub Pages via `actions/deploy-pages`, which was the first version.
+

@@ -9,7 +9,8 @@ All notable changes to this project are documented here. The format follows
 ### Added
 
 - Public post-quantum readiness leaderboard of the Tranco top 1,000 sites: weekly GitHub
-  Actions probe, committed snapshots in `leaderboard/data/`, static site in `site/`, per-site
+  Actions probe, committed snapshots in `leaderboard/data/`, static site in `site/` served
+  from Cloudflare Pages, per-site
   badges, opt-out list and issue template
 - `shorline probe --concurrency N` (default 5)
 - SSH probe fixtures from genuine OpenSSH 8.2p1 and 8.9p1 servers
